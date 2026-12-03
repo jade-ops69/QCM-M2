@@ -1,0 +1,345 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="apple-mobile-web-app-title" content="QCM FDPVE">
+<link rel="apple-touch-icon" href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAgAAAAIACAIAAAB7GkOtAAAiPElEQVR4Xu3dCXRU5d348TuTmQxZh+yBhLAlgCCI7FsExAWoVagbLnWptVbtX7HqW239axG3Li6158WigitCWxVoqQWt7IgIBAImSBK2LGQZsk+W2d8T8e1rEWay3Tt38vt+5HDo6cy9z50k883c5bmGvsnxCgBAHqO8TQYAtCEAACAUAQAAoQgAAAhFAABAKAIAAEIRAAAQigAAgFAEAACEIgAAIBQBAAChCAAACEUAAEAoAgAAQhEAABCKAACAUAQAAIQydW67ly90dO6JAAA1/OglS0cXyycAABCKAACAUAQAAIQiAAAgFAEAAKEIAAAIRQAAQCgCAABCEQAAEKqTVwL714kL0gAA/nX7FAx8AgAAoQgAAAhFAABAKAIAAEIRAAAQigAAgFAEAACEIgAAIBQBAAChCAAACEUAAEAoAgAAQhEAABCKAACAUAQAAIQiAAAgFAEAAKEIAAAIRQAAQCgCAABCEQAAEIoAAIBQBAAAhCIAACAUAQAAoQgAAAhFAABAKAIAAEIRAAAQigAAgFAEAACEIgAAIBQBAAChCAAACEUAAEAoAgAAQhEAABCKAACAUAQAAIQiAAAgFAEAAKEIAAAIRQAAQCgCAABCEQAAEIoAAIBQBAAAhCIAACAUAQAAoQgAAAhFAABAKAIAAEIRAAAQigAAgFAEAACEIgAAIBQBAAChCAAACEUAAEAoAgAAQhEAABCKAACAUAQAAIQiAAAgFAEAAKEIAAAIRQAAQCgCAABCEQAAEIoAAIBQBAAAhCIAACAUAQAAoQgAAAhFAABAKAIAAEIRAAAQigAAgFAEAACEIgAAIBQBAAChCAAACEUAAEAoAgAAQhEAABCKAACAUAQAAIQiAAAgFAEAAKEIAAAIRQAAQCgCAABCEQAAEIoAAIBQBAAAhCIAACAUAQAAoQgAAAhFAABAKAIAAEIRAAAQigAAgFAEAACEIgAAIBQBAAChCAAACEUAAEAoAgAAQhEAABCKAACAUAQAAIQiAAAgFAEAAKEIAAAIRQAAQCgCAABCEQAAEIoAAIBQBAAAhCIAACAUAQAAoQgAAAhFAABAKAIAAEIRAAAQyiR0u0PEnMkJD9yQocFgvV6f19f2t8+nnP6H2+tzuX0ut9fp8rlcXmfbv33NrZ62Pw7vN/9o9dbb3W1/mr7+2+52e3wajFZvNPsydZrb43O6vC73N3+3Or11je7aRldNo7uuoe3vkzZHcWVrU4un06tAKCIAaGM0Gto+DIYZuvhyNDS5bXUuW63TVuuy1TnLTzlLq1pLbQ6H09vFJaMrTGEGU1hYwCVU17uKK1tPVLR+dbzpQJH9VJ0r4FMQ0ggAulNslCk2yjQ4LeLbC/X5lFN1zpJKR1Fpc2FJS2FJc3m1wyfxo4LeJVjNCVbzhUNilIuSFEWpqHYePGLfX9C488t6ezMfDnogAgDVGQxKUlx4Ulz4mGExp1dmb/EcLLLnFtr3FzYeO9lCDPQpNSE8NSH+0gnxbo8v53Djlpzazw7Ws5uoJyEACILoiLDJI62TR1oVRaltdO/Irdt+oC63wO7x8rlAj0xhhgnDYycMj3W5fZtzaj/YWHX0ZIseB4oOIgAIsrgY0xXTEq+YltjY7Pl0T836ndVHy3hz0SmzyXDphLbPBHu/anx/Y+Xerxp1OlC0DwGAXsREhs27KGneRUmFJc1rttg27a2VeU5RSBg7LGbssJgDRfYlH5QS7NDFdQDQnax+kQ/f3P/tX4+49uLkCAvfovo1KjP6lf8adt91/axR/CoZkvjpgk4lWs13zkt7+4kR82ckmbp8fipUYjAoV0xLfP2x8yaOiFVpFVAPAYCuWaNNd/8g/Y3/P3z6mDhdD1Q2a5TpyZ8Mvmt+GqkOLQQAISAlPvxXtw145u7BfRIsITBckQwG5eqZyS89MCTBahb5AoQkAoCQMe682Nd+OewHM5MNXb1gGWoZkhH54sIhfRPpdGggAAgl4WbjT+enPXt3Jr9m6lZqQvgLC7MG9v2Pq8GhTwQAoWfMsJiljwwbM/Sb64qhN/Gx5ufvy+qf2ktvA8MZCABCUmyU6Zm7B189MzkkRy9AdGTY4rsGW6M5PVTXCABCldFouGt+2sM39w8zckxAj1ITwn/940FmE18d/SIACG2XTohf9JNBlnC+k/VoxKCoe69J1+PI8DV+bBDyJgyP/c29mdERgee7h/bmTknkaI1uEQD0BMMHRj17T2ZkLxqgRw/ckNGLj2i6RADQQwztH/nsPYOZO0iHUuLDb7+irw4HBgKAnuO8AVFP3DGI2Qh06PvZiUlx4TocmHAEAD3KmGExP78xo0dtUo9gCjMsuDSlR2xKj0IA0NNcMj7+xstTe9pWhb45kxMSezNNkL5wmQZ6oFvn9iksad6d39Aztm31ZtsrH5Z2dFsMBsViNlrCjXExpsTe4RmpvQanRYzKjE6JD86uGFOYYf705NfWlnV0Q6AeAiBae95ZwoyGcLMh3Gxs+2MyWKNNCVbz6T8p8eED+0akJ1v0dimWwaA8euuAu3/zVWWNU+wX2OdTWp3eVqe33u4+Xt6659A3OUxPtswaF3/5pCD8Pj5zXNzrfyvzceNn3SAACMDj9bU4fC0O7+nHldkcZzzBbDL0T+2V2S/ywiExY4bG6OTq/+iIsF/c0v+hl4u83Gj+P5VWOd76qHzFhorLJibcfkUfLb9eiVbzqMzo3EJ7oG86aIQAoKtcbl9RaUtRacv6ndUGgzI4PXLiiNhLx8f3TQrynMDnD4pecEnKex9XdHULeyK3x/fRZ6e27a/9f9f1m6HhzXZmjYsnAPrBQWB0J59PKSppXrG+4rbF+T//Q+GGz6udrm8+OgTFzXNS+6UwJ+U5NTZ7nnnz+Ot/O6nZV2fyKCu3c9APAgC1fHnE/vx7xbcsyl+z1eZyB2e/rynMsHBBP95x/PvLvyr/9KFGx2atUaYMkqwbBADqqmlwLXm/9JZFeRs+r1Z3TecwcnD0rHHxQVl1CPlwc9VHn2n0BTp/cHQIvTI9GwGAFqrrXc+/V/zIkqKgnJZz+xV9ws18qwew5IPS8uozj/CrYSQB0A1+KqCdnK8af/LsoY931Wi3yq8lxYX/YEaSxisNOU6Xd+lqLXYEDe0fGXIvTk9FAKCpFof39ytOvLpG65PBr7k4mXniAtp5sP5ERWvAh3VRSny4kXv46AMBQBC8v7Hq8VePOJzanSAUG2W6YlpiEDY1pPh8yj/VPxJgCjMkMSeEPhAABMeuvIZFy465PdqdHXT1zGQmCg1oW25dwMd0XZ/EIF8jgtMIAIJmz6GGZ948rtmVuvGx5uzRvYO2tSHCVuusqFZ9/ozUhODMR4QzEAAE0/bcule0OgNdUZQrszkUHNjhE02BH9Q1Mdy/Ux8IAIJs7Vbbdk12OyhK2z3KuTA4oHL1PwH0svDOowt8GRB8L7xXrNn1AbPGxwV/g/XNVqf6LqBe4dy9WRcIAILP3uJ5cVWxNuO4eCxXBQfQ+r8zv6qHe8TrBAGALuR81bgrT4v7t6QmhA9Oi9DFNuuV06X6qVnhZoNet14WAgC9WLq61KPJ3P2TRlr1ss26pMG7syOoc8Ti3wgA9KK0yvGJJrNETBpBAPyJsKi+g16DvUxoDwIAHVmzxabBaLL6RUT2Uv09LnQlx6l+6/ZWDS8Chx8EADpy9GTLwSOq3y/QaDScPyhKR5utMxpcpqvlLCAgAAgZa7dq8SFgZCZT0p/TeQNUr2NDsydkviN7ND4BQF++yGvQ4C6SQzOYkfjs+iZZEtWfqa1CkxsPICACAH1pdXr3Fai+FygznQCcXfYFWkyXVH5K9WvN0B4EALqz86DqE1JGR4alxDMf2ZkMBmXOlAS1vyHcHp8GFxujPQgAdGf3oUYNxpSR2kuDtYSWmWPj+qo/UXNFtdOn+qVmaBcCAN2x1TprG91qDystiSnp/0OExfjjq9LUftkVRTl0XPXZRtFOBAB6VFjSrPaw0pMJwH+4//qMRKvqVwAoivKl+mf6op0IAPTo8AnVA5ASxzGA/3PT7NSLx2k0T6oGl3qgnUztfBygpePlLWqvLkGT33b1z2BQfjinz82zU7UZar3dXVrl0GZdCIgAQI+qalU/TTCeACiKNdr0wIKMKaO0mxxpx4F6PX7DSUUAoEe2Wpfaw+odLfqb32wyzJmceOv3+sREajot0sY9NWp/ZdF+on8GoFu1jS63x2cKU3HWeKPREGExtqh/8xO96ZfSa9b4uNmTEuJjtTjk+222WicHAHSFAECPfD6ltsGVpPJx2qiIsB4cAINBCTcZLeHGuFhTotXcPzViUFrEBVnRQbwCbuPeWq4A0BUCAJ1yqH9fqsi2ie9V39fUdfNnJM2fkdT15QSXy+1bq8l032g/TgOFTmkwZbzJpOIuJpxh/c7qU/UhkFtRCAB0SoM5QVU9xoBvc3t8q/5VyWuiNwQAOqXBbWMJgGb+ts1mU//UXnQUAYBOGQ2q75/hgKQ2Kmucb64r12Zd6BACAJ0KN6seALeHSSm18OLKYg2O6KATCAB0yhKu+jenhwCo76PPqnMOazG/NzpB9Z8xoHMsZtW/OZ1ub+fGhnbKP9b03++XtPPB0J7qP2NA50RYVP/mbG4lACqqrHE+8dpRl5v9bPql+s8Y0AmmMENcjOoTFTS1eDoxNrSHvcXz2NIj9XbVb+yDruBKYOhRgtWs9klAbo9PgzNNZaprdD+6pOhEeavMzQ8hBAB6pPYsQIrS9ialxy0PfZU1zkf+u6jMxqT/IYAAQI80mLCsmmkJVFBU2vL4q0dO1THlQ2ggANCjwWkRag+LAHS7tVttr64p46hvCCEA0KMhGZFqD6uihn0U3cbe7Pn9ihOfHeRuXyGGAEB3DAYlq5/qASjjzrTdwedTNnxevXzdSY6phCICAN3JSOmlwUUAHKXsui+P2pd8UFZU0tz1RSEoCAB0Z8KIWA3GVFzBSYqdt7+g8f2NVV/kN3R+EdABAgDdmTzSqvaY6hrd3JykE9we35ac2vc3Vh0pa+nE06E3BAD6Yo0yjRgYrfaYikrZa9EBbo9vX0Hj1n11O3Lr7Fw+3YMQAOhL9oW91b4GWFGUgmICEFhljfPgEfv+gsadB+sbm5k2owciANCXK7O1uPv5gSN2fW22PtQ0uEoqHcfLWw6faD5QZK/iHl49HQGAjoweEjOgTy+1B+Tx+vKPNqm9Fl1xe3wut8/p9rrcPpfb2+rw1tndtQ3u2kZXbaO7tsFVZnMUV7ba+TVfGAIAHZk3XYtf/7863hxaN6havdn2yoelOvo6oadgOmjoxfCBUVPUP/9HUZRdeVywCrQhANAFg0G5+wfp2gxlVx5nrwMEALoxa1z80P6qT/+gKMpJm+PYSc5hBwgA9CEpLvzuqzX69f/TPbX62Ggg+NgFhCAzGg2P3to/JjJMm3Fs2lujzYoA/SMACLLbvtfn/EGqX/p72pdH7KVMAgr8LwKAYLoyO2nBpSmajWDttlOarQvQPwKAoLlkfPy912i0619R2i5z3ZFbF7StBfSHC8EQHJdPSli4oJ8G0/782/sbq9weX3C2FtAlAgCtGQzKj69Ku/biZC1X3NDkXred/T/AfyAA0JQ12vTQTf0nanLLl2/766dVoTX9A6ABAgDtTB8T97Nr061RWn/XVdU6V2+xabedQIjQ+kcRMqUlWe6cl6bNVD/f9ca6cqfLK/OVB/wgAFBX30TLTbNTZ42LMxoN6q7pHA4U2Tfu4eIv4CwIAFRhMChjh8VePil+2gW9w4L01q8oisvte2lVsY9zfwACALUZjYahGZGTzrdeOiE+sbdZ7dUF9O76ci79Bc6FTwDoKovZ2L9Pr6x+kWOGxlw4JCZaq1l9AvryiH3VJ5UBHwaIRQAQgNFosJgN4Saj2WywmI3WaFOC1Xz6T2p8+MC0iPQkS7D27/thb/H85p0T7PwB/CAAos2fkTR/hhZ3YdSYz6c899bxyhqnxusFQgtzAaEHeuuj8i/yue0XEOjzfaAHACHm0901Kz+uCLFBA8FAANCj5BxufP49zvsE2oUAoOc4dLxp0etHmfITaCcCgB7i8InmX75ypMXBlA9AexEA9AT5x5oeXVLU1OLpCRsDaIXTQBHydn1Z/9Qbxx1M9wZ0EAFAaNvwefVLq0o8Xqb7ATqMACBUeby+pavL1jDRP9BZBAAhqa7R/fSbx3IL7SE5ekAfCABCz64v659fWVzX6A69oQN6QgAQSloc3tfWlnF7d6BbEACEjO25dUs+KD1V5wqZEQP6RgAQAkoqW5euLmN+N6B7EQDomq3W+c76io931Xg50RPobgQAOlVmc3y4qWrDrhonV3gB6iAA0BefTzlQZF+71bbjQB338wJURQCgF7Za5ye7azbsrCmvduhlTECPRgAQZGU2x47cuh0H6r860cSv/ICWCACC4FS960ChfX9hY26Bnd/3gWAhAFCd1+urqHaeqGgtKm0uKGkpKmmurudcfiD4CAC6jc+n1Da6bHUuW63TVuuy1TlP2hwlVY7yUw7u0gXoEAFAG59P8fp8Pl/bFJs+X9v/dLm9LrfP5fY5v/6H0+V1unzNrZ6v/3ibHW3/sLd4GuyeOrur3u6ut7sbmjxMywyEEAKga//cWf3PndW6HiIUvkwIVdwSEgCEIgAAIBQBAAChCAAACEUAAEAoAgAAQhEAABCKAACAUAQAAIQiAAAgFAEAAKEIAAAIRQAAQCgCAABCEQAAEIoAAIBQBAAAhCIAACAUAQAAoQgAAAhFAABAKAIAAEIRAAAQigAAgFAEAACEIgAAIBQBAAChCAAACEUAAEAoAgAAQhEAABCKAACAUAQAAIQiAAAgFAEAAKEIAAAIRQAAQCgCAABCmYRuN0JNVFTUBaNGjho1auSo89PT0mJjY2JiYqKjo91ud2urw+FotdvtlVW2yoq2/0qKSwsKCwsLi5qamrprQ61Wa/a0qaNHXzB06JC+ffvGx8dFRER4vd7m5pbq6lPFxSV5efm7dn3xxe49Ho+nu1YKqIoAQO9GjRp54w0L5s6dExHR67tjDQsLs1gsihKbnJw8aNCgMx5w8mT5wYMH9+bs27tnb17+oc69NU+bNvWWH9500UXZYWFhZyw/LCzMajVbrbGDBg2aMWP6vffeXV1ds3rN2mXLlp86Va33VxbiGfomx3fiRVi+0OHnWT96ydKJZQJnSEpKeubpJ2fMmN4tr0xtbe2EiVM7tKjMzMGLn/z1uHFjO/QsRVFaWlqXLPnTa68v61xygLPq9jdejgFApy677NJ/fvT37nr3VxSlV6+zfIDw4/rrrl275oNOvPsrihIR0evBBxeuWPFWXFycTl9fQCEA0KX5867648svWq2xwRrdAwvve+qpReHh4V0ZwNgxY/76l5UpKSldWQigHj4BQHcuvHD0M88sNhqD9s15x49uv+een3bL69K/f8byZa/GxsZ0y9KA7hW0nzHgrMxm83PPPmUyBe30hHHjxj788M+78aszZEjW008t7sYFAt2FAEBf5s+76rsn82jGbDY//dSi757t00WzZ1925ZVXdHEhQLcL2u9ZwFndeOMC/6+M1+vdtGnL5s1b8g8dOnnyZFNTk9Ppio6Oio6O6d3bOmjQoCFDModkZV144ehOHIBtT36Ki0teX7b8s892VlZWGY3G9PS0GTOm//iO2/2v7r8efvCTT/7V0tLK1x36QQCgI2lpfUeMGO5nQMeOH7/33vsKC4vOeEx9fUN9fUNZWVleXv7p/8tgMAwfft6UKZOnX5Q9fvy4dh5RuOXWm/2/HFu3br/3Z/e1tv7f+3hBQWFBQeHq1WveenN5VlbmuZ6ekpJyw4IFy994U0cvN8RjFxB0ZOzYMX5G43K57rzzp9999z8rn8+Xl5f/2mvLbv7hbTNmXvL88y8VFh3xv6mZmYOHDhni5zHV1TU/f/Chb7/7/5vNdur+hT93u91+nv7DH97Yzg4B2iAA0JHBgwf7Gc22bdtPnCjuxHDLyyv+tPTVq6++zv9zp0ye5P8Bf/7zX+rrG871mMLCoo0bN/lZQnp6+sQJ4zsxfkAlBAA6kprq75T54uISVcc64vwR/pe/dev2Lj5gzpzZqm4C0CEEADoSGRHpZzS9e/dWdawZGRn+l19QWOj/AYcLCvw/IDu7Y3NRAKoiANARt9vlZzQzZ85QtQEJ8f6mbfB6vXa73f+L5WcH0Wnp6elcGAz9IADQkdq6Oj+jsVpjl72+tF+/fiqN2GLp2GRB32UwGAKObeTIADuaAM0QAOiIrcrmfzSjRo38eMM//vDSC5dddml0dHT3Dt3/OTxGozHgGtsz5YP/A92AlrgOADqyb39uwNGYTKa5c2fPnTvb6/UWFBTu27d///7c/bkHjh075vP5Aj7dj/qGekXx9/EiKyszJ2efnyUMycoKOICBAwYEfAygDQIAHdm3b39ra2s75202Go3Dhg0dNmzoDTdcryht+98PHDiQs2//7t17cnL2uVz+DiecVWlJ2cjzz/fzcmRPm+o/ANnZ0wK+molJiQEfA2iDXUDQEYfDsXr12s4NyGqNzc6edv99P3v3nTf37vn8Dy+9cOklszo0q8+XeXn+V3399dfFxJxzXs9BgwZdcsnFAQefmJAQ8DGANggA9OXV15b53xffHhEREXPnzl6y5I9bt3x6++23tnNa/x07PvO/8KSkxBee/+3Xd6A8U2Jiwssvv9CeSUwjo/yd6gpoiQBAX0pLS5997rfdNabk5ORfPvqLDevXTWjHJbh5eflHjx71v+oZM6av+/uaBddfl5HRz2KxREREZGVl3nnnHev+vtb/NBL/Fm7u0k1mgG7EMQDozttvvztkSNb1113bXSNLT09/5+03nlz89IoVK/0v84033l68+Nf+HzNgQP+Aj/HDbOaHDnrBJwDo0WOPPfHiSy938ayebzMajU88/ljAffR/ff+DgoIAl/t2USeOTgMqIQDQqSVL/nTd9TceOPhld43PYDD8/ne/6dMn1c8CPR7PQw//wuFwdNdKv6u1VcWFAx1CAKBf+/fnXnPN9ff+7P7PPtvZLZ8GoqKi7rzzDv8bfOjQVw8+9AuPx6PS69LY2KjSkoGOIgDQNZ/P9/HHn9x62x2zLpn93HO/27Zt+1mn42+/6669xs+pnKdt2PDxXXfdE3Bin7Py+Xz+z2Kqqqpq/2gBVREAhIaSkpJly9/40R0/GTtu0o033fLii3/YunV7wNnZvstisfi/7cxpW7Zuu2re1bm5Bzr06pSXV9x2+4/9/45fUVHZoWUC6uGEBIQYp9O5e/ee3bv3KMo3FwNPnDhh2tSpU6ZMas9p+IqiTJwwfvPmLQE3u6ys7JprF8ycOeOeu+8aPfoC/4+vrq55590Vb731TlhYmP+bAxcWnXk/SyBYCABCmNfrzc8/lJ9/6I033rJaYxcsuP6nd90ZcMq2tLS09m/zpk2bN23aPHDAgEmTJ06aOHHAgP5xbdruTFBXV287Zdu3L/fznZ9v3bb99KHjgBccHD4c4J4BgGYIAHqI+vqGpUtfW79+w6qVKxIT/U230Pvrt+8OOXb8+LHjx1eu/HPAZ82YfpGfxzgcjvz8QwEXAmiDYwDoUU6cKP7Dy3/0v0kx3T2P9Lf5v9Rg794cVc8xBTqEAKCn2bZth/9NcjqdKm3zrFkzBw4c6GfhGzdtVmnVQCcQAPQ0zc3N/jepoaFBjW02mUwL77/Pz5I9Hs+6df9QY9VA5xAA6MiM6Re9+OLvx44Z05UxZWVl+n/6yZPlXVn+ufzqV48MGzbUz5L/9a9Pq6tr1Fg10DkEADpiNpuv+N7cVaveXbvmg2uvvTrgFVvfZTAYAl7r+9Xhw/63ecW7b02cOKH9r4vRaHzggftvvulG/0955U+vtn+ZgAYIAPRo+PDznnl68Re7dixf9uqCBdclte8uWlFRUc8997T/83AUpe1IrP9tnjBh/LvvvLly5bvz5l0ZERHh/8HDhg1dvuzVe+6+y//DPv74k7y8fD2+1hCM00ChXyaTKTt7Wnb2tCcXPVFSUpqXl5+Xn3/o0CGb7VRDQ0NdXX1ra6vFYklMTMjMzJw6ZfJVV33farX6354TJ4rbOd/nuLFjxo0ds+jXj2/btn3P3pzc3AOVlZW1tbVer693794pKcnjx43Lzp46deqUgK9gc3Pz4qeeCfgwQGMEACHAYDBkZPTLyOg3Z87lXRzue++t6tASIiMjL7/8sssvv6xDzzrDokVPMQMEdIhdQBCkoqJy5arAF3N1rxUrVn64ek33LhPoFgQAUni93scee7ylpUXLDV637h9PLn5ayzUC7UcAIMVzv/ndlq3btNzalSv//NDDj3i9Xi1XCrQfxwCgI16fKu+VTqfzySef/vNf/qrZpjY1NT377G+1XCPQCXwCgI58+ummefOvWfLK0qKiI901rF27vpj/g2s79F584023bN8eYD6Jc/F6vR99tH7O3O93aI1AUBj6Jsd3YsXLF/q7r+mPXrJ0YpnAtw0cMGDK1Mljx1w4ZsyYtLS+HX1x7Hb7pk2b33tv1Z5AZ/2fy4gRw6++ev7syy9LSkpqz9pra2s/+mj9O++uOHLkaHseD3RUt7/xEgCEgJSUlPPOG9a/f8bX+qWmpkRHRUV+zWKxuN1uh8NRV1dns506caK4sKgoJ2dfbu4Bl8vV9W0zGo2jR18w+oILRowYnpWV2bt379jYmIiICIfD0dTUXFlZWVxckpefv2f33v25uerdSRhQlO4PAMcAEAIqvxaUgXq93pycfTk5+4KydkBVHAMAAKEIAAAIRQAAQCgCAABCEQAAEIoAAIBQBAAAhCIAACAUAQAAoQgAAAhFAABAKAIAAEIRAAAQigAAgFAEAACEIgAAIBQBAAChCAAACEUAAEAoAgAAQhEAABCKAACAUAQAAIQiAAAgFAEAAKEIAAAIRQAAQCgCAABCEQAAEIoAAIBQBAAAhCIAACAUAQAAoQgAAAhFAABAKAIAAEIRAAAQigAAgFAEAACEIgAAIBQBAAChCAAACEUAAEAoAgAAQhEAABCKAACAUAQAAIQiAAAgFAEAAKEIAAAIRQAAQCgCAABCEQAAEIoAAIBQBAAAhCIAACAUAQAAoQgAAAhFAABAKAIAAEIRAAAQigAAgFAEAACEIgAAIBQBAAChCAAACEUAAEAoAgAAQhEAABCKAACAUAQAAIQiAAAgFAEAAKEIAAAIRQAAQCgCAABCEQAAEIoAAIBQBAAAhCIAACAUAQAAoQgAAAhFAABAKAIAAEIRAAAQigAAgFAEAACEIgAAIBQBAAChCAAACEUAAEAoAgAAQhEAABCKAACAUAQAAIQiAAAgFAEAAKEIAAAIRQAAQCgCAABCEQAAEIoAAIBQBAAAhCIAACAUAQAAoQgAAAhFAABAKAIAAEIRAAAQigAAgFAEAACEIgAAIBQBAAChCAAACEUAAEAoAgAAQhEAABCKAACAUAQAAIQiAAAgFAEAAKFMamz38oUONRYLAOhGfAIAAKEIAAAIRQAAQCgCAABCEQAAEIoAAIBQBAAAhCIAACAUAQAAoQx9k+OFbjoAyMYnAAAQigAAgFAEAACEIgAAIBQBAAChCAAACEUAAEAoAgAAQhEAABCKAACAUAQAAIQiAAAgFAEAAKEIAAAIRQAAQCgCAABC/Q+Bss9W25k6qwAAAABJRU5ErkJggg==">
+<title>QCM Fondements du droit privé européen</title>
+<style>
+  :root {
+    --bg: #1a1612;
+    --border: #b8860b;
+    --gold: #d4a843;
+    --white: #f5f0e8;
+  }
+  * { box-sizing: border-box; -webkit-tap-highlight-color: transparent; }
+  body {
+    margin: 0;
+    background: var(--bg);
+    color: var(--white);
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+    min-height: 100vh;
+    padding: env(safe-area-inset-top) env(safe-area-inset-right) env(safe-area-inset-bottom) env(safe-area-inset-left);
+  }
+  .container { max-width: 640px; margin: 0 auto; padding: 20px 16px 60px; }
+  h1 {
+    font-size: 1.3em;
+    text-align: center;
+    color: var(--gold);
+    border-bottom: 2px solid var(--border);
+    padding-bottom: 14px;
+    margin-bottom: 20px;
+  }
+  .screen { display: none; }
+  .screen.active { display: block; }
+
+  .setup-field { margin-bottom: 18px; }
+  .setup-field label {
+    display: block;
+    margin-bottom: 6px;
+    color: var(--gold);
+    font-size: 0.95em;
+  }
+  select, button {
+    width: 100%;
+    padding: 12px;
+    border-radius: 10px;
+    border: 2px solid var(--border);
+    background: #241f19;
+    color: var(--white);
+    font-size: 1em;
+  }
+  button {
+    background: var(--border);
+    color: #1a1612;
+    font-weight: bold;
+    cursor: pointer;
+    margin-top: 10px;
+  }
+  button:active { opacity: 0.85; }
+  button.secondary {
+    background: transparent;
+    color: var(--gold);
+  }
+
+  .score-bar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 14px;
+    font-size: 0.9em;
+    color: var(--gold);
+  }
+  .progress-track {
+    height: 6px;
+    background: #2e2820;
+    border-radius: 3px;
+    overflow: hidden;
+    margin-bottom: 16px;
+  }
+  .progress-fill {
+    height: 100%;
+    background: var(--border);
+  }
+
+  .q-chapitre {
+    font-size: 0.8em;
+    color: var(--gold);
+    text-transform: uppercase;
+    letter-spacing: 0.04em;
+    margin-bottom: 6px;
+  }
+  .q-text {
+    font-size: 1.1em;
+    margin-bottom: 16px;
+    line-height: 1.4;
+  }
+  .option {
+    border: 2px solid var(--border);
+    border-radius: 10px;
+    padding: 12px 14px;
+    margin-bottom: 10px;
+    cursor: pointer;
+    line-height: 1.35;
+  }
+  .option .letter { font-weight: bold; color: var(--gold); margin-right: 8px; }
+
+  .validate-btn { margin-top: 8px; }
+
+  .explication-box {
+    margin-top: 18px;
+    padding: 14px;
+    border-radius: 10px;
+    border: 2px solid var(--border);
+    background: #241f19;
+    line-height: 1.45;
+    font-size: 0.95em;
+  }
+  .explication-box .verdict { font-weight: bold; margin-bottom: 6px; }
+  .verdict.correct { color: #6fae6f; }
+  .verdict.incorrect { color: #c76b6b; }
+
+  .recap-item {
+    border-bottom: 1px solid #332b20;
+    padding: 10px 0;
+    font-size: 0.95em;
+  }
+  .recap-item .n { color: var(--gold); font-weight: bold; }
+  .score-final {
+    text-align: center;
+    font-size: 1.6em;
+    margin: 20px 0;
+    font-weight: bold;
+  }
+</style>
+</head>
+<body>
+<div class="container">
+  <h1>QCM &mdash; Fondements du droit privé européen (M2, S9)</h1>
+
+  <div id="screen-setup" class="screen active">
+    <div class="setup-field">
+      <label for="select-chapitre">Chapitre</label>
+      <select id="select-chapitre">
+        <option value="TOUS">Tous les chapitres (30 questions)</option>
+        <option value="Les obligations : notion, contrats et vices du consentement">Les obligations : notion, contrats et vices du consentement</option>
+<option value="La propriété">La propriété</option>
+<option value="La chose et la possession">La chose et la possession</option>
+<option value="La famille archaïque : pater familias, mariage, successions">La famille archaïque : pater familias, mariage, successions</option>
+<option value="La famille classique et l'influence chrétienne">La famille classique et l'influence chrétienne</option>
+<option value="Sources du droit romain et redécouverte médiévale">Sources du droit romain et redécouverte médiévale</option>
+      </select>
+    </div>
+    <button onclick="startQuiz()">Commencer le QCM</button>
+  </div>
+
+  <div id="screen-quiz" class="screen">
+    <div class="score-bar">
+      <span id="score-label">Question 1</span>
+      <span id="score-count">0 bonnes réponses</span>
+    </div>
+    <div class="progress-track"><div class="progress-fill" id="progress-fill"></div></div>
+    <div class="q-chapitre" id="q-chapitre"></div>
+    <div class="q-text" id="q-text"></div>
+    <div id="options-container"></div>
+    <button class="validate-btn" id="validate-btn" onclick="validateAnswer(currentIndex)">Valider</button>
+    <div id="explication-container"></div>
+    <button class="secondary" id="next-btn" style="display:none" onclick="nextQuestion()">Question suivante</button>
+  </div>
+
+  <div id="screen-recap" class="screen">
+    <div class="score-final" id="score-final"></div>
+    <div id="recap-list"></div>
+    <button onclick="restartQuiz()">Recommencer</button>
+  </div>
+</div>
+
+<script>
+const ALL_QUESTIONS = [{"id": "FDPVE-078", "chapitre": "Les obligations : notion, contrats et vices du consentement", "difficulte": "moyen", "type": "QCU", "question": "Selon Gaius, quelle crainte (metus) peut justifier l'annulation d'un contrat ?", "options": {"A": "Une crainte importante, de celles qui ébranleraient un homme ou une femme ferme de caractère, et non celle qui ferait peur à un homme déjà lâche", "B": "Seule la crainte d'un recours en justice par l'autre partie est retenue", "C": "Seule la crainte révérentielle envers le pater familias est retenue, quelle que soit son intensité", "D": "N'importe quelle crainte, même légère, suffit à annuler le contrat"}, "reponse": "A", "explication": "Gaius précise que ce n'est pas la crainte qui ferait peur à un homme déjà lâche qu'il faut retenir, mais celle qui ébranle un homme ou une femme ferme de caractère ; la crainte d'un recours en justice, en revanche, ne suffit pas à elle seule.", "piege": true, "num": 1}, {"id": "FDPVE-049", "chapitre": "La propriété", "difficulte": "difficile", "type": "QCU", "question": "Qui propose, le premier, une définition abstraite de la propriété comme « le droit de disposer parfaitement des choses corporelles, à moins que cela ne soit prohibé par la loi » ?", "options": {"B": "Bartole de Sassoferrato, au 14e siècle", "A": "Gaius, au 2e siècle", "C": "Ulpien, au 3e siècle", "D": "Pothier, au 18e siècle"}, "reponse": "B", "explication": "C'est Bartole de Sassoferrato, au 14e siècle, qui pose le premier cette définition abstraite de la propriété, reprise ensuite par Pothier au 18e siècle, dont s'inspireront les rédacteurs du Code civil.", "piege": true, "num": 2}, {"id": "FDPVE-046", "chapitre": "La chose et la possession", "difficulte": "difficile", "type": "QCU", "question": "Que signifie la formule romaine des vices de la possession « nec vi, nec clam, nec precario » ?", "options": {"C": "Sans violence, sans clandestinité, sans précarité", "A": "Sans préteur, sans juge, sans interdit possessoire", "B": "Sans titre, sans bonne foi, sans publicité", "D": "Sans corpus, sans animus, sans usucapion"}, "reponse": "C", "explication": "« Nec vi, nec clam, nec precario » signifie sans violence, sans clandestinité, sans précarité : ce sont les trois vices qui caractérisent une possession de mauvaise foi, non protégée par les interdits possessoires.", "piege": false, "num": 3}, {"id": "FDPVE-059", "chapitre": "La propriété", "difficulte": "difficile", "type": "QCU", "question": "Quels délais l'usucapion suppose-t-elle selon la codification de Justinien, pour un immeuble dont le propriétaire est absent (par exemple à l'étranger) ?", "options": {"D": "20 ans", "A": "1 an", "B": "3 ans", "C": "10 ans"}, "reponse": "D", "explication": "Pour les immeubles, Justinien fixe un délai de 10 ans si le propriétaire est présent dans la même province et aurait pu se manifester, et de 20 ans si le propriétaire est absent.", "piege": false, "num": 4}, {"id": "FDPVE-021", "chapitre": "La famille archaïque : pater familias, mariage, successions", "difficulte": "moyen", "type": "QCU", "question": "D'après la loi des XII Tables, à partir de combien de ventes successives d'un fils par son pater familias celui-ci est-il définitivement émancipé ?", "options": {"A": "La 3e vente", "B": "Il n'existe aucune limite au nombre de ventes", "C": "La 1ère vente", "D": "La 5e vente"}, "reponse": "A", "explication": "Si un fils a été vendu à 3 reprises, il rachète chaque fois sa liberté grâce à son pécule, et à la 3e vente, il est définitivement émancipé, c'est-à-dire libéré de l'autorité de son pater familias.", "piege": false, "num": 5}, {"id": "FDPVE-065", "chapitre": "Les obligations : notion, contrats et vices du consentement", "difficulte": "moyen", "type": "QCU", "question": "Qu'est-ce que la manus iniectio, à l'époque archaïque, en cas de non-paiement d'une dette ?", "options": {"B": "La possibilité de se saisir de la personne du débiteur et de le réduire en esclavage", "A": "Le mécanisme d'annulation automatique des dettes après 60 jours", "C": "L'action permettant au mineur de 25 ans d'annuler son engagement", "D": "La procédure permettant au préteur de saisir les biens du débiteur"}, "reponse": "B", "explication": "La manus iniectio (« mise de la main sur le débiteur ») est une des actions les plus anciennes : au bout de 60 jours sans paiement, le créancier pouvait se saisir de la personne du débiteur et la réduire en esclavage, la personne du débiteur servant de gage de sa propre dette.", "piege": false, "num": 6}, {"id": "FDPVE-023", "chapitre": "La famille archaïque : pater familias, mariage, successions", "difficulte": "facile", "type": "QCU", "question": "Quelle est la différence entre la famille agnatique et la famille cognatique ?", "options": {"C": "La famille agnatique compte la parenté uniquement par les hommes, la famille cognatique compte aussi par les femmes", "A": "La famille agnatique naît du mariage, la famille cognatique de l'adoption", "B": "La famille agnatique concerne les esclaves affranchis, la famille cognatique les citoyens", "D": "La famille agnatique est reconnue sous l'Empire, la famille cognatique sous la République"}, "reponse": "C", "explication": "La famille agnatique est la parenté juridique comptée uniquement par les hommes (les agnats), tandis que la famille cognatique compte aussi la parenté par les femmes (les cognats).", "piege": false, "num": 7}, {"id": "FDPVE-036", "chapitre": "La famille classique et l'influence chrétienne", "difficulte": "difficile", "type": "QCU", "question": "Quelle est la différence entre l'annulation et le divorce, selon la distinction posée dans le cours ?", "options": {"D": "L'annulation remet les époux dans la situation d'avant le mariage, comme s'il n'avait jamais existé ; le divorce tient compte du mariage et y met fin", "A": "L'annulation suppose une faute, le divorce peut être prononcé sans faute", "B": "L'annulation est prononcée par le juge civil, le divorce par le juge ecclésiastique", "C": "L'annulation est réservée aux couples sans enfants, le divorce aux couples avec enfants"}, "reponse": "D", "explication": "L'annulation remet les époux dans la situation d'avant le mariage, comme si celui-ci n'avait jamais existé, alors que le divorce tient compte du mariage qui a eu lieu et y met fin ; c'est pourquoi le mariage putatif protège les enfants en cas d'annulation tardive.", "piege": false, "num": 8}, {"id": "FDPVE-014", "chapitre": "Sources du droit romain et redécouverte médiévale", "difficulte": "moyen", "type": "QCM", "question": "Parmi les quatre ouvrages suivants, lesquels composent la compilation de Justinien (Corpus Juris Civilis) ? (plusieurs réponses possibles)", "options": {"A": "Le Digeste", "B": "Le Liber Pauperum", "C": "Les Institutes", "D": "Le Codex"}, "reponse": "ACD", "explication": "Le Corpus Juris Civilis comprend le Codex, le Digeste (ou Pandectes), les Institutes et les Novelles ; le Liber Pauperum est un recueil anglais rédigé par le juriste Vacarius, sans rapport avec la compilation de Justinien.", "piege": true, "num": 9}, {"id": "FDPVE-047", "chapitre": "La propriété", "difficulte": "moyen", "type": "QCU", "question": "Dans l'action sacramenti in rem de l'époque archaïque, le droit obtenu par le vainqueur du procès est-il opposable à tous ?", "options": {"B": "Non : le droit n'est opposable qu'à celui qui a perdu le procès, pas aux tiers", "A": "Oui, mais seulement si le bien est un immeuble", "C": "Non : aucune décision n'est jamais rendue, seule la saisine de la chose compte", "D": "Oui : dès la décision du juge, le droit vaut en vertu du droit des Quirites contre tous"}, "reponse": "B", "explication": "Dans l'action sacramenti in rem, le droit est d'abord relatif : le juge tranche entre les parties au procès et le droit accordé n'est opposable qu'au perdant, pas à tous les tiers ; ce n'est que plus tard, avec la formule « en vertu du droit des Quirites », que le droit de propriété devient opposable à tous.", "piege": true, "num": 10}, {"id": "FDPVE-007", "chapitre": "Sources du droit romain et redécouverte médiévale", "difficulte": "moyen", "type": "QCU", "question": "Quel événement de -494 conduit à la création du Tribun de la Plèbe ?", "options": {"A": "Les sécessions de la plèbe, les soldats plébéiens refusant de partir au combat", "B": "Le renversement de Tarquin le Superbe", "C": "La rédaction de la loi des XII Tables", "D": "La création de l'assemblée de la plèbe et des plébiscites"}, "reponse": "A", "explication": "En -494, les soldats plébéiens refusent de partir au combat et menacent de fonder leur propre cité rivale (sécessions de la plèbe) ; pour éviter cette crise, les patriciens acceptent la création du tribun de la plèbe.", "piege": false, "num": 11}, {"id": "FDPVE-069", "chapitre": "Les obligations : notion, contrats et vices du consentement", "difficulte": "moyen", "type": "QCU", "question": "Quelle est la véritable alternative à la saisie de la personne du débiteur, apparue à l'époque classique grâce au préteur ?", "options": {"B": "La saisie des biens (du patrimoine) du débiteur, en lui laissant toutefois quelques biens pour continuer à travailler", "A": "L'abolition pure et simple de toute possibilité d'exécution forcée", "C": "Le transfert automatique de la dette à ses héritiers sui iuris", "D": "La transformation systématique de la dette en obligation naturelle"}, "reponse": "B", "explication": "À l'époque classique, le préteur crée une véritable alternative à la saisie de la personne : la saisie des biens du débiteur, en lui laissant quelques biens (comme ses outils) pour qu'il puisse continuer à travailler et à rembourser progressivement.", "piege": false, "num": 12}, {"id": "FDPVE-005", "chapitre": "Sources du droit romain et redécouverte médiévale", "difficulte": "moyen", "type": "QCU", "question": "Que signifie le titre de « princeps » pris par Octave Auguste en -27 ?", "options": {"C": "Le premier des citoyens, à la fois citoyen comme les autres et premier d'entre tous", "A": "Le général victorieux à la guerre", "B": "Le grand prêtre du culte impérial", "D": "Le maître absolu (dominus)"}, "reponse": "C", "explication": "Le titre de princeps (« le premier ») est révélateur de l'ambiguïté du régime : il signifie à la fois qu'Octave reste un citoyen comme les autres (façade républicaine) et qu'il est le premier d'entre tous (réalité monarchique).", "piege": true, "num": 13}, {"id": "FDPVE-040", "chapitre": "La chose et la possession", "difficulte": "moyen", "type": "QCU", "question": "Que sont les res nullius en droit romain ?", "options": {"D": "Des choses qui n'appartiennent à personne mais pourront appartenir à quelqu'un, comme les animaux sauvages capturés", "A": "Des choses hors commerce consacrées aux dieux, comme les temples", "B": "Des choses nécessaires aux fonctions publiques, comme les rues et les ponts", "C": "Des choses fongibles que l'on rend par équivalent"}, "reponse": "D", "explication": "Les res nullius sont des choses qui n'appartiennent à personne, mais qui pourront appartenir à quelqu'un, comme les animaux sauvages (appartenant à celui qui les capture) ou les trésors vraiment oubliés.", "piege": false, "num": 14}, {"id": "FDPVE-038", "chapitre": "La famille classique et l'influence chrétienne", "difficulte": "moyen", "type": "QCM", "question": "Parmi les causes suivantes, lesquelles permettent un divorce « sans faute » à partir de Justinien ? (plusieurs réponses possibles)", "options": {"A": "La folie de l'un des époux", "B": "L'entrée en religion d'un des époux avec vœu de chasteté", "C": "L'adultère de l'épouse", "D": "L'impuissance définitive du mari"}, "reponse": "ABD", "explication": "Le divorce sans faute, à partir de Justinien, peut être fondé sur la folie d'un époux, la disparition ou captivité du conjoint, l'entrée en religion avec vœu de chasteté, ou l'impuissance définitive du mari ; l'adultère de l'épouse reste en revanche une cause de divorce pour faute.", "piege": true, "num": 15}, {"id": "FDPVE-008", "chapitre": "Sources du droit romain et redécouverte médiévale", "difficulte": "facile", "type": "QCU", "question": "Combien de Tables composent finalement la loi dite « des XII Tables » ?", "options": {"C": "12 (10 Tables en -451, puis 2 Tables supplémentaires en -449)", "A": "10, gravées en une seule fois en -451", "B": "5, correspondant aux cinq actions de la loi", "D": "17, d'où le surnom de « loi des XVII Tables »"}, "reponse": "C", "explication": "La loi est d'abord gravée sur 10 Tables en -451, puis complétée par 2 Tables supplémentaires en -449, d'où le nom de loi des XII Tables.", "piege": false, "num": 16}, {"id": "FDPVE-039", "chapitre": "La chose et la possession", "difficulte": "facile", "type": "QCU", "question": "Quelle est la différence essentielle entre un droit réel et un droit relatif (droit des obligations) ?", "options": {"A": "Le droit réel est opposable à tous (caractère absolu), le droit des obligations ne lie que celui qui s'est engagé", "B": "Le droit réel est temporaire, le droit des obligations est perpétuel", "C": "Le droit réel relève du droit public, le droit des obligations du droit privé", "D": "Le droit réel ne porte que sur les immeubles, le droit des obligations sur les meubles"}, "reponse": "A", "explication": "Le droit réel confère à son titulaire la maîtrise d'une chose à l'exclusion de toute autre personne et a un caractère absolu, opposable à tous ; le droit des obligations est relatif, seul étant tenu celui qui s'est engagé.", "piege": false, "num": 17}, {"id": "FDPVE-002", "chapitre": "Sources du droit romain et redécouverte médiévale", "difficulte": "moyen", "type": "QCU", "question": "Qu'est-ce qui distingue, selon le cours, une preuve rationnelle d'une preuve extra-rationnelle ?", "options": {"B": "La preuve extra-rationnelle fait appel au jugement de Dieu (ordalies), la preuve rationnelle repose sur le témoignage et l'écrit", "A": "La preuve extra-rationnelle est réservée aux citoyens, la preuve rationnelle aux étrangers", "C": "La preuve extra-rationnelle est propre au droit canonique, la preuve rationnelle au droit romain", "D": "La preuve extra-rationnelle est écrite, la preuve rationnelle est orale"}, "reponse": "B", "explication": "Les preuves extra-rationnelles font appel au jugement de Dieu (ex : saisir une barre de fer rougie, l'épreuve de l'eau), tandis que les preuves rationnelles reposent sur le témoignage et l'écrit.", "piege": false, "num": 18}, {"id": "FDPVE-033", "chapitre": "La famille classique et l'influence chrétienne", "difficulte": "difficile", "type": "QCU", "question": "Pourquoi les juges romains placent-ils souvent, par fiction, un esclave en dernière ligne d'une substitution testamentaire ?", "options": {"C": "Parce que l'esclave ne peut pas refuser la succession et accepte donc nécessairement l'actif et le passif", "A": "Parce que la loi Falcidia impose la présence d'un esclave dans toute substitution", "B": "Parce que l'esclave hérite toujours en priorité dans le droit romain archaïque", "D": "Parce que seul un esclave peut financer les devoirs religieux du défunt"}, "reponse": "C", "explication": "Un esclave placé en dernière ligne de substitution ne peut pas refuser la succession : il doit l'accepter, ce qui permet de liquider les biens du défunt pour rembourser les créanciers, les ventes aux enchères après décès étant jugées infamantes pour une famille libre.", "piege": false, "num": 19}, {"id": "FDPVE-020", "chapitre": "La famille archaïque : pater familias, mariage, successions", "difficulte": "difficile", "type": "QCU", "question": "Un enfant né hors mariage d'une femme non mariée est, en droit romain archaïque :", "options": {"D": "Rattaché automatiquement à la seule famille juridique de sa mère, sans aucun lien juridique avec son père", "A": "Automatiquement exposé par le pater familias de sa mère", "B": "Partagé entre les deux familles juridiques du père et de la mère", "C": "Reconnu comme citoyen romain indépendamment du statut de ses parents"}, "reponse": "D", "explication": "L'enfant illégitime n'a aucun lien de filiation juridique avec un éventuel père et rentre automatiquement dans la famille juridique de sa mère ; le père (ou son pater familias) n'a aucun droit sur lui, y compris celui de l'exposer.", "piege": false, "num": 20}, {"id": "FDPVE-074", "chapitre": "Les obligations : notion, contrats et vices du consentement", "difficulte": "difficile", "type": "QCU", "question": "Dans quelle catégorie de la classification de Gaius la gestion d'affaires (s'occuper des biens d'un absent) et la restitution de l'indu sont-elles rangées ?", "options": {"A": "Dans une 3e catégorie, un peu fourre-tout, à côté des contrats et des délits", "B": "Dans la catégorie des délits, car elles supposent une faute", "C": "Dans la catégorie des contrats consensuels, car elles reposent sur un accord tacite", "D": "Dans la catégorie des contrats littéraux, car elles exigent un écrit"}, "reponse": "A", "explication": "Gaius ajoute une 3e catégorie, un peu fourre-tout, pour des obligations qui ne sont ni des contrats (pas de rencontre de volontés) ni des délits (pas de dommage causé) : la gestion d'affaires et la restitution de l'indu y sont rangées, ancêtres de ce qu'on appelle aujourd'hui les quasi-contrats.", "piege": false, "num": 21}, {"id": "FDPVE-032", "chapitre": "La famille classique et l'influence chrétienne", "difficulte": "facile", "type": "QCU", "question": "Quelle loi, votée en -40, garantit pour la première fois à l'héritier une véritable réserve héréditaire ?", "options": {"B": "La loi Falcidia", "A": "La loi de -200", "C": "La lex Julia de adulteriis", "D": "La loi Voconia"}, "reponse": "B", "explication": "La loi Falcidia (-40) garantit à l'héritier (ou se partage entre les héritiers) le quart de l'actif net de la succession après dettes et impôts, ressemblant enfin à une véritable réserve héréditaire.", "piege": false, "num": 22}, {"id": "FDPVE-057", "chapitre": "La propriété", "difficulte": "moyen", "type": "QCU", "question": "Quelle est la principale limite commune à la mancipation et à l'in iure cessio comme modes de transfert de la propriété ?", "options": {"C": "La cause de la transmission (vente, donation, etc.) n'apparaît pas dans la procédure elle-même", "A": "Elles ne peuvent jamais transférer la propriété d'un immeuble", "B": "Elles sont réservées aux seuls esclaves affranchis", "D": "Elles exigent toutes deux un écrit notarié"}, "reponse": "C", "explication": "Pour la mancipation comme pour la cession devant le magistrat, on ne sait pas, à partir de la seule procédure, si la transmission répond à une vente, une donation ou un prêt : le droit romain dissocie le transfert de propriété de sa cause, ce qui retardera la théorie générale des contrats.", "piege": false, "num": 23}, {"id": "FDPVE-027", "chapitre": "La famille archaïque : pater familias, mariage, successions", "difficulte": "difficile", "type": "QCU", "question": "Sans testament, dans la Rome archaïque, une fille mariée cum manu hérite-t-elle de son père ?", "options": {"D": "Non, car elle a quitté sa famille juridique d'origine en entrant dans celle de son mari", "A": "Oui, mais seulement la moitié de la part de ses frères", "B": "Non, car aucune femme ne peut hériter en droit romain archaïque", "C": "Oui, au même titre que ses frères restés sous l'autorité du pater familias"}, "reponse": "D", "explication": "Une fille mariée avec manus a quitté sa famille juridique : sans testament, elle n'hérite pas de son père, contrairement à une fille mariée sans manus, qui reste dans la famille juridique de son père et hérite.", "piege": true, "num": 24}, {"id": "FDPVE-066", "chapitre": "Les obligations : notion, contrats et vices du consentement", "difficulte": "moyen", "type": "QCU", "question": "Qu'est-ce que le nexum ?", "options": {"A": "L'engagement contractuel et formaliste par lequel un débiteur accepte par avance, dès l'emprunt, d'être réduit en esclavage s'il ne rembourse pas", "B": "Le contrat écrit consigné dans les livres de comptes des pères de famille", "C": "Le mécanisme protégeant les mineurs de 25 ans contre leurs créanciers", "D": "La procédure prétorienne permettant de saisir les biens plutôt que la personne du débiteur"}, "reponse": "A", "explication": "Le nexum est un engagement, formalisé « par le bronze et par la balance », par lequel le débiteur accepte volontairement, au moment de l'emprunt, d'être réduit en esclavage s'il ne peut pas rembourser à terme ; c'est un glissement du droit pénal vers le droit des obligations.", "piege": false, "num": 25}, {"id": "FDPVE-048", "chapitre": "La propriété", "difficulte": "facile", "type": "QCU", "question": "Quel mot latin, apparu à la toute fin de la République, désigne « ce qui est propre, ce qui est à moi » et donnera le mot « propriété » ?", "options": {"B": "Proprietas", "A": "Possessio", "C": "Usucapio", "D": "Dominium"}, "reponse": "B", "explication": "Sous la République, on parle de dominium (la maîtrise sur la chose) ; à la toute fin de la République et au début de l'Empire apparaît le mot proprietas, qui vient de proprium, « ce qui est propre, ce qui est à moi ».", "piege": false, "num": 26}, {"id": "FDPVE-071", "chapitre": "Les obligations : notion, contrats et vices du consentement", "difficulte": "moyen", "type": "QCU", "question": "Selon la définition de Gaius, qu'est-ce qu'un délit ?", "options": {"C": "Toute atteinte portée à autrui qui fait naître une obligation de payer une somme d'argent sanctionnée par le droit", "A": "Une infraction grave relevant exclusivement du droit pénal et punie par la peine de mort", "B": "Un acte commis uniquement par négligence, sans intention de nuire", "D": "Un accord entre les parties qui fait naître des obligations réciproques"}, "reponse": "C", "explication": "Pour Gaius, le délit est toute atteinte portée à autrui qui fait naître une obligation de payer une somme d'argent sanctionnée par le droit, sans qu'on distingue si l'atteinte est volontaire ou non.", "piege": true, "num": 27}, {"id": "FDPVE-016", "chapitre": "Sources du droit romain et redécouverte médiévale", "difficulte": "difficile", "type": "QCU", "question": "Que reproche-t-on à l'école historique (humanisme juridique) du 16e siècle, avec des figures comme Cujas et Alciat ?", "options": {"D": "D'avoir rendu le droit romain trop théorique et déconnecté des besoins pratiques", "A": "D'avoir refusé d'enseigner le droit romain dans les universités françaises", "B": "D'avoir aboli la méthode de la glose au profit du seul droit coutumier", "C": "D'avoir falsifié le texte du Digeste"}, "reponse": "D", "explication": "On reproche à l'école historique d'avoir rendu le droit romain trop théorique et déconnecté des besoins pratiques de son époque, ainsi que d'avoir contribué à le présenter comme un « droit étranger ».", "piege": false, "num": 28}, {"id": "FDPVE-062", "chapitre": "Les obligations : notion, contrats et vices du consentement", "difficulte": "facile", "type": "QCU", "question": "D'où vient le mot « obligatio », selon le cours ?", "options": {"A": "De « obligare », qui renvoie à l'idée de lier", "B": "De « ob » et « legare », qui signifie « léguer à côté »", "C": "Du grec « obligatos », signifiant « contraindre »", "D": "De « obligere », un verbe désignant la plainte en justice"}, "reponse": "A", "explication": "« Obligatio » vient de « obligare », qui renvoie à l'idée de lier, comme l'illustre la citation du juriste Loisel : « on lie les bœufs par les cornes et les hommes par les contrats ».", "piege": false, "num": 29}, {"id": "FDPVE-051", "chapitre": "La propriété", "difficulte": "difficile", "type": "QCU", "question": "Pourquoi le préteur crée-t-il, par l'action publicienne, une propriété dite « prétorienne » ou « bonitaire » ?", "options": {"B": "Pour protéger les non-citoyens qui ne peuvent pas invoquer « le droit des Quirites » mais ont acquis un bien de bonne foi", "A": "Pour remplacer définitivement la propriété quiritaire des citoyens romains", "C": "Pour donner aux esclaves affranchis un droit de propriété perpétuel sur leur pécule", "D": "Pour permettre aux femmes d'hériter sans passer par la fiction de la tutelle"}, "reponse": "B", "explication": "Les non-citoyens ne pouvant prononcer la formule « en vertu du droit des Quirites », ils n'ont aucune action pour protéger leur droit ; le préteur crée l'action publicienne, fondée sur la fiction que le non-citoyen est propriétaire, donnant naissance à la propriété prétorienne ou bonitaire.", "piege": false, "num": 30}];
+
+let currentQuestions = [];
+let currentIndex = 0;
+let selectedLetters = [];
+let answered = [];
+let correctCount = 0;
+
+function startQuiz() {
+  const chapitre = document.getElementById('select-chapitre').value;
+  if (chapitre === 'TOUS') {
+    currentQuestions = ALL_QUESTIONS.slice();
+  } else {
+    currentQuestions = ALL_QUESTIONS.filter(q => q.chapitre === chapitre);
+  }
+  currentIndex = 0;
+  correctCount = 0;
+  answered = currentQuestions.map(() => null);
+  document.getElementById('screen-setup').classList.remove('active');
+  document.getElementById('screen-recap').classList.remove('active');
+  document.getElementById('screen-quiz').classList.add('active');
+  renderQuestion(currentIndex);
+}
+
+function renderQuestion(qi) {
+  const q = currentQuestions[qi];
+  selectedLetters = [];
+  document.getElementById('score-label').textContent = 'Question ' + (qi+1) + ' / ' + currentQuestions.length;
+  document.getElementById('score-count').textContent = correctCount + ' bonne(s) réponse(s)';
+  document.getElementById('progress-fill').style.width = ((qi) / currentQuestions.length * 100) + '%';
+  document.getElementById('q-chapitre').textContent = q.chapitre + (q.type === 'QCM' ? ' · plusieurs réponses possibles' : '');
+  document.getElementById('q-text').textContent = q.question;
+  const container = document.getElementById('options-container');
+  container.innerHTML = '';
+  ['A','B','C','D'].forEach(letter => {
+    if (!q.options[letter]) return;
+    const div = document.createElement('div');
+    div.className = 'option';
+    div.id = 'opt-' + letter;
+    div.innerHTML = '<span class="letter">' + letter + '.</span>' + escapeHtml(q.options[letter]);
+    div.onclick = () => selectOption(qi, letter);
+    container.appendChild(div);
+  });
+  document.getElementById('explication-container').innerHTML = '';
+  document.getElementById('validate-btn').style.display = 'block';
+  document.getElementById('next-btn').style.display = 'none';
+}
+
+function selectOption(qi, letter) {
+  if (answered[qi] !== null) return;
+  const q = currentQuestions[qi];
+  if (q.type === 'QCU') {
+    selectedLetters = [letter];
+    ['A','B','C','D'].forEach(l => {
+      const el = document.getElementById('opt-' + l);
+      if (el) el.style.setProperty('border-color', l === letter ? '#d4a843' : '#b8860b', 'important');
+    });
+  } else {
+    const idx = selectedLetters.indexOf(letter);
+    if (idx >= 0) { selectedLetters.splice(idx, 1); } else { selectedLetters.push(letter); }
+    ['A','B','C','D'].forEach(l => {
+      const el = document.getElementById('opt-' + l);
+      if (el) el.style.setProperty('border-color', selectedLetters.includes(l) ? '#d4a843' : '#b8860b', 'important');
+    });
+  }
+}
+
+function getSelectedLetters() {
+  return selectedLetters.slice().sort().join('');
+}
+
+function validateAnswer(qi) {
+  if (selectedLetters.length === 0) return;
+  if (answered[qi] !== null) return;
+  const q = currentQuestions[qi];
+  const selected = getSelectedLetters();
+  const isCorrect = selected === q.reponse;
+  answered[qi] = isCorrect;
+  if (isCorrect) correctCount++;
+  applyCard(qi, q, selected);
+  renderExplication(qi, isCorrect);
+  document.getElementById('validate-btn').style.display = 'none';
+  document.getElementById('next-btn').style.display = 'block';
+  document.getElementById('score-count').textContent = correctCount + ' bonne(s) réponse(s)';
+}
+
+function applyCard(qi, q, selected) {
+  const correctLetters = q.reponse.split('');
+  ['A','B','C','D'].forEach(l => {
+    const el = document.getElementById('opt-' + l);
+    if (!el) return;
+    if (correctLetters.includes(l)) {
+      el.style.setProperty('border-color', '#6fae6f', 'important');
+      el.style.setProperty('background', 'rgba(111,174,111,0.15)', 'important');
+    } else if (selected.includes(l)) {
+      el.style.setProperty('border-color', '#c76b6b', 'important');
+      el.style.setProperty('background', 'rgba(199,107,107,0.15)', 'important');
+    } else {
+      el.style.setProperty('opacity', '0.6', 'important');
+    }
+    el.onclick = null;
+  });
+}
+
+function renderExplication(qi, isCorrect) {
+  const q = currentQuestions[qi];
+  const box = document.createElement('div');
+  box.className = 'explication-box';
+  const verdict = document.createElement('div');
+  verdict.className = 'verdict ' + (isCorrect ? 'correct' : 'incorrect');
+  verdict.textContent = isCorrect ? 'Bonne réponse !' : 'Mauvaise réponse.';
+  box.appendChild(verdict);
+  const expl = document.createElement('div');
+  expl.textContent = q.explication;
+  box.appendChild(expl);
+  document.getElementById('explication-container').innerHTML = '';
+  document.getElementById('explication-container').appendChild(box);
+}
+
+function nextQuestion() {
+  if (currentIndex < currentQuestions.length - 1) {
+    currentIndex++;
+    renderQuestion(currentIndex);
+  } else {
+    showRecap();
+  }
+}
+
+function updateScoreBar() {}
+
+function scoreClass(correct, total) {
+  const pct = correct / total;
+  if (pct >= 0.8) return 'excellent';
+  if (pct >= 0.5) return 'moyen';
+  return 'faible';
+}
+
+function showRecap() {
+  document.getElementById('screen-quiz').classList.remove('active');
+  document.getElementById('screen-recap').classList.add('active');
+  document.getElementById('score-final').textContent = correctCount + ' / ' + currentQuestions.length + ' bonnes réponses';
+  const list = document.getElementById('recap-list');
+  list.innerHTML = '';
+  currentQuestions.forEach((q, i) => {
+    const div = document.createElement('div');
+    div.className = 'recap-item';
+    const ok = answered[i] ? '✅' : '❌';
+    div.innerHTML = '<span class="n">Q' + (i+1) + '.</span> ' + ok + ' ' + escapeHtml(q.question);
+    list.appendChild(div);
+  });
+}
+
+function restartQuiz() {
+  document.getElementById('screen-recap').classList.remove('active');
+  document.getElementById('screen-setup').classList.add('active');
+}
+
+function escapeHtml(str) {
+  const div = document.createElement('div');
+  div.textContent = str;
+  return div.innerHTML;
+}
+</script>
+</body>
+</html>
