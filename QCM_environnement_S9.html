@@ -1,0 +1,339 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="apple-mobile-web-app-title" content="QCM Droit Env.">
+<link rel="apple-touch-icon" href="data:image/png;base64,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">
+<title>QCM Droit de l'environnement - M2 S9</title>
+<style>
+  :root {
+    --bg: #1a1612;
+    --border: #b8860b;
+    --gold: #d4a843;
+    --white: #f5f0e8;
+    --green: #3a6b35;
+    --red: #8b3a3a;
+  }
+  * { box-sizing: border-box; -webkit-tap-highlight-color: transparent; }
+  html, body {
+    margin: 0; padding: 0;
+    background: var(--bg);
+    color: var(--white);
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+    min-height: 100vh;
+  }
+  #app { max-width: 640px; margin: 0 auto; padding: 16px 16px 90px; }
+  header { text-align: center; padding: 10px 0 16px; }
+  header h1 {
+    font-size: 1.25rem; color: var(--gold); margin: 0 0 4px;
+    border-bottom: 2px solid var(--border); padding-bottom: 10px;
+  }
+  header p { font-size: 0.8rem; color: #c9beae; margin: 4px 0 0; }
+
+  .card {
+    background: #231d17;
+    border: 1px solid var(--border);
+    border-radius: 12px;
+    padding: 16px;
+    margin-bottom: 14px;
+  }
+
+  #start-screen { text-align: center; padding: 30px 16px; }
+  #start-screen p { color: #c9beae; line-height: 1.5; margin-bottom: 18px; }
+  .filter-row { margin-bottom: 14px; text-align: left; }
+  .filter-row label { display: block; font-size: 0.85rem; color: var(--gold); margin-bottom: 6px; }
+  select {
+    width: 100%; padding: 10px; border-radius: 8px;
+    background: #2c251d; color: var(--white); border: 1px solid var(--border);
+    font-size: 0.95rem;
+  }
+
+  button.primary {
+    background: var(--border); color: #1a1612; border: none;
+    padding: 14px 22px; border-radius: 10px; font-size: 1rem; font-weight: 700;
+    width: 100%; cursor: pointer; margin-top: 6px;
+  }
+  button.primary:active { opacity: 0.85; }
+  button.secondary {
+    background: transparent; color: var(--gold); border: 1px solid var(--border);
+    padding: 12px 18px; border-radius: 10px; font-size: 0.95rem; font-weight: 600;
+    width: 100%; cursor: pointer; margin-top: 10px;
+  }
+
+  #score-bar {
+    position: sticky; top: 0; z-index: 10;
+    background: rgba(26,22,18,0.96);
+    backdrop-filter: blur(4px);
+    padding: 10px 16px; margin: -16px -16px 16px;
+    border-bottom: 1px solid var(--border);
+    display: flex; justify-content: space-between; align-items: center;
+    font-size: 0.85rem;
+  }
+  #score-bar .tag {
+    display: inline-block; font-size: 0.7rem; padding: 2px 8px; border-radius: 999px;
+    border: 1px solid var(--border); color: var(--gold); margin-left: 6px;
+  }
+
+  .badge {
+    display: inline-block; font-size: 0.7rem; padding: 2px 8px; border-radius: 999px;
+    margin-right: 6px; margin-bottom: 8px; border: 1px solid var(--border); color: var(--gold);
+  }
+  .badge.piege { border-color: var(--red); color: #e08080; }
+
+  .q-text { font-size: 1.02rem; line-height: 1.45; margin: 8px 0 16px; }
+
+  .option {
+    display: block; width: 100%; text-align: left;
+    background: #2c251d; color: var(--white); border: 1px solid #4a3f30;
+    padding: 12px 14px; border-radius: 10px; margin-bottom: 10px;
+    font-size: 0.95rem; cursor: pointer; transition: none;
+  }
+  .option.selected { border-color: var(--gold); }
+  .option .letter { font-weight: 700; color: var(--gold); margin-right: 8px; }
+
+  .explication {
+    margin-top: 14px; padding: 12px 14px; border-radius: 10px;
+    background: #2c251d; border: 1px solid var(--border); font-size: 0.9rem; line-height: 1.5;
+  }
+  .explication .verdict { font-weight: 700; margin-bottom: 6px; display: block; }
+
+  #nav-row { display: flex; gap: 10px; margin-top: 14px; }
+  #nav-row button { flex: 1; }
+
+  #recap-list .recap-item {
+    display: flex; justify-content: space-between; padding: 8px 0;
+    border-bottom: 1px solid #3a3025; font-size: 0.85rem;
+  }
+  #recap-list .recap-item:last-child { border-bottom: none; }
+
+  .hidden { display: none !important; }
+
+  .score-pill {
+    font-size: 2.2rem; font-weight: 800; text-align: center; margin: 10px 0;
+  }
+  .score-sub { text-align: center; color: #c9beae; font-size: 0.9rem; margin-bottom: 18px; }
+</style>
+</head>
+<body>
+<div id="app">
+  <header>
+    <h1>Droit de l'environnement</h1>
+    <p>M2 Droit civil &mdash; S9 &mdash; QCM de r&eacute;vision interactif</p>
+  </header>
+
+  <div id="start-screen" class="card">
+    <p>30 questions couvrant l'ensemble du cours : principes g&eacute;n&eacute;raux, principe pollueur-payeur, information et participation, protection des esp&egrave;ces et de la chasse, pr&eacute;servation des espaces naturels.</p>
+    <div class="filter-row">
+      <label for="filter-chapitre">Filtrer par chapitre (optionnel)</label>
+      <select id="filter-chapitre">
+        <option value="">Tous les chapitres</option>
+<option value="Information, participation et nouveaux principes">Information, participation et nouveaux principes</option>
+<option value="Introduction et sources du droit de l'environnement">Introduction et sources du droit de l'environnement</option>
+<option value="Le principe pollueur-payeur">Le principe pollueur-payeur</option>
+<option value="Principes d'anticipation (prévention et précaution)">Principes d'anticipation (prévention et précaution)</option>
+<option value="Protection des espèces et régulation de la chasse">Protection des espèces et régulation de la chasse</option>
+<option value="Préservation des espaces naturels (parcs, zones humides, littoral et montagne)">Préservation des espaces naturels (parcs, zones humides, littoral et montagne)</option>
+      </select>
+    </div>
+    <button class="primary" onclick="startQuiz()">Commencer le QCM</button>
+  </div>
+
+  <div id="quiz-screen" class="hidden">
+    <div id="score-bar">
+      <span id="score-progress">Question 1 / 30</span>
+      <span><span id="score-count">0</span>/<span id="score-total">0</span> <span class="tag" id="score-tag">-</span></span>
+    </div>
+    <div class="card" id="question-card"></div>
+    <div id="nav-row">
+      <button class="secondary" onclick="restartQuiz()">Recommencer</button>
+      <button class="primary hidden" id="next-btn" onclick="nextQuestion()">Suivant</button>
+    </div>
+  </div>
+
+  <div id="recap-screen" class="hidden card">
+    <div class="score-pill" id="recap-score"></div>
+    <div class="score-sub" id="recap-sub"></div>
+    <div id="recap-list"></div>
+    <button class="primary" onclick="restartQuiz()">Refaire le QCM</button>
+  </div>
+</div>
+
+<script>
+const ALL_QUESTIONS = [{"num": 1, "chapitre": "Introduction et sources du droit de l'environnement", "difficulte": "facile", "type": "QCU", "question": "L'organe européen chargé de collecter, analyser et diffuser les données environnementales aux États-membres est :", "options": {"A": "l'AEE (Agence Européenne pour l'Environnement)", "B": "la Commission européenne", "C": "le programme LIFE", "D": "la CJUE"}, "reponse": "A", "explication": "L'AEE collecte les informations, les analyse et diffuse les données collectées aux différents États-membres pour mesurer l'effectivité des décisions environnementales.", "piege": false}, {"num": 2, "chapitre": "Introduction et sources du droit de l'environnement", "difficulte": "moyen", "type": "QCU", "question": "Le Pacte Vert, retenu par le Conseil européen en 2020, fixe pour 2050 l'objectif de :", "options": {"A": "réduire de 55% les émissions de gaz à effet de serre", "B": "atteindre la neutralité climatique", "C": "doubler la surface du réseau Natura 2000", "D": "interdire les énergies fossiles"}, "reponse": "B", "explication": "L'objectif du Pacte Vert est que les États de l'UE deviennent climatiquement neutres d'ici 2050, avec une étape intermédiaire en 2030 (réduction de 55% des émissions par rapport à 1990).", "piege": true}, {"num": 3, "chapitre": "Introduction et sources du droit de l'environnement", "difficulte": "moyen", "type": "QCU", "question": "L'art. 7 de la Charte de l'environnement consacre :", "options": {"A": "le principe pollueur-payeur", "B": "le principe de prévention", "C": "le droit à l'information et à la participation du public", "D": "le principe de précaution"}, "reponse": "C", "explication": "L'art. 7 dispose que toute personne a le droit d'accéder aux informations environnementales détenues par les autorités publiques et de participer à l'élaboration des décisions publiques ayant une incidence sur l'environnement.", "piege": false}, {"num": 4, "chapitre": "Introduction et sources du droit de l'environnement", "difficulte": "moyen", "type": "QCU", "question": "Quel traité introduit pour la première fois une référence expresse à la protection de l'environnement en droit communautaire ?", "options": {"A": "Le Traité de Rome de 1957", "B": "L'Acte Unique Européen de 1986", "C": "Le Traité de Lisbonne", "D": "Le Traité de Maastricht de 1992"}, "reponse": "D", "explication": "C'est le Traité de Maastricht de 1992 qui consacre formellement la protection de l'environnement en droit de l'UE (art. 2 et art. 174), même si l'Acte Unique de 1986 avait déjà amorcé le mouvement pour le principe de prévention et le principe pollueur-payeur.", "piege": true}, {"num": 5, "chapitre": "Introduction et sources du droit de l'environnement", "difficulte": "difficile", "type": "QCU", "question": "Dans un arrêt de 2022 relatif à une directive sur la qualité de l'air, la CJUE précise que :", "options": {"A": "la directive ne confère pas de droits individuels et son non-respect n'ouvre pas droit à réparation", "B": "le non-respect de la directive ouvre systématiquement droit à réparation", "C": "seule une faute intentionnelle de l'État engage sa responsabilité", "D": "cette directive confère des droits individuels pleinement invocables"}, "reponse": "A", "explication": "En 2022, la CJUE estime que la directive sur la qualité de l'air ne confère pas de droits individuels et que son non-respect n'ouvre pas droit à réparation.", "piege": true}, {"num": 6, "chapitre": "Principes d'anticipation (prévention et précaution)", "difficulte": "facile", "type": "QCU", "question": "La loi Biodiversité de 2016 consacre la séquence suivante en matière de prévention :", "options": {"A": "anticiper, financer, évaluer", "B": "éviter, réduire, compenser", "C": "informer, consulter, décider", "D": "indemniser, réparer, sanctionner"}, "reponse": "B", "explication": "Cette gradation (éviter en priorité, réduire à défaut, compenser en dernier recours) était déjà envisagée par la loi du 10 juillet 1976 et consacrée par la loi Biodiversité de 2016.", "piege": false}, {"num": 7, "chapitre": "Principes d'anticipation (prévention et précaution)", "difficulte": "moyen", "type": "QCU", "question": "Dans le cadre de l'autorisation environnementale unique, pour quel type de projet se passe-t-on exceptionnellement de l'avis du maire ?", "options": {"A": "Les installations classées (ICPE)", "B": "Les stations d'épuration", "C": "Les éoliennes", "D": "Les carrières"}, "reponse": "C", "explication": "La plupart du temps on ne touche pas aux prérogatives des maires, sauf pour les éoliennes où l'on se passe de leur avis.", "piege": false}, {"num": 8, "chapitre": "Principes d'anticipation (prévention et précaution)", "difficulte": "difficile", "type": "QCU", "question": "Le principe de précaution trouve son origine dans :", "options": {"A": "la Convention de Washington de 1973", "B": "la loi Barnier de 1995", "C": "la jurisprudence de la CJUE des années 1970", "D": "un proverbe allemand issu du droit des établissements classés : « dans le doute, abstiens-toi »"}, "reponse": "D", "explication": "Le principe de précaution est une transposition en droit de l'environnement d'un proverbe allemand du droit des établissements classés allemand.", "piege": false}, {"num": 9, "chapitre": "Principes d'anticipation (prévention et précaution)", "difficulte": "difficile", "type": "QCU", "question": "Dans l'arrêt de la CIJ de 1997 opposant la Hongrie et la Slovaquie au sujet d'un barrage sur le Danube, la Cour :", "options": {"A": "condamne les deux États pour avoir failli à leurs devoirs de vigilance et de prévention", "B": "valide la construction du barrage au nom du développement économique", "C": "consacre pour la première fois le principe pollueur-payeur", "D": "renvoie l'affaire devant la CJUE"}, "reponse": "A", "explication": "Les travaux ayant été entamés alors que les conséquences environnementales avaient été sous-estimées, la CIJ condamne les deux États pour manquement à leurs devoirs de vigilance et de prévention.", "piege": false}, {"num": 10, "chapitre": "Le principe pollueur-payeur", "difficulte": "facile", "type": "QCU", "question": "Le glissement du principe pollueur-payeur vers le principe « consommateur-payeur » s'explique par le fait que :", "options": {"A": "les taxes sont payées par les actionnaires des entreprises", "B": "le producteur répercute la taxe dans le prix de revient de ses produits", "C": "l'État rembourse systématiquement les industriels", "D": "le consommateur finance directement les ONG environnementales"}, "reponse": "B", "explication": "Celui qui produit inclut la taxe dans le prix de revient de ses produits, ce qui oblige in fine le consommateur à la payer.", "piege": false}, {"num": 11, "chapitre": "Le principe pollueur-payeur", "difficulte": "difficile", "type": "QCU", "question": "Concernant la gratuité des quotas d'émission, le cours indique que :", "options": {"A": "la gratuité totale a été maintenue indéfiniment", "B": "elle a toujours été fixée à 50%", "C": "elle ne représentait plus que 80% en 2013, 30% en 2020, et disparaîtra d'ici 2027", "D": "elle a disparu dès 2005"}, "reponse": "C", "explication": "La gratuité des quotas se réduit progressivement : 80% en 2013, 30% en 2020, et plus rien d'ici 2027, afin d'inciter les industriels à réduire leurs rejets.", "piege": true}, {"num": 12, "chapitre": "Le principe pollueur-payeur", "difficulte": "moyen", "type": "QCM", "question": "Selon le cours, l'objectif du principe pollueur-payeur est à la fois :", "options": {"A": "curatif", "B": "préventif", "C": "répressif exclusivement", "D": "incitatif"}, "reponse": "ABD", "explication": "Le principe poursuit un triple objectif : préventif (sensibiliser), incitatif (réduire les pollutions) et curatif (participer à la réparation).", "piege": false}, {"num": 13, "chapitre": "Information, participation et nouveaux principes", "difficulte": "facile", "type": "QCU", "question": "La loi qui, la première, envisage le principe de solidarité écologique sur le plan national concerne :", "options": {"A": "la montagne (loi de 1985)", "B": "le littoral (loi de 1986)", "C": "les réserves naturelles (loi de 1976)", "D": "les parcs nationaux (loi de 2006)"}, "reponse": "D", "explication": "La loi de 2006 sur les parcs nationaux est la première à envisager ce principe, en reconnaissant la solidarité entre le cœur du parc et les zones limitrophes.", "piege": false}, {"num": 14, "chapitre": "Information, participation et nouveaux principes", "difficulte": "moyen", "type": "QCU", "question": "Les « trames vertes » désignent :", "options": {"A": "des corridors permettant le passage des animaux entre un espace protégé et un espace naturel ordinaire", "B": "des corridors permettant le passage des animaux marins vers le large", "C": "des zones agricoles biologiques", "D": "des réserves intégrales interdites au public"}, "reponse": "A", "explication": "Les trames vertes sont des corridors terrestres ; les trames bleues sont leur équivalent pour les espèces marines, vers le large.", "piege": true}, {"num": 15, "chapitre": "Information, participation et nouveaux principes", "difficulte": "moyen", "type": "QCU", "question": "Concernant le projet d'aéroport de Notre-Dame-des-Landes, le cours rappelle que :", "options": {"A": "55% ont voté contre et le projet a été validé malgré tout", "B": "55% ont voté en faveur du projet mais l'administration a néanmoins refusé et le projet a été abandonné", "C": "la consultation a été jugée illégale", "D": "le projet a été validé à l'unanimité"}, "reponse": "B", "explication": "Ce cas illustre que si l'administration organise une consultation, les résultats ne s'imposent pas à elle : 55% ont voté en faveur, mais l'administration a refusé et le projet a été abandonné.", "piege": true}, {"num": 16, "chapitre": "Information, participation et nouveaux principes", "difficulte": "difficile", "type": "QCU", "question": "Concernant le droit de pétition en matière environnementale, l'initiative citoyenne européenne nécessite :", "options": {"A": "1/10e des membres du Parlement européen", "B": "150 000 citoyens", "C": "1 million de citoyens", "D": "1/20e des électeurs inscrits d'un seul État"}, "reponse": "C", "explication": "L'initiative citoyenne européenne vise à ce qu'1 million de citoyens invitent la Commission à soumettre une proposition d'acte juridique ; 150 000 personnes suffisent en revanche pour saisir le Conseil Économique Social et Environnemental.", "piege": true}, {"num": 17, "chapitre": "Protection des espèces et régulation de la chasse", "difficulte": "facile", "type": "QCU", "question": "La première réserve naturelle française, créée en 1861, est celle de :", "options": {"A": "l'archipel des macareux moines", "B": "Belledonne", "C": "Camargue", "D": "la forêt de Fontainebleau"}, "reponse": "D", "explication": "La réserve de la forêt de Fontainebleau, mise en exergue pour son paysage en 1861, est la première réserve (artistique) créée en France.", "piege": false}, {"num": 18, "chapitre": "Protection des espèces et régulation de la chasse", "difficulte": "facile", "type": "QCU", "question": "La Convention CITES a été signée à Washington en :", "options": {"A": "1973", "B": "1971", "C": "1979", "D": "1950"}, "reponse": "A", "explication": "La Convention CITES de 1973, signée à Washington, réglemente le commerce international de la faune et de la flore sauvages menacées.", "piege": false}, {"num": 19, "chapitre": "Protection des espèces et régulation de la chasse", "difficulte": "difficile", "type": "QCU", "question": "La Convention CITES, selon le cours, vise à protéger :", "options": {"A": "uniquement les mammifères", "B": "plus de 15% de la faune et 85% de la flore mondiale", "C": "uniquement les espèces marines", "D": "plus de 50% de la faune et 50% de la flore mondiale"}, "reponse": "B", "explication": "Si on additionne toutes les espèces listées en annexes, la convention vise à protéger plus de 15% de la faune et 85% de la flore mondiale.", "piege": true}, {"num": 20, "chapitre": "Protection des espèces et régulation de la chasse", "difficulte": "difficile", "type": "QCU", "question": "Dans le cadre de la protection partielle, le cours illustre qu'on peut :", "options": {"A": "chasser le loup toute l'année sans autorisation", "B": "mutiler la grenouille verte mais pas la détruire", "C": "détruire la grenouille verte mais pas la mutiler", "D": "commercialiser librement toutes les espèces partiellement protégées"}, "reponse": "C", "explication": "Pour les espèces à protection partielle, la destruction et la capture peuvent être autorisées, mais la mutilation, la naturalisation et le commerce restent interdits.", "piege": true}, {"num": 21, "chapitre": "Protection des espèces et régulation de la chasse", "difficulte": "moyen", "type": "QCU", "question": "D'après le Code civil, l'animal est :", "options": {"A": "un sujet de droit à part entière", "B": "assimilé à une personne morale", "C": "totalement hors du champ du droit des biens", "D": "un être sensible soumis au régime du droit des biens"}, "reponse": "D", "explication": "L'art. 515-14 du Code civil reconnaît l'animal comme un être sensible, mais le maintient néanmoins soumis au régime du droit des biens : il reste un bien et non un sujet de droit.", "piege": true}, {"num": 22, "chapitre": "Protection des espèces et régulation de la chasse", "difficulte": "moyen", "type": "QCU", "question": "Le classement d'une réserve naturelle nationale se fait par décret en Conseil des ministres lorsque :", "options": {"A": "au moins un propriétaire foncier n'est pas d'accord", "B": "la réserve dépasse 1000 hectares", "C": "tous les propriétaires fonciers sont d'accord", "D": "l'État est seul propriétaire des terrains"}, "reponse": "A", "explication": "Si tous les propriétaires sont d'accord, le classement se fait par décret simple ; si au moins un s'y oppose, la décision est prise par décret en Conseil des ministres.", "piege": true}, {"num": 23, "chapitre": "Protection des espèces et régulation de la chasse", "difficulte": "difficile", "type": "QCU", "question": "La CEDH a condamné la France en 1999 au sujet des ACCA pour :", "options": {"A": "atteinte au seul droit à un environnement sain, sans autre fondement retenu", "B": "violation du droit de propriété, de la liberté d'association, de la liberté de conscience et discrimination par la fortune", "C": "défaut d'étude d'impact préalable à l'installation de l'association", "D": "non-respect caractérisé du principe pollueur-payeur par les autorités locales"}, "reponse": "B", "explication": "Cette décision de 1999 condamne la France pour le caractère obligatoire des ACCA, incompatible avec plusieurs droits fondamentaux ; la loi de juillet 2000 en tirera les conséquences en supprimant ce caractère obligatoire.", "piege": false}, {"num": 24, "chapitre": "Protection des espèces et régulation de la chasse", "difficulte": "moyen", "type": "QCU", "question": "La loi du 23 février 2005 définit la chasse comme une activité :", "options": {"A": "purement culturelle", "B": "exclusivement sportive", "C": "à caractère environnemental, culturel, social et économique", "D": "réservée aux seuls propriétaires fonciers"}, "reponse": "C", "explication": "Cette loi consacre une évolution : de chasse-plaisir ou chasse-nourricière, on passe à une chasse à caractère environnemental, culturel, social et économique, devant assurer un équilibre entre espèces, milieux et activités humaines.", "piege": false}, {"num": 25, "chapitre": "Préservation des espaces naturels (parcs, zones humides, littoral et montagne)", "difficulte": "facile", "type": "QCU", "question": "Le classement d'un parc naturel régional est prévu pour une durée de :", "options": {"A": "5 ans", "B": "10 ans", "C": "20 ans", "D": "15 ans"}, "reponse": "D", "explication": "Le classement d'un parc naturel régional se fait par décret pour une durée de 15 ans.", "piege": false}, {"num": 26, "chapitre": "Préservation des espaces naturels (parcs, zones humides, littoral et montagne)", "difficulte": "moyen", "type": "QCU", "question": "Lorsque les lois montagne et littorale sont toutes deux susceptibles de s'appliquer à une même commune, le juge administratif fait prévaloir :", "options": {"A": "les dispositions les plus rigoureuses, soit la loi littorale", "B": "la loi la plus favorable aux constructeurs", "C": "la loi montagne systématiquement", "D": "un accord amiable entre les deux ministères concernés"}, "reponse": "A", "explication": "Le juge administratif fait prévaloir les dispositions les plus rigoureuses, c'est-à-dire celles de la loi littorale, lorsque les deux lois sont potentiellement applicables.", "piege": true}, {"num": 27, "chapitre": "Préservation des espaces naturels (parcs, zones humides, littoral et montagne)", "difficulte": "moyen", "type": "QCU", "question": "Le Conservatoire du littoral, créé en 1975, a pour mission essentielle :", "options": {"A": "de délivrer les permis de construire sur le littoral", "B": "d'acquérir des terrains et immeubles menacés par l'urbanisation ou la dégradation", "C": "de gérer les ports de plaisance", "D": "de collecter la taxe sur les entreprises de transport maritime"}, "reponse": "B", "explication": "Le Conservatoire du littoral acquiert, par tout moyen (préemption, expropriation, dons), des terrains menacés afin de les rendre inaliénables tout en les laissant ouverts au public.", "piege": false}, {"num": 28, "chapitre": "Préservation des espaces naturels (parcs, zones humides, littoral et montagne)", "difficulte": "moyen", "type": "QCU", "question": "La loi-cadre créant une législation autonome pour les parcs nationaux français date de :", "options": {"A": "1955", "B": "1970", "C": "1960", "D": "1985"}, "reponse": "C", "explication": "La loi du 22 juillet 1960 envisage une législation autonome pour les parcs nationaux, dans le contexte des mutations du monde rural de l'après-guerre.", "piege": false}, {"num": 29, "chapitre": "Préservation des espaces naturels (parcs, zones humides, littoral et montagne)", "difficulte": "difficile", "type": "QCU", "question": "L'objectif d'acquisition du Conservatoire du littoral d'ici 2050 est fixé à :", "options": {"A": "10% du littoral", "B": "13% du littoral (niveau déjà atteint)", "C": "50% du littoral", "D": "20% du littoral"}, "reponse": "D", "explication": "Alors que le Conservatoire a déjà acquis 13% du linéaire côtier, l'objectif visé d'ici 2050 est d'atteindre 20% du littoral, soit 270 000 hectares.", "piege": true}, {"num": 30, "chapitre": "Préservation des espaces naturels (parcs, zones humides, littoral et montagne)", "difficulte": "difficile", "type": "QCU", "question": "Dans un arrêt du 22 février 2017, le Conseil d'État précise que, pour qu'un espace soit qualifié de zone humide :", "options": {"A": "les critères du sol gorgé d'eau et de la végétation hygrophile doivent être cumulés", "B": "aucun critère légal précis n'est exigé", "C": "seul le critère de la végétation hygrophile suffit", "D": "seul le critère du sol gorgé d'eau suffit"}, "reponse": "A", "explication": "Le CE crée une nouvelle condition en exigeant le cumul des deux critères, ce qui exclut certains espaces du classement en zone humide faute de végétation hygrophile.", "piege": true}];
+
+let activeQuestions = [];
+let currentIndex = 0;
+let answers = [];
+let selectedLetter = null;
+let validated = false;
+
+function escapeHtml(str) {
+  const div = document.createElement('div');
+  div.textContent = str;
+  return div.innerHTML;
+}
+
+function startQuiz() {
+  const chapitre = document.getElementById('filter-chapitre').value;
+  activeQuestions = chapitre
+    ? ALL_QUESTIONS.filter(q => q.chapitre === chapitre)
+    : ALL_QUESTIONS.slice();
+  currentIndex = 0;
+  answers = new Array(activeQuestions.length).fill(null);
+  document.getElementById('start-screen').classList.add('hidden');
+  document.getElementById('recap-screen').classList.add('hidden');
+  document.getElementById('quiz-screen').classList.remove('hidden');
+  document.getElementById('score-total').textContent = activeQuestions.length;
+  renderQuestion();
+}
+
+function renderQuestion() {
+  selectedLetter = null;
+  validated = false;
+  const q = activeQuestions[currentIndex];
+  const card = document.getElementById('question-card');
+  document.getElementById('score-progress').textContent = 'Question ' + (currentIndex + 1) + ' / ' + activeQuestions.length;
+  updateScoreBar();
+
+  let badges = '<span class="badge">' + escapeHtml(q.difficulte) + '</span>' +
+               '<span class="badge">' + escapeHtml(q.type) + '</span>';
+  if (q.piege) badges += '<span class="badge piege">&#9888; pi&egrave;ge</span>';
+
+  let optionsHtml = '';
+  for (const letter of ['A', 'B', 'C', 'D']) {
+    optionsHtml += '<button type="button" class="option" data-letter="' + letter + '" onclick="selectOption(' + currentIndex + ', \'' + letter + '\')">' +
+      '<span class="letter">' + letter + '</span>' + escapeHtml(q.options[letter]) + '</button>';
+  }
+
+  card.innerHTML = badges + '<div class="q-text">' + escapeHtml(q.question) + '</div>' +
+    '<div id="options-wrap">' + optionsHtml + '</div>' +
+    '<div id="explication-wrap"></div>';
+
+  document.getElementById('next-btn').classList.add('hidden');
+}
+
+function selectOption(qi, letter) {
+  if (validated) return;
+  selectedLetter = letter;
+  const q = activeQuestions[qi];
+  const isQCM = q.type === 'QCM';
+  const buttons = document.querySelectorAll('#options-wrap .option');
+  buttons.forEach(btn => {
+    if (isQCM) {
+      if (btn.dataset.letter === letter) {
+        btn.classList.toggle('selected');
+      }
+    } else {
+      btn.classList.toggle('selected', btn.dataset.letter === letter);
+    }
+  });
+  if (!isQCM) {
+    validateAnswer(qi);
+  }
+}
+
+function getSelectedLetters() {
+  const buttons = document.querySelectorAll('#options-wrap .option.selected');
+  return Array.from(buttons).map(b => b.dataset.letter).sort().join('');
+}
+
+function validateAnswer(qi) {
+  const q = activeQuestions[qi];
+  let selected = q.type === 'QCM' ? getSelectedLetters() : selectedLetter;
+  if (!selected) return;
+  validated = true;
+  const correct = selected === q.reponse;
+  answers[qi] = { selected: selected, correct: correct };
+  applyCard(qi, q, selected);
+  renderExplication(qi);
+  document.getElementById('next-btn').classList.remove('hidden');
+}
+
+function applyCard(qi, q, selected) {
+  const buttons = document.querySelectorAll('#options-wrap .option');
+  const correctLetters = q.reponse.split('');
+  buttons.forEach(btn => {
+    const letter = btn.dataset.letter;
+    btn.onclick = null;
+    if (correctLetters.includes(letter)) {
+      btn.style.setProperty('background', '#2f4a2b', 'important');
+      btn.style.setProperty('border-color', '#4e8a46', 'important');
+    } else if (selected.includes(letter)) {
+      btn.style.setProperty('background', '#4a2b2b', 'important');
+      btn.style.setProperty('border-color', '#8b3a3a', 'important');
+    } else {
+      btn.style.setProperty('opacity', '0.6', 'important');
+    }
+  });
+}
+
+function renderExplication(qi) {
+  const q = activeQuestions[qi];
+  const a = answers[qi];
+  const wrap = document.getElementById('explication-wrap');
+  const verdict = a.correct ? 'Bonne r\u00e9ponse !' : 'Pas tout \u00e0 fait.';
+  wrap.innerHTML = '<div class="explication"><span class="verdict">' + verdict + '</span>' +
+    escapeHtml(q.explication) + '</div>';
+}
+
+function nextQuestion() {
+  if (currentIndex < activeQuestions.length - 1) {
+    currentIndex++;
+    renderQuestion();
+  } else {
+    showRecap();
+  }
+}
+
+function updateScoreBar() {
+  const answered = answers.filter(a => a !== null);
+  const correct = answered.filter(a => a.correct).length;
+  document.getElementById('score-count').textContent = correct;
+  const tag = document.getElementById('score-tag');
+  tag.textContent = answered.length ? Math.round((correct / answered.length) * 100) + '%' : '-';
+}
+
+function scoreClass(correct, total) {
+  const pct = total ? correct / total : 0;
+  if (pct >= 0.8) return '#4e8a46';
+  if (pct >= 0.5) return '#d4a843';
+  return '#8b3a3a';
+}
+
+function showRecap() {
+  document.getElementById('quiz-screen').classList.add('hidden');
+  const recapScreen = document.getElementById('recap-screen');
+  recapScreen.classList.remove('hidden');
+  const total = activeQuestions.length;
+  const correct = answers.filter(a => a && a.correct).length;
+  const pill = document.getElementById('recap-score');
+  pill.textContent = correct + ' / ' + total;
+  pill.style.color = scoreClass(correct, total);
+  document.getElementById('recap-sub').textContent = Math.round((correct / total) * 100) + '% de bonnes r\u00e9ponses';
+
+  const byChapitre = {};
+  activeQuestions.forEach((q, i) => {
+    byChapitre[q.chapitre] = byChapitre[q.chapitre] || { correct: 0, total: 0 };
+    byChapitre[q.chapitre].total++;
+    if (answers[i] && answers[i].correct) byChapitre[q.chapitre].correct++;
+  });
+
+  let listHtml = '';
+  for (const [chap, stats] of Object.entries(byChapitre)) {
+    listHtml += '<div class="recap-item"><span>' + escapeHtml(chap) + '</span>' +
+      '<span style="color:' + scoreClass(stats.correct, stats.total) + '">' + stats.correct + '/' + stats.total + '</span></div>';
+  }
+  document.getElementById('recap-list').innerHTML = listHtml;
+}
+
+function restartQuiz() {
+  document.getElementById('quiz-screen').classList.add('hidden');
+  document.getElementById('recap-screen').classList.add('hidden');
+  document.getElementById('start-screen').classList.remove('hidden');
+}
+</script>
+</body>
+</html>
