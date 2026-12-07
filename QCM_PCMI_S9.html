@@ -1,0 +1,351 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="apple-mobile-web-app-title" content="QCM PCMI">
+<link rel="apple-touch-icon" href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAgAAAAIACAIAAAB7GkOtAAAo2klEQVR4Xu3dd3xUZaLw8SmZSSY9k16oSWgLoYRQdVVCEUWlqIusBUXdFa97WV3svtf3WteyuuuubdFVwbJ7Rax0RFCRIiShhwRIQnqvk5lMu58Y19cXNHMy5ZzJPL/vxw//eOaUSTK/mTPnPI86JcGoAgCIRyPeIQMAuhEAABAUAQAAQREAABAUAQAAQREAABAUAQAAQREAABAUAQAAQREAABAUAQAAQREAABAUAQAAQREAABAUAQAAQREAABAUAQAAQQW5d9yvr7C490AAgC/c9HxwX1fLJwAAEBQBAABBEQAAEBQBAABBEQAAEBQBAABBEQAAEBQBAABBEQAAEJSbdwL3zo0b0gAAvfP6EAx8AgAAQREAABAUAQAAQREAABAUAQAAQREAABAUAQAAQREAABAUAQAAQREAABAUAQAAQREAABAUAQAAQREAABAUAQAAQREAABAUAQAAQREAABAUAQAAQREAABAUAQAAQREAABAUAQAAQREAABAUAQAAQREAABAUAQAAQREAABAUAQAAQREAABAUAQAAQREAABAUAQAAQREAABAUAQAAQREAABAUAQAAQREAABAUAQAAQREAABAUAQAAQREAABAUAQAAQREAABAUAQAAQREAABAUAQAAQREAABAUAQAAQREAABAUAQAAQREAABAUAQAAQREAABAUAQAAQREAABAUAQAAQREAABAUAQAAQREAABAUAQAAQREAABAUAQAAQREAABAUAQAAQREAABAUAQAAQREAABAUAQAAQREAABAUAQAAQREAABAUAQAAQREAABAUAQAAQREAABAUAQAAQREAABAUAQAAQREAABAUAQAAQREAABAUAQAAQREAABAUAQAAQREAABAUAQAAQREAABAUAQAAQREAABAUAQAAQREAABAUAQAAQREAABAUAQAAQREAABAUAQAAQREAABAUAQAAQREAABAUAQAAQREAABAUAQAAQREAABAUAQAAQREAABAUAQAAQREAABAUAQAAQREAABAUAQAAQREAABAUAQAAQREAABAUAQAAQREAABAUAQAAQREAABAUAQAAQQUJetxAoFCrVfHR+uQ4faJRb4zUxUToYiKDIsOCwkK0oSGa0BBtsE6j1aqDtGrtd+/3rDan1ebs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AABAUAQAAARFAABAUAQAAARFAABAUAQAAARFAABAUAQAAARFAABAUAQAAARFAABAUAQAAARFAABAUAQAAARFAABAUAQAAARFAABAUAQAAARFAABAUAQAAARFAABAUAQAAARFAABAUAQAAARFAABAUAQAAARFAABAUAQAAARFAABAUAQAAARFAABAUAQAAARFAABAUAQAAARFAABAUAQAAARFAABAUAQAAARFAABAUAQAAARFAABAUAQAAARFAABAUAQAAARFAABAUAQAAARFAABAUAQAAARFAABAUAQAAARFAABAUAQAAARFAABAUAQAAARFAABAUAQAAARFAABAUAQAAARFAABAUAQAAARFAABAUAQAAARFAABAUAQAAARFAABAUAQAAARFAABAUAQAAARFAABAUEGCHjf6g/j4uJyciaNGjszIyEhOToqPjwsLCwsODlapVOZuFrPZ3NHRUVdXV1NTU11TW1NTU3K6pKj4ZF1dne+OLzU1ZfLkyaNHj0pPT09OToo1xoaEBGu1WrPZbDKZqqqqy8rKjhw9tnfvviNHjtrtdt/tCeAhAgC/ExUVdeWihfPmXTJ69C9+bufCvtPzf4cNyzxrsdbWtuLi4sLCE/n5BXl5+adLSjw/yOjo6EULFyxcOP/czfXo2aX4+PisrDHz5l2qUqnq6xs++eTTd9/71+nTpz3fAcDr1CkJRjdW+voKSy+Puun57vdoQF+FhYXdvvy31167xGAw9PWxvWhubt69e+8dv1vh3jrDwsJuvfXmG5de795e2e32jz/59Nlnn6+pqXFvB4AeXn/h5TsA+IvJkydt3vTZLbcsc+91thfR0dHTp0917zinTZ2y/rOPl9/2G7f3SqvVLph/xfrPPr7iisvc2wfARwgA/MLiX1395huvJSQk+MXe/NuNN97wj3+sSklJ9nyvIiMjnnn6j/feu1KtVnu+NsAr+A4AyrvqqkWPPPKw8vvx//v97/9z+W2/8e5eLbvpxuio6Hvve8C7qwXcwycAKGzcuLH//X//S+GdOMf111/r9Vf/HosWLVj5hzv97XghJgIAJQUFBT3x+KNBQf71SXT8+HH333eP756XW2+9OTf3It+tH5CIAEBJCxfMz8hIV3IPztHTJK1W69O9evKJx2Jj3bkAD/Ai/3rnBdEsXXq9xEM+dPjwF9t3HDx4qLTsTGNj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">
+<title>QCM Patrimoine culturel matériel et immatériel</title>
+<style>
+  * { box-sizing: border-box; margin: 0; padding: 0; -webkit-tap-highlight-color: transparent; }
+  html, body {
+    background: #1a1612;
+    color: #f5f0e8;
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+    min-height: 100vh;
+  }
+  #app { max-width: 640px; margin: 0 auto; padding: 16px; padding-bottom: 100px; }
+  h1 {
+    font-size: 1.3rem;
+    color: #d4a843;
+    text-align: center;
+    margin-bottom: 4px;
+    font-weight: 700;
+  }
+  .subtitle { text-align: center; color: #b8a888; font-size: 0.85rem; margin-bottom: 18px; }
+  .card {
+    background: #241f19;
+    border: 1px solid #b8860b;
+    border-radius: 14px;
+    padding: 18px;
+    margin-bottom: 16px;
+  }
+  select, button.main-btn {
+    width: 100%;
+    padding: 14px;
+    border-radius: 10px;
+    border: 1px solid #b8860b;
+    background: #241f19;
+    color: #f5f0e8;
+    font-size: 1rem;
+    margin-bottom: 12px;
+  }
+  button.main-btn {
+    background: #b8860b;
+    color: #1a1612;
+    font-weight: 700;
+    border: none;
+    cursor: pointer;
+  }
+  button.main-btn:active { opacity: 0.8; }
+  button.main-btn:disabled { opacity: 0.4; }
+  #score-bar {
+    position: sticky;
+    top: 0;
+    z-index: 10;
+    background: #1a1612ee;
+    backdrop-filter: blur(6px);
+    padding: 10px 16px;
+    border-bottom: 1px solid #b8860b;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    font-size: 0.9rem;
+  }
+  #score-bar.hidden { display: none; }
+  .progress-track {
+    flex: 1;
+    height: 6px;
+    background: #3a3028;
+    border-radius: 3px;
+    margin: 0 12px;
+    overflow: hidden;
+  }
+  .progress-fill { height: 100%; background: #d4a843; transition: width 0.3s; }
+  .q-meta {
+    font-size: 0.75rem;
+    color: #b8a888;
+    margin-bottom: 8px;
+    display: flex;
+    gap: 8px;
+    flex-wrap: wrap;
+  }
+  .badge {
+    display: inline-block;
+    padding: 2px 8px;
+    border-radius: 6px;
+    font-size: 0.7rem;
+    font-weight: 600;
+  }
+  .badge-facile { background: #2d4a2d; color: #9ed49e; }
+  .badge-moyen { background: #4a3c1a; color: #e0c878; }
+  .badge-difficile { background: #4a1f1f; color: #e09e9e; }
+  .badge-piege { background: #5a2a0a; color: #f0b870; }
+  .q-text { font-size: 1.05rem; margin-bottom: 14px; line-height: 1.4; }
+  .option {
+    display: block;
+    width: 100%;
+    text-align: left;
+    padding: 12px 14px;
+    margin-bottom: 8px;
+    border-radius: 10px;
+    border: 1px solid #4a3c2a;
+    background: #2a241c;
+    color: #f5f0e8;
+    font-size: 0.95rem;
+    cursor: pointer;
+  }
+  .option.selected { border-color: #d4a843; background: #352c1f; }
+  .option-letter { font-weight: 700; color: #d4a843; margin-right: 8px; }
+  .explication {
+    margin-top: 14px;
+    padding: 12px;
+    border-radius: 10px;
+    background: #20231e;
+    border: 1px solid #3a4a35;
+    font-size: 0.9rem;
+    line-height: 1.5;
+  }
+  .explication.wrong { background: #231d1d; border-color: #4a3030; }
+  #recap-list { margin-top: 10px; }
+  .recap-item {
+    padding: 10px;
+    border-bottom: 1px solid #3a3028;
+    font-size: 0.85rem;
+    display: flex;
+    justify-content: space-between;
+  }
+  .score-great { color: #9ed49e; }
+  .score-ok { color: #e0c878; }
+  .score-low { color: #e09e9e; }
+  footer { text-align: center; color: #6a5d4e; font-size: 0.75rem; margin-top: 24px; }
+</style>
+</head>
+<body>
+<div id="score-bar" class="hidden">
+  <span id="score-current">0/0</span>
+  <div class="progress-track"><div class="progress-fill" id="progress-fill" style="width:0%"></div></div>
+  <span id="score-pct">0%</span>
+</div>
+<div id="app">
+  <h1>QCM — Patrimoine culturel matériel et immatériel</h1>
+  <div class="subtitle">M2 Droit Civil — S9 — 30 questions</div>
+
+  <div id="start-screen" class="card">
+    <label for="chapitre-select" style="display:block; margin-bottom:8px; color:#d4a843; font-size:0.9rem;">Filtrer par chapitre (optionnel)</label>
+    <select id="chapitre-select">
+      <option value="">Tous les chapitres</option>
+                <option value="Fondements et définitions de la PI">Fondements et définitions de la PI</option>
+                <option value="Hadopi, livre numérique, brevets et marques">Hadopi, livre numérique, brevets et marques</option>
+                <option value="La contrefaçon : actes, action et sanctions">La contrefaçon : actes, action et sanctions</option>
+                <option value="L'étendue de la PI et la double protection (œuvre, droits moraux, UE)">L'étendue de la PI et la double protection (œuvre, droits moraux, UE)</option>
+                <option value="La genèse historique : de l'Antiquité à l'Ancien Régime">La genèse historique : de l'Antiquité à l'Ancien Régime</option>
+                <option value="La contrefaçon sous l'Ancien Régime et depuis la Révolution">La contrefaçon sous l'Ancien Régime et depuis la Révolution</option>
+                <option value="Le patrimoine culturel">Le patrimoine culturel</option>
+    </select>
+    <button class="main-btn" onclick="startQuiz()">Démarrer le QCM</button>
+  </div>
+
+  <div id="quiz-screen" style="display:none;"></div>
+  <div id="recap-screen" style="display:none;" class="card"></div>
+
+  <footer>QCM de révision — usage personnel</footer>
+</div>
+
+<script>
+const ALL_QUESTIONS = [{"num": 1, "id": "PCMI-001", "groupe": "Fondements et définitions de la PI", "difficulte": "facile", "type": "QCU", "question": "Combien de grandes branches comprend la propriété intellectuelle selon le cours ?", "options": {"A": "Deux : la propriété industrielle et la propriété littéraire et artistique", "B": "Une seule branche unifiée", "C": "Quatre, dont le droit des données personnelles", "D": "Trois : industrielle, littéraire et artistique, et culturelle"}, "reponse": "A", "explication": "Le cours distingue deux branches de la PI : la propriété industrielle (brevets, marques) et la propriété littéraire et artistique (droit d'auteur).", "piege": false}, {"num": 2, "id": "PCMI-005", "groupe": "Fondements et définitions de la PI", "difficulte": "moyen", "type": "QCU", "question": "Selon le Chapitre 3 du cours sur l'histoire de la PI, la France a été pionnière en 1857 dans quel domaine ?", "options": {"A": "Le droit des brevets", "B": "Le droit des marques", "C": "Le droit des dessins et modèles", "D": "Le droit à l'image"}, "reponse": "B", "explication": "La loi du 23 juin 1857 met en place le premier droit des marques moderne en France, dont le pays est pionnier.", "piege": false}, {"num": 3, "id": "PCMI-010", "groupe": "Hadopi, livre numérique, brevets et marques", "difficulte": "facile", "type": "QCU", "question": "La loi sur la copie privée, mentionnée à propos du livre numérique, date de quelle année ?", "options": {"A": "2009", "B": "1957", "C": "1985", "D": "1993"}, "reponse": "C", "explication": "La loi sur la copie privée date de 1985.", "piege": false}, {"num": 4, "id": "PCMI-016", "groupe": "Hadopi, livre numérique, brevets et marques", "difficulte": "facile", "type": "QCU", "question": "Qu'est-ce que l'INAO, cité à propos des marques et des signes de qualité agricoles ?", "options": {"A": "Un tribunal spécialisé en contrefaçon", "B": "Une agence de brevets européenne", "C": "L'Institut national des assurances obligatoires", "D": "L'Institut national de l'origine et de la qualité"}, "reponse": "D", "explication": "L'INAO (Institut national de l'origine et de la qualité) gère notamment les appellations d'origine protégée (AOP) et indications géographiques protégées (IGP).", "piege": false}, {"num": 5, "id": "PCMI-011", "groupe": "Hadopi, livre numérique, brevets et marques", "difficulte": "moyen", "type": "QCU", "question": "La base ReLIRE, évoquée dans le cours, concerne quels ouvrages ?", "options": {"A": "Les livres indisponibles (épuisés en format papier)", "B": "Les œuvres d'art spoliées pendant la guerre", "C": "Les brevets tombés dans le domaine public", "D": "Les marques déchues pour non-usage"}, "reponse": "A", "explication": "La base ReLIRE recense les livres indisponibles (épuisés en papier), confiée à la BNF pour permettre leur numérisation et l'impression à la demande.", "piege": false}, {"num": 6, "id": "PCMI-027", "groupe": "La contrefaçon : actes, action et sanctions", "difficulte": "moyen", "type": "QCU", "question": "Quelle est la peine encourue pour contrefaçon en présence de circonstances aggravantes (bande organisée) ?", "options": {"A": "3 ans et 300 000€ d'amende", "B": "7 ans et 750 000€ d'amende", "C": "15 ans de réclusion criminelle", "D": "1 an et 50 000€ d'amende"}, "reponse": "B", "explication": "La sanction de base est de 3 ans et 300 000€ d'amende (art. L.335-2 CPI), portée à 7 ans et 750 000€ en cas de circonstances aggravantes comme la bande organisée.", "piege": true}, {"num": 7, "id": "PCMI-017", "groupe": "La contrefaçon : actes, action et sanctions", "difficulte": "moyen", "type": "QCM", "question": "Quelles sont, selon le cours, les 3 exceptions permettant un acte sans l'accord du titulaire d'un droit de PI ?", "options": {"A": "Les actes couverts par une possession personnelle antérieure", "B": "Les actes liés à l'épuisement du droit", "C": "Les actes réalisés par un concurrent direct", "D": "Les actes non commerciaux (usage privé et gratuit)"}, "reponse": "ABD", "explication": "Le cours retient 3 exceptions : les actes non commerciaux, l'épuisement du droit, et la possession personnelle antérieure à l'invention brevetée.", "piege": true}, {"num": 8, "id": "PCMI-019", "groupe": "La contrefaçon : actes, action et sanctions", "difficulte": "difficile", "type": "QCU", "question": "Pourquoi les plaidoiries d'avocats sont-elles protégées par le droit d'auteur, contrairement à certains discours officiels ?", "options": {"A": "Parce que la loi les assimile à des œuvres collectives", "B": "Parce que les avocats bénéficient d'un privilège historique", "C": "Parce qu'elles demandent un vrai travail de réflexion et de rédaction personnelle", "D": "Parce qu'elles sont toujours publiées au Journal officiel"}, "reponse": "C", "explication": "Les plaidoiries, à la différence des discours officiels ou informatifs, demandent un véritable travail de réflexion et de rédaction, ce qui en fait une œuvre de l'avocat.", "piege": false}, {"num": 9, "id": "PCMI-024", "groupe": "La contrefaçon : actes, action et sanctions", "difficulte": "moyen", "type": "QCU", "question": "Quel est le délai de prescription de l'action en contrefaçon en matière civile ?", "options": {"A": "30 ans", "B": "5 ans", "C": "10 ans", "D": "3 ans"}, "reponse": "C", "explication": "Le délai de prescription est de 3 ans en matière pénale et de 10 ans en matière civile (avec des exceptions, par exemple 2 ans pour les artisans ou professionnels).", "piege": true}, {"num": 10, "id": "PCMI-040", "groupe": "L'étendue de la PI et la double protection (œuvre, droits moraux, UE)", "difficulte": "moyen", "type": "QCU", "question": "Quelle convention internationale de 1883 porte sur un accord concernant les brevets ?", "options": {"A": "La Convention de La Haye", "B": "La Convention de Berne", "C": "La Convention de Rome", "D": "La Convention de Paris"}, "reponse": "D", "explication": "La Convention de Paris (1883) réunit les grandes puissances pour trouver un accord sur les brevets.", "piege": true}, {"num": 11, "id": "PCMI-029", "groupe": "L'étendue de la PI et la double protection (œuvre, droits moraux, UE)", "difficulte": "difficile", "type": "QCU", "question": "Combien de catégories d'œuvres énumère l'art. L.112-2 CPI selon le cours ?", "options": {"A": "14", "B": "7", "C": "20", "D": "10"}, "reponse": "A", "explication": "L'art. L.112-2 CPI énumère 14 catégories de créations artistiques protégeables par le droit d'auteur.", "piege": false}, {"num": 12, "id": "PCMI-038", "groupe": "L'étendue de la PI et la double protection (œuvre, droits moraux, UE)", "difficulte": "moyen", "type": "QCU", "question": "L'ordonnance de Moulins de 1566 (art. 78) impose quoi pour tout livre, sous l'Ancien Régime ?", "options": {"A": "La gratuité obligatoire des livres religieux", "B": "Une autorisation préalable avant publication", "C": "L'anonymat de l'auteur", "D": "Un dépôt légal de 2 exemplaires uniquement"}, "reponse": "B", "explication": "L'ordonnance de Moulins de 1566 (art. 78) impose une autorisation préalable, judiciaire et administrative, pour tout livre.", "piege": false}, {"num": 13, "id": "PCMI-041", "groupe": "L'étendue de la PI et la double protection (œuvre, droits moraux, UE)", "difficulte": "moyen", "type": "QCU", "question": "Quel organisme international, auquel presque tous les États sont membres, promeut des règles communes de PI, dont le traité PCT sur les brevets ?", "options": {"A": "L'OMC", "B": "L'ONU", "C": "L'OMPI", "D": "L'UNESCO"}, "reponse": "C", "explication": "L'OMPI (Organisation Mondiale de la Propriété Intellectuelle) promeut des règles communes, dont le Traité de coopération en matière de brevets (PCT).", "piege": false}, {"num": 14, "id": "PCMI-043", "groupe": "L'étendue de la PI et la double protection (œuvre, droits moraux, UE)", "difficulte": "difficile", "type": "QCM", "question": "Quels arrêts consacrent la primauté du droit européen sur la loi française, selon le cours ?", "options": {"A": "L'arrêt Costa (CJCE)", "B": "L'arrêt Jacques Vabre (Cour de cassation)", "C": "L'arrêt Nicolo (Conseil d'État)", "D": "L'arrêt Al Mahdi (CPI)"}, "reponse": "ABC", "explication": "Les arrêts Costa, Jacques Vabre et Nicolo affirment tous que le droit européen prime sur les lois françaises en cas de conflit ; l'arrêt Al Mahdi concerne un tout autre sujet (destruction de patrimoine, crime de guerre).", "piege": true}, {"num": 15, "id": "PCMI-028", "groupe": "L'étendue de la PI et la double protection (œuvre, droits moraux, UE)", "difficulte": "moyen", "type": "QCU", "question": "Le droit d'auteur protège-t-il les idées en elles-mêmes ?", "options": {"A": "Oui, dès qu'elles sont originales", "B": "Non, aucune création de l'esprit n'est protégée avant publication", "C": "Oui, mais seulement pour les idées artistiques", "D": "Non, seule la forme donnée à une idée est protégeable (exemple de Christo)"}, "reponse": "D", "explication": "Le cours exclut la protection des idées : seule leur mise en forme concrète (l'œuvre) peut être protégée, illustré par l'exemple de l'artiste Christo.", "piege": false}, {"num": 16, "id": "PCMI-047", "groupe": "La genèse historique : de l'Antiquité à l'Ancien Régime", "difficulte": "facile", "type": "QCU", "question": "Quel auteur romain écrit le premier Traité d'agronomie, référence jusqu'au début du Moyen Âge ?", "options": {"A": "Pline l'Ancien", "B": "Buffon", "C": "Cicéron", "D": "Caton l'Ancien"}, "reponse": "D", "explication": "Caton l'Ancien, connu pour « Carthago delenda est », est l'auteur du premier Traité d'agronomie romain.", "piege": true}, {"num": 17, "id": "PCMI-061", "groupe": "La genèse historique : de l'Antiquité à l'Ancien Régime", "difficulte": "difficile", "type": "QCU", "question": "Quelle est la grande innovation occidentale de l'imprimerie qui, contrairement au modèle asiatique, fait baisser fortement le coût unitaire des livres ?", "options": {"A": "Les caractères mobiles réutilisables d'une œuvre à l'autre", "B": "L'encre végétale", "C": "La reliure en cuir", "D": "Le papier recyclé"}, "reponse": "A", "explication": "En Occident, les caractères sont détachables et réutilisables d'une œuvre à l'autre (contrairement à l'Asie où ils étaient propres à chaque œuvre), ce qui fait fortement baisser le coût unitaire.", "piege": false}, {"num": 18, "id": "PCMI-056", "groupe": "La genèse historique : de l'Antiquité à l'Ancien Régime", "difficulte": "difficile", "type": "QCU", "question": "Pourquoi l'Encyclopédie de Diderot au 18e siècle a-t-elle donné lieu à des éditions pirates, selon le cours ?", "options": {"A": "Parce qu'elle était publiée anonymement", "B": "Parce qu'elle était trop chère et difficile d'accès (900 livres)", "C": "Parce qu'elle était interdite par le roi", "D": "Parce qu'elle n'était pas protégée par un privilège"}, "reponse": "B", "explication": "Le prix d'accès très élevé de l'Encyclopédie (900 livres, soit plusieurs années de revenus) a conduit à des éditions pirates moins soignées.", "piege": false}, {"num": 19, "id": "PCMI-060", "groupe": "La genèse historique : de l'Antiquité à l'Ancien Régime", "difficulte": "moyen", "type": "QCU", "question": "Où a lieu la première expérimentation occidentale de l'imprimerie, vers 1440 ?", "options": {"A": "À Paris", "B": "À Venise", "C": "Dans la vallée du Rhin (entre Strasbourg et Mayence)", "D": "À Londres"}, "reponse": "C", "explication": "La première expérimentation occidentale de l'imprimerie a lieu vers 1440 dans la vallée du Rhin, financée par des fonds privés.", "piege": false}, {"num": 20, "id": "PCMI-052", "groupe": "La genèse historique : de l'Antiquité à l'Ancien Régime", "difficulte": "difficile", "type": "QCU", "question": "Qu'est-ce que la « donation de Constantin », citée par le cours à propos des faux médiévaux ?", "options": {"A": "Une loi carolingienne authentique sur les successions", "B": "Un vrai texte de l'empereur Constantin donnant des biens à l'Église", "C": "Un capitulaire mérovingien reconnu comme authentique", "D": "Un faux texte, fabriqué vers le 8e siècle, censé émaner de Constantin"}, "reponse": "D", "explication": "La donation de Constantin est un faux texte, fabriqué vers le 8e siècle, dont la fausseté n'a été démontrée qu'au 15e siècle.", "piege": true}, {"num": 21, "id": "PCMI-068", "groupe": "La genèse historique : de l'Antiquité à l'Ancien Régime", "difficulte": "difficile", "type": "QCU", "question": "Que prévoient les arrêts du Conseil du 30 août 1777 concernant la durée du privilège de l'auteur ?", "options": {"A": "10 ans puis domaine public", "B": "20 ans puis renouvelable", "C": "La durée de vie de l'auteur uniquement", "D": "5 ans puis domaine public"}, "reponse": "A", "explication": "Le privilège de l'auteur dure désormais 10 ans ; passé ce délai, l'œuvre tombe dans le domaine public et peut être reproduite librement.", "piege": false}, {"num": 22, "id": "PCMI-064", "groupe": "La genèse historique : de l'Antiquité à l'Ancien Régime", "difficulte": "difficile", "type": "QCU", "question": "Avec le système de 1686, à combien d'imprimeurs est ramené le numerus clausus à Paris ?", "options": {"A": "100", "B": "36 (contre environ 90 auparavant)", "C": "12", "D": "250"}, "reponse": "B", "explication": "Le numerus clausus de 1686 ramène le nombre d'imprimeurs parisiens d'environ 90 à 36, avec 12 à Rouen et 12 à Lyon.", "piege": false}, {"num": 23, "id": "PCMI-053", "groupe": "La genèse historique : de l'Antiquité à l'Ancien Régime", "difficulte": "moyen", "type": "QCU", "question": "Qu'est-ce qu'une ordalie, dans le système judiciaire du Haut Moyen Âge ?", "options": {"A": "Une amende versée directement au roi", "B": "Un serment prêté devant plusieurs cojureurs uniquement", "C": "Un « jugement de Dieu » où l'issue relève du hasard (ex : épreuve du fer chaud)", "D": "Un jugement rendu par un tribunal ecclésiastique"}, "reponse": "C", "explication": "L'ordalie est un système où l'issue relève du hasard, interprété comme un signe de Dieu, comme l'épreuve du fer chaud (ordalie unilatérale) ou le duel judiciaire (ordalie bilatérale).", "piege": false}, {"num": 24, "id": "PCMI-075", "groupe": "La contrefaçon sous l'Ancien Régime et depuis la Révolution", "difficulte": "difficile", "type": "QCU", "question": "Quelle loi de 1957 consacre définitivement le droit moral de l'auteur en droit français ?", "options": {"A": "La loi du 14 juillet 1957", "B": "La loi du 1er janvier 1957", "C": "La loi du 11 mars 1957", "D": "La loi du 3 mars 1957"}, "reponse": "D", "explication": "La loi du 3 mars 1957 consacre le droit moral et entérine la jurisprudence antérieure qui l'avait progressivement construit.", "piege": false}, {"num": 25, "id": "PCMI-071", "groupe": "La contrefaçon sous l'Ancien Régime et depuis la Révolution", "difficulte": "moyen", "type": "QCU", "question": "Avignon, enclave pontificale, devient un centre majeur de contrefaçon à partir de quelle période, après s'être d'abord reconvertie depuis la contrebande de tabac ?", "options": {"A": "1730", "B": "1850", "C": "1900", "D": "1680"}, "reponse": "A", "explication": "Avignon devient un centre majeur de contrefaçon à partir de 1730, après qu'un accord diplomatique de 1738 a interdit la culture de tabac de contrebande, poussant les habitants vers l'imprimerie.", "piege": false}, {"num": 26, "id": "PCMI-072", "groupe": "La contrefaçon sous l'Ancien Régime et depuis la Révolution", "difficulte": "difficile", "type": "QCU", "question": "Quelle société suisse prend le relais de la contrefaçon après que la France a verrouillé Avignon ?", "options": {"A": "La SACEM", "B": "La Société typographique de Neuchâtel (STN)", "C": "La Comédie-Française", "D": "L'Union des fabricants"}, "reponse": "B", "explication": "La Société typographique de Neuchâtel (STN), qui fait finalement faillite en 1787, prend le relais de la contrefaçon après le verrouillage d'Avignon.", "piege": false}, {"num": 27, "id": "PCMI-080", "groupe": "Le patrimoine culturel", "difficulte": "facile", "type": "QCU", "question": "Comment l'article L.1 du Code du patrimoine définit-il le patrimoine ?", "options": {"A": "Les seules œuvres conservées dans les musées nationaux", "B": "Les biens culturels âgés de plus de 100 ans", "C": "Tout bien, immobilier ou mobilier, public ou privé, présentant un intérêt historique, artistique, archéologique ou scientifique", "D": "Uniquement les monuments classés appartenant à l'État"}, "reponse": "C", "explication": "L'art. L.1 du Code du patrimoine retient une définition large incluant tous les biens, publics ou privés, présentant un intérêt historique, artistique, archéologique, esthétique, scientifique ou technique.", "piege": false}, {"num": 28, "id": "PCMI-086", "groupe": "Le patrimoine culturel", "difficulte": "difficile", "type": "QCM", "question": "Depuis la loi du 23 juin 2006, quels mécanismes encadrés le droit français admet-il pour transmettre un bien de famille sans pouvoir le céder (ancienne substitution fidéicommissaire) ?", "options": {"A": "La dation en paiement", "B": "La libéralité résiduelle", "C": "La libéralité graduelle", "D": "Le trust anglo-saxon"}, "reponse": "BC", "explication": "Depuis la loi du 23 juin 2006, le droit français admet la libéralité graduelle (art. 1048 et s.) et la libéralité résiduelle (art. 1057 et s.) ; la dation en paiement est un dispositif fiscal distinct et le trust n'est pas un mécanisme de droit français.", "piege": true}, {"num": 29, "id": "PCMI-082", "groupe": "Le patrimoine culturel", "difficulte": "difficile", "type": "QCU", "question": "Quelle convention de l'UNESCO, entrée en vigueur en 2006, porte sur la sauvegarde du patrimoine culturel immatériel ?", "options": {"A": "La convention de 2005", "B": "La convention de 1954 (La Haye)", "C": "La convention de 1972", "D": "La convention de 2003"}, "reponse": "D", "explication": "La convention de 2003 pour la sauvegarde du patrimoine culturel immatériel est entrée en vigueur en 2006 et a été ratifiée par la France la même année.", "piege": false}, {"num": 30, "id": "PCMI-081", "groupe": "Le patrimoine culturel", "difficulte": "moyen", "type": "QCM", "question": "Parmi les exemples suivants, lesquels sont cités par le cours comme patrimoine immatériel français inscrit par l'UNESCO ?", "options": {"A": "Le maloya de La Réunion", "B": "Le repas gastronomique des Français", "C": "La cathédrale Notre-Dame de Paris", "D": "La dentelle de point d'Alençon"}, "reponse": "ABD", "explication": "La dentelle d'Alençon, le repas gastronomique des Français et le maloya de La Réunion sont cités comme exemples de patrimoine immatériel ; Notre-Dame est un monument, donc du patrimoine matériel.", "piege": true}];
+
+let activeQuestions = [];
+let currentIndex = 0;
+let userAnswers = [];
+let score = 0;
+
+function escapeHtml(str) {
+  const div = document.createElement('div');
+  div.textContent = str;
+  return div.innerHTML;
+}
+
+function startQuiz() {
+  const chapitre = document.getElementById('chapitre-select').value;
+  activeQuestions = chapitre
+    ? ALL_QUESTIONS.filter(q => q.groupe === chapitre)
+    : ALL_QUESTIONS.slice();
+  currentIndex = 0;
+  userAnswers = new Array(activeQuestions.length).fill(null);
+  score = 0;
+  document.getElementById('start-screen').style.display = 'none';
+  document.getElementById('recap-screen').style.display = 'none';
+  document.getElementById('quiz-screen').style.display = 'block';
+  document.getElementById('score-bar').classList.remove('hidden');
+  renderQuestion();
+}
+
+function getSelectedLetters(qi) {
+  return userAnswers[qi] || [];
+}
+
+function selectOption(qi, letter) {
+  const q = activeQuestions[qi];
+  if (userAnswers[qi] && userAnswers[qi].validated) return;
+  let sel = userAnswers[qi] && userAnswers[qi].letters ? userAnswers[qi].letters.slice() : [];
+  if (q.type === 'QCU') {
+    sel = [letter];
+  } else {
+    const idx = sel.indexOf(letter);
+    if (idx >= 0) sel.splice(idx, 1);
+    else sel.push(letter);
+  }
+  userAnswers[qi] = { letters: sel, validated: false };
+  renderQuestion();
+}
+
+function validateAnswer(qi) {
+  const cur = userAnswers[qi];
+  if (!cur || !cur.letters || cur.letters.length === 0) return;
+  cur.validated = true;
+  const q = activeQuestions[qi];
+  const correctLetters = q.reponse.split('');
+  const selLetters = cur.letters.slice().sort();
+  const isCorrect = JSON.stringify(selLetters) === JSON.stringify(correctLetters.slice().sort());
+  cur.correct = isCorrect;
+  if (isCorrect) score++;
+  updateScoreBar();
+  renderQuestion();
+}
+
+function applyCard(qi, q, selected) {
+  const container = document.getElementById('options-' + qi);
+  if (!container) return;
+  const cur = userAnswers[qi];
+  const validated = cur && cur.validated;
+  const correctLetters = q.reponse.split('');
+  Array.from(container.children).forEach(btn => {
+    const letter = btn.dataset.letter;
+    btn.style.removeProperty('background');
+    btn.style.removeProperty('border-color');
+    if (validated) {
+      if (correctLetters.includes(letter)) {
+        btn.style.setProperty('background', '#2d4a2d', 'important');
+        btn.style.setProperty('border-color', '#6ec96e', 'important');
+      } else if (selected.includes(letter)) {
+        btn.style.setProperty('background', '#4a1f1f', 'important');
+        btn.style.setProperty('border-color', '#e06e6e', 'important');
+      }
+    } else if (selected.includes(letter)) {
+      btn.classList.add('selected');
+    } else {
+      btn.classList.remove('selected');
+    }
+  });
+}
+
+function renderExplication(qi) {
+  const q = activeQuestions[qi];
+  const cur = userAnswers[qi];
+  if (!cur || !cur.validated) return '';
+  const cls = cur.correct ? '' : 'wrong';
+  const verdict = cur.correct ? '✅ Bonne réponse !' : '❌ Pas tout à fait.';
+  return `<div class="explication ${cls}"><strong>${verdict}</strong><br>${escapeHtml(q.explication)}</div>`;
+}
+
+function renderQuestion() {
+  const qi = currentIndex;
+  const q = activeQuestions[qi];
+  const container = document.getElementById('quiz-screen');
+  const cur = userAnswers[qi] || { letters: [] };
+  const selected = cur.letters || [];
+  const validated = cur.validated;
+
+  const badges = [
+    `<span class="badge badge-${q.difficulte}">${q.difficulte}</span>`,
+    q.type === 'QCM' ? '<span class="badge" style="background:#2a3a4a;color:#9ec0e0;">QCM (plusieurs réponses)</span>' : '',
+    q.piege ? '<span class="badge badge-piege">⚠ piège</span>' : '',
+  ].join(' ');
+
+  let optionsHtml = '';
+  for (const letter of ['A', 'B', 'C', 'D']) {
+    if (!q.options[letter]) continue;
+    optionsHtml += `<button class="option" data-letter="${letter}" onclick="selectOption(${qi}, '${letter}')">
+      <span class="option-letter">${letter}.</span>${escapeHtml(q.options[letter])}
+    </button>`;
+  }
+
+  container.innerHTML = `
+    <div class="card">
+      <div class="q-meta">${badges}<span style="margin-left:auto;">${q.groupe}</span></div>
+      <div class="q-text">Q${qi + 1}/${activeQuestions.length}. ${escapeHtml(q.question)}</div>
+      <div id="options-${qi}">${optionsHtml}</div>
+      ${!validated ? `<button class="main-btn" onclick="validateAnswer(${qi})" ${selected.length === 0 ? 'disabled' : ''}>Valider</button>` : ''}
+      ${renderExplication(qi)}
+      ${validated ? `<button class="main-btn" onclick="nextQuestion()">${qi + 1 === activeQuestions.length ? 'Voir le récapitulatif' : 'Question suivante'}</button>` : ''}
+    </div>
+  `;
+  applyCard(qi, q, selected);
+}
+
+function nextQuestion() {
+  if (currentIndex + 1 >= activeQuestions.length) {
+    showRecap();
+  } else {
+    currentIndex++;
+    renderQuestion();
+  }
+}
+
+function updateScoreBar() {
+  const answered = userAnswers.filter(a => a && a.validated).length;
+  const total = activeQuestions.length;
+  document.getElementById('score-current').textContent = `${score}/${answered}`;
+  const pct = answered > 0 ? Math.round((score / answered) * 100) : 0;
+  document.getElementById('score-pct').textContent = pct + '%';
+  document.getElementById('progress-fill').style.width = (answered / total * 100) + '%';
+}
+
+function scoreClass(correct, total) {
+  const pct = total > 0 ? correct / total : 0;
+  if (pct >= 0.8) return 'score-great';
+  if (pct >= 0.5) return 'score-ok';
+  return 'score-low';
+}
+
+function showRecap() {
+  document.getElementById('quiz-screen').style.display = 'none';
+  document.getElementById('score-bar').classList.add('hidden');
+  const recap = document.getElementById('recap-screen');
+  recap.style.display = 'block';
+  const total = activeQuestions.length;
+  const cls = scoreClass(score, total);
+  let itemsHtml = '';
+  activeQuestions.forEach((q, i) => {
+    const a = userAnswers[i];
+    const ok = a && a.correct;
+    itemsHtml += `<div class="recap-item"><span>${i + 1}. ${escapeHtml(q.question.slice(0, 60))}${q.question.length > 60 ? '…' : ''}</span><span>${ok ? '✅' : '❌'}</span></div>`;
+  });
+  recap.innerHTML = `
+    <h2 style="color:#d4a843; margin-bottom:10px;">Résultat</h2>
+    <div class="${cls}" style="font-size:1.8rem; font-weight:700; margin-bottom:14px;">${score}/${total}</div>
+    <div id="recap-list">${itemsHtml}</div>
+    <button class="main-btn" style="margin-top:16px;" onclick="restartQuiz()">Recommencer</button>
+  `;
+}
+
+function restartQuiz() {
+  document.getElementById('recap-screen').style.display = 'none';
+  document.getElementById('start-screen').style.display = 'block';
+}
+</script>
+</body>
+</html>
