@@ -1,0 +1,350 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="apple-mobile-web-app-title" content="QCM DJRS">
+<link rel="apple-touch-icon" href="data:image/png;base64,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b9gDQIANGTL4if9+LMArcYobb7ze75/+LWbNmvHA/fcG23ghEwFAIEVFRT391B+jooJrT3To0CGPPvJQx22XuXNvHT9+XMfNH1CJACCQZs6YnpvbJ5BrcIqWJkVGRnboWv3p6SfT0325AA/wo+D65gVpbr75RpVD3rlr1zdfry8s3FladqSm5rjFYnW5XDExMampKZmZmWec0TMvN3fgoIGDBw2Mj49XOc/Tuubqq/r06a1mDgaD4Z13F2/c+N3Ro0etVltaWuqgQYOmTZ0yceLFXn89JSVl3ry7588PujMfEIUAIGDO7NcvLy/X6+LLyo48/Mjvt23796lTmn9UUXF0x46Clv83MjLy7LOHTxh/0fjx47p37+515ieJjIycM+cWNb+1Zs3a+x94yGKxnpi4stJQWbl2zZq1F5x/3ssv/zUuLrb1+Vx5xax33nnv4MFDahYHdAQOASFgxo4d43XZlZWGK668+rSf/qflcrny87c++dSfLho/acqU6e++u7ihocHrUk4YPXpUTk621+kLd+66+557f/7p/3PrN3z78COPep1Jc2xmq4oN0EEIAAJm8OBBXpf9wgt/NZlMXic7rX379//xyafHnnvh/PmP7927T81MLrlkoprJ/vjHp1p/yM/KlV9s3brN66ymTp2SkpLidTKggxAABEzPnj28Lvurr7/xOk3rLBbLhx/989rrVJ1sOOecEV4XV1JSsn37Dq+T/evjJV6niYmJuWSSquQAHYEAIGC83vfrdDpra2s1W7+kpKReZ5zhdXH5+d6/2iuKomYPQFGUyZMneV0i0EEIAAImPt7LE9+ioqJOPPJTA927d1OzlH379quZ7OjRY2pOP4wYcXZsrJfTxUAHIQAIGDXPyp8w4SLN1q9z585qllVbV6dmMkVR6uvrvU6p1+uHDBnsdTKgIxAABIyawzsPPnBft26qvpi3X4K6GwisVovKZZnNqqYcNnSIyhkC/kUAEDCmWu9fpbOysj5d+vGNN1zn89OY1YvSq7otJjZW7bsKvB7jahFs90JDDgKAgCkuLlaz7OTkTvPn/37Td+v//PyzU6ZcpvJAjQ+s1v/c1dWKlORklTPv1KmTmin79Amuh2FADlVfeYCOsGVz/swZ01XOOTExcerUKVOnTlGU5vOrhYU7CwoLd+7ctXPnLrPZrHImrTOZVF1x9EuvhDxJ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">
+<title>QCM Documentation juridique et recherche de sources</title>
+<style>
+  * { box-sizing: border-box; margin: 0; padding: 0; -webkit-tap-highlight-color: transparent; }
+  html, body {
+    background: #1a1612;
+    color: #f5f0e8;
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+    min-height: 100vh;
+  }
+  #app { max-width: 640px; margin: 0 auto; padding: 16px; padding-bottom: 100px; }
+  h1 {
+    font-size: 1.3rem;
+    color: #d4a843;
+    text-align: center;
+    margin-bottom: 4px;
+    font-weight: 700;
+  }
+  .subtitle { text-align: center; color: #b8a888; font-size: 0.85rem; margin-bottom: 18px; }
+  .card {
+    background: #241f19;
+    border: 1px solid #b8860b;
+    border-radius: 14px;
+    padding: 18px;
+    margin-bottom: 16px;
+  }
+  select, button.main-btn {
+    width: 100%;
+    padding: 14px;
+    border-radius: 10px;
+    border: 1px solid #b8860b;
+    background: #241f19;
+    color: #f5f0e8;
+    font-size: 1rem;
+    margin-bottom: 12px;
+  }
+  button.main-btn {
+    background: #b8860b;
+    color: #1a1612;
+    font-weight: 700;
+    border: none;
+    cursor: pointer;
+  }
+  button.main-btn:active { opacity: 0.8; }
+  button.main-btn:disabled { opacity: 0.4; }
+  #score-bar {
+    position: sticky;
+    top: 0;
+    z-index: 10;
+    background: #1a1612ee;
+    backdrop-filter: blur(6px);
+    padding: 10px 16px;
+    border-bottom: 1px solid #b8860b;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    font-size: 0.9rem;
+  }
+  #score-bar.hidden { display: none; }
+  .progress-track {
+    flex: 1;
+    height: 6px;
+    background: #3a3028;
+    border-radius: 3px;
+    margin: 0 12px;
+    overflow: hidden;
+  }
+  .progress-fill { height: 100%; background: #d4a843; transition: width 0.3s; }
+  .q-meta {
+    font-size: 0.75rem;
+    color: #b8a888;
+    margin-bottom: 8px;
+    display: flex;
+    gap: 8px;
+    flex-wrap: wrap;
+  }
+  .badge {
+    display: inline-block;
+    padding: 2px 8px;
+    border-radius: 6px;
+    font-size: 0.7rem;
+    font-weight: 600;
+  }
+  .badge-facile { background: #2d4a2d; color: #9ed49e; }
+  .badge-moyen { background: #4a3c1a; color: #e0c878; }
+  .badge-difficile { background: #4a1f1f; color: #e09e9e; }
+  .badge-piege { background: #5a2a0a; color: #f0b870; }
+  .q-text { font-size: 1.05rem; margin-bottom: 14px; line-height: 1.4; }
+  .option {
+    display: block;
+    width: 100%;
+    text-align: left;
+    padding: 12px 14px;
+    margin-bottom: 8px;
+    border-radius: 10px;
+    border: 1px solid #4a3c2a;
+    background: #2a241c;
+    color: #f5f0e8;
+    font-size: 0.95rem;
+    cursor: pointer;
+  }
+  .option.selected { border-color: #d4a843; background: #352c1f; }
+  .option-letter { font-weight: 700; color: #d4a843; margin-right: 8px; }
+  .explication {
+    margin-top: 14px;
+    padding: 12px;
+    border-radius: 10px;
+    background: #20231e;
+    border: 1px solid #3a4a35;
+    font-size: 0.9rem;
+    line-height: 1.5;
+  }
+  .explication.wrong { background: #231d1d; border-color: #4a3030; }
+  #recap-list { margin-top: 10px; }
+  .recap-item {
+    padding: 10px;
+    border-bottom: 1px solid #3a3028;
+    font-size: 0.85rem;
+    display: flex;
+    justify-content: space-between;
+  }
+  .score-great { color: #9ed49e; }
+  .score-ok { color: #e0c878; }
+  .score-low { color: #e09e9e; }
+  footer { text-align: center; color: #6a5d4e; font-size: 0.75rem; margin-top: 24px; }
+</style>
+</head>
+<body>
+<div id="score-bar" class="hidden">
+  <span id="score-current">0/0</span>
+  <div class="progress-track"><div class="progress-fill" id="progress-fill" style="width:0%"></div></div>
+  <span id="score-pct">0%</span>
+</div>
+<div id="app">
+  <h1>QCM — Documentation juridique et recherche de sources</h1>
+  <div class="subtitle">M2 Droit Civil — S9 — 30 questions</div>
+
+  <div id="start-screen" class="card">
+    <label for="chapitre-select" style="display:block; margin-bottom:8px; color:#d4a843; font-size:0.9rem;">Filtrer par chapitre (optionnel)</label>
+    <select id="chapitre-select">
+      <option value="">Tous les chapitres</option>
+                <option value="L'Antiquité : l'Orient et la Grèce">L'Antiquité : l'Orient et la Grèce</option>
+                <option value="Rome : l'ancien droit et le droit classique">Rome : l'ancien droit et le droit classique</option>
+                <option value="La codification romaine et Justinien">La codification romaine et Justinien</option>
+                <option value="Le droit barbare et la personnalité des lois">Le droit barbare et la personnalité des lois</option>
+                <option value="La législation royale : carolingiens, féodalité et renouveau">La législation royale : carolingiens, féodalité et renouveau</option>
+                <option value="La coutume : définition, difficultés et rédaction">La coutume : définition, difficultés et rédaction</option>
+    </select>
+    <button class="main-btn" onclick="startQuiz()">Démarrer le QCM</button>
+  </div>
+
+  <div id="quiz-screen" style="display:none;"></div>
+  <div id="recap-screen" style="display:none;" class="card"></div>
+
+  <footer>QCM de révision — usage personnel</footer>
+</div>
+
+<script>
+const ALL_QUESTIONS = [{"num": 1, "id": "DJRS-001", "groupe": "L'Antiquité : l'Orient et la Grèce", "difficulte": "facile", "type": "QCU", "question": "Quel critère marque, selon le cours, la fin de la préhistoire et le début de l'histoire ?", "options": {"A": "L'invention de l'écriture", "B": "La fondation des premières cités", "C": "L'apparition de la monnaie", "D": "L'invention de l'agriculture"}, "reponse": "A", "explication": "La distinction entre préhistoire et histoire repose sur l'invention de l'écriture, vers -3500/-4000 avant J.-C.", "piege": false}, {"num": 2, "id": "DJRS-004", "groupe": "L'Antiquité : l'Orient et la Grèce", "difficulte": "difficile", "type": "QCU", "question": "Que signifie la loi du talion édictée dans le Code d'Hammourabi ?", "options": {"A": "La vengeance privée est totalement interdite au profit de l'État", "B": "Il est interdit d'infliger à son agresseur une blessure plus grave que celle subie", "C": "Seuls les nobles peuvent se venger", "D": "Toute infraction est punie par une amende versée au roi"}, "reponse": "B", "explication": "La loi du talion encadre, sans la supprimer, la vengeance privée : elle interdit d'infliger un dommage plus grave que celui subi, ce qui reste une législation archaïque.", "piege": false}, {"num": 3, "id": "DJRS-007", "groupe": "Rome : l'ancien droit et le droit classique", "difficulte": "facile", "type": "QCU", "question": "En quelle année l'aristocratie romaine renverse-t-elle le dernier roi et instaure-t-elle la République ?", "options": {"A": "-27", "B": "-753", "C": "-509", "D": "-450"}, "reponse": "C", "explication": "En -509, l'aristocratie renverse Tarquin le Superbe et instaure la République, un régime en réalité oligarchique.", "piege": false}, {"num": 4, "id": "DJRS-009", "groupe": "Rome : l'ancien droit et le droit classique", "difficulte": "moyen", "type": "QCU", "question": "Pourquoi la loi des XII Tables (-450) est-elle une nouveauté majeure ?", "options": {"A": "Elle crée le droit prétorien", "B": "Elle accorde la citoyenneté à tous les pérégrins", "C": "Elle supprime définitivement la coutume", "D": "C'est la première loi écrite adoptée par l'assemblée du peuple romain"}, "reponse": "D", "explication": "La loi des XII Tables est la première loi écrite adoptée par les comices (assemblée du peuple), rendant le droit accessible à tous et non plus réservé aux pontifes.", "piege": false}, {"num": 5, "id": "DJRS-013", "groupe": "Rome : l'ancien droit et le droit classique", "difficulte": "difficile", "type": "QCM", "question": "Quelles sont les 4 formes principales des constitutions impériales mentionnées par le cours ?", "options": {"A": "Les édits", "B": "Les décrets", "C": "Les mandats et les rescrits", "D": "Les sénatus-consultes"}, "reponse": "ABC", "explication": "Les constitutions impériales prennent 4 formes : édits, décrets, mandats et rescrits ; les sénatus-consultes sont une source distincte, antérieure, émanant du Sénat.", "piege": true}, {"num": 6, "id": "DJRS-021", "groupe": "La codification romaine et Justinien", "difficulte": "moyen", "type": "QCM", "question": "Quelles sont les 2 disciplines appelées « droits savants », seules enseignées dans les facultés de droit avant la Révolution ?", "options": {"A": "Le droit romain", "B": "Le droit coutumier français", "C": "Le droit public français", "D": "Le droit canonique"}, "reponse": "AD", "explication": "Les droits savants, rédigés en latin et de portée supranationale, sont le droit romain et le droit canonique ; le droit français n'est enseigné qu'à partir de Louis 14.", "piege": true}, {"num": 7, "id": "DJRS-023", "groupe": "La codification romaine et Justinien", "difficulte": "difficile", "type": "QCU", "question": "Selon la Constitution Tanta, sur combien d'années environ le Digeste harmonise-t-il le droit romain ?", "options": {"A": "Environ 450 ans", "B": "Environ 1400 ans", "C": "Environ 840 ans", "D": "Environ 2000 ans"}, "reponse": "B", "explication": "La Constitution Tanta évoque un droit harmonisé depuis la fondation de Rome, soit près de 1400 ans, incluant la monarchie, la République et l'Empire.", "piege": false}, {"num": 8, "id": "DJRS-019", "groupe": "La codification romaine et Justinien", "difficulte": "moyen", "type": "QCU", "question": "À quel siècle le droit romain de Justinien est-il redécouvert en Occident, après être resté ignoré pendant environ 5 siècles ?", "options": {"A": "Le 8e siècle", "B": "Le 13e siècle", "C": "Le 11e siècle", "D": "Le 9e siècle"}, "reponse": "C", "explication": "Le Corpus Juris Civilis, resté inconnu en Occident après 476, est redécouvert au 11e siècle, notamment grâce à l'enseignement d'Irnerius à Bologne.", "piege": false}, {"num": 9, "id": "DJRS-016", "groupe": "La codification romaine et Justinien", "difficulte": "difficile", "type": "QCM", "question": "Quels sont les 4 ouvrages qui composent le Corpus Juris Civilis de Justinien ?", "options": {"A": "Le Code Théodosien", "B": "Les Institutes et les Novelles", "C": "Le Codex", "D": "Le Digeste"}, "reponse": "BCD", "explication": "Le Corpus Juris Civilis se compose de 4 ouvrages : le Codex (529), le Digeste (533), les Institutes (533) et les Novelles (534) ; le Code Théodosien est une œuvre antérieure, distincte.", "piege": true}, {"num": 10, "id": "DJRS-028", "groupe": "Le droit barbare et la personnalité des lois", "difficulte": "difficile", "type": "QCU", "question": "Qu'est-ce que le wergeld dans la loi salique ?", "options": {"A": "Le prix de l'homme, un système de compositions pécuniaires substitué à la vengeance", "B": "Le nom de la procédure d'ordalie", "C": "Le droit d'exploiter une forêt seigneuriale", "D": "Une taxe versée uniquement au clergé"}, "reponse": "A", "explication": "Le wergeld (« prix de l'homme ») est un système de compositions pécuniaires : à chaque dommage correspond une somme, destinée surtout à la victime, pour éviter la vengeance privée.", "piege": false}, {"num": 11, "id": "DJRS-027", "groupe": "Le droit barbare et la personnalité des lois", "difficulte": "moyen", "type": "QCU", "question": "Quel événement de 751 illustre l'alliance du trône et de l'autel, aux côtés du baptême de Clovis ?", "options": {"A": "Le couronnement de Charlemagne comme empereur", "B": "La bataille de Poitiers", "C": "Le traité de Verdun", "D": "L'avènement de Pépin le Bref, sacré avec l'appui de la papauté"}, "reponse": "D", "explication": "Pépin le Bref, en 751, fonde la dynastie carolingienne avec l'appui des évêques et de la papauté, et devient le premier roi sacré.", "piege": false}, {"num": 12, "id": "DJRS-025", "groupe": "Le droit barbare et la personnalité des lois", "difficulte": "difficile", "type": "QCU", "question": "Pourquoi les Francs reprennent-ils le Bréviaire d'Alaric pour leurs sujets gallo-romains ?", "options": {"A": "Parce qu'ils ont conquis les Wisigoths puis incorporé le royaume des Burgondes", "B": "Parce qu'ils n'avaient pas de loi propre", "C": "Parce que c'est la loi des Francs saliens", "D": "Parce que le pape le leur a imposé"}, "reponse": "A", "explication": "Clovis ayant imposé son autorité sur les Wisigoths puis les Burgondes, les Francs reprennent pour leurs sujets gallo-romains le Bréviaire d'Alaric, loi des Gallo-Romains chez les Wisigoths.", "piege": false}, {"num": 13, "id": "DJRS-026", "groupe": "Le droit barbare et la personnalité des lois", "difficulte": "moyen", "type": "QCU", "question": "Dans le Bréviaire d'Alaric, pourquoi le roi wisigoth associe-t-il les évêques et les nobles à la rédaction du texte ?", "options": {"A": "Parce que le pape l'a imposé", "B": "Pour obtenir une légitimité auprès de la population gallo-romaine", "C": "Parce que la loi l'exige depuis la loi des XII Tables", "D": "Pour éviter de payer les copistes"}, "reponse": "B", "explication": "Le roi barbare, dont l'autorité peut être contestée, associe les évêques (seule institution stable après 476) et les nobles pour légitimer son texte auprès des Gallo-Romains.", "piege": false}, {"num": 14, "id": "DJRS-033", "groupe": "La législation royale : carolingiens, féodalité et renouveau", "difficulte": "facile", "type": "QCU", "question": "D'où vient le mot « capitulaire », désignant les textes législatifs carolingiens ?", "options": {"A": "Du nom de l'empereur Capet", "B": "D'un lieu-dit près d'Aix-la-Chapelle", "C": "Du latin capitula, « petits chapitres »", "D": "Du mot « capitale », siège du pouvoir"}, "reponse": "C", "explication": "Le mot capitulaire vient du latin capitula, « petits chapitres », désignant les textes législatifs de portée générale promulgués par les empereurs carolingiens.", "piege": false}, {"num": 15, "id": "DJRS-034", "groupe": "La législation royale : carolingiens, féodalité et renouveau", "difficulte": "moyen", "type": "QCU", "question": "Quelle est la particularité des capitulaires, contrairement aux lois modernes ?", "options": {"A": "Ils ne concernent jamais le domaine religieux", "B": "Ils sont rédigés uniquement en grec", "C": "Ils sont perpétuels et s'appliquent automatiquement après la mort de l'empereur", "D": "Ils doivent être renouvelés par chaque nouvel empereur pour continuer à s'appliquer"}, "reponse": "D", "explication": "Les capitulaires ne sont pas perpétuels : à la mort de l'empereur, son successeur doit les reprendre pour qu'ils continuent de s'appliquer.", "piege": false}, {"num": 16, "id": "DJRS-036", "groupe": "La législation royale : carolingiens, féodalité et renouveau", "difficulte": "moyen", "type": "QCU", "question": "Quel traité de 843 met fin à la guerre fratricide entre les fils de Louis le Pieux et coupe l'empire en 3 bandes verticales ?", "options": {"A": "Le traité de Verdun", "B": "Le traité de Westphalie", "C": "La paix de 1155", "D": "Le traité de Rome"}, "reponse": "A", "explication": "Le traité de Verdun (843) met fin à la guerre fratricide et coupe l'empire en 3 royaumes indépendants dans les faits.", "piege": false}, {"num": 17, "id": "DJRS-039", "groupe": "La législation royale : carolingiens, féodalité et renouveau", "difficulte": "moyen", "type": "QCM", "question": "Quelles décisions du 9e siècle figent l'aristocratie franque, favorisant l'émergence d'une noblesse héréditaire ?", "options": {"A": "L'hérédité des fonctions comtales", "B": "L'élection d'un Capétien en 987", "C": "L'inamovibilité des comtes", "D": "Le traité de Verdun"}, "reponse": "AC", "explication": "L'inamovibilité des comtes (ils ne peuvent être renvoyés que pour forfaiture) puis l'hérédité de leur fonction figent l'aristocratie et créent une noblesse héréditaire.", "piege": true}, {"num": 18, "id": "DJRS-041", "groupe": "La législation royale : carolingiens, féodalité et renouveau", "difficulte": "difficile", "type": "QCU", "question": "Où le roi de France dispose-t-il d'une autorité réelle, en dehors de son domaine propre, aux 10e-11e siècles ?", "options": {"A": "Dans tout le royaume", "B": "Nulle part : son autorité réelle ne dépasse pas son domaine direct (l'Île-de-France)", "C": "Uniquement dans les villes ayant une charte", "D": "Uniquement en Lorraine"}, "reponse": "B", "explication": "Le roi n'a une autorité réelle que dans les seigneuries de son domaine direct, correspondant à l'Île-de-France ; ailleurs, les seigneurs ont tout usurpé.", "piege": false}, {"num": 19, "id": "DJRS-032", "groupe": "La législation royale : carolingiens, féodalité et renouveau", "difficulte": "moyen", "type": "QCU", "question": "Pourquoi les Mérovingiens légifèrent-ils très peu, selon le cours ?", "options": {"A": "Parce que l'Église le leur interdisait", "B": "Parce que la loi salique suffisait à tout régler", "C": "Parce qu'ils ne savaient pas écrire", "D": "Parce que le royaume est divisé à chaque succession entre les fils du roi"}, "reponse": "D", "explication": "Le royaume mérovingien étant divisé entre tous les fils à chaque succession, il n'y a presque jamais d'unité ni de souverain unique, ce qui nuit à l'exercice du pouvoir législatif.", "piege": false}, {"num": 20, "id": "DJRS-044", "groupe": "La législation royale : carolingiens, féodalité et renouveau", "difficulte": "moyen", "type": "QCM", "question": "Quelles étapes composent la procédure permettant à une loi royale (lettres patentes) de devenir applicable sous l'Ancien Régime ?", "options": {"A": "L'enregistrement par les parlements", "B": "Le scellement par le chancelier", "C": "La signature du roi", "D": "Un référendum populaire"}, "reponse": "ABC", "explication": "La procédure comprend la rédaction et signature du roi, le contreseing, le scellement par le chancelier, puis l'enregistrement par les parlements ; il n'existe pas de référendum sous l'Ancien Régime.", "piege": true}, {"num": 21, "id": "DJRS-047", "groupe": "La coutume : définition, difficultés et rédaction", "difficulte": "facile", "type": "QCU", "question": "Qu'est-ce qui distingue, selon le cours, un simple usage d'une coutume ?", "options": {"A": "Le caractère écrit", "B": "L'ancienneté", "C": "L'origine religieuse", "D": "Le caractère obligatoire"}, "reponse": "D", "explication": "Un usage (comme dire bonjour) n'est pas contraignant, alors qu'une coutume est reconnue comme obligatoire par la population qui la pratique.", "piege": false}, {"num": 22, "id": "DJRS-056", "groupe": "La coutume : définition, difficultés et rédaction", "difficulte": "difficile", "type": "QCU", "question": "Quel est l'effet de l'homologation royale sur la nature de la coutume ?", "options": {"A": "Elle s'applique uniquement aux nobles", "B": "Elle tire désormais son autorité de la puissance étatique qui la valide, et non plus de la population", "C": "Elle disparaît au profit du droit romain", "D": "Elle devient une simple recommandation sans force de loi"}, "reponse": "B", "explication": "L'homologation royale opère un renversement : la coutume, qui tirait son autorité de son acceptation par la population, la tire désormais de la validation par l'État.", "piege": false}, {"num": 23, "id": "DJRS-061", "groupe": "La coutume : définition, difficultés et rédaction", "difficulte": "moyen", "type": "QCU", "question": "Dans le prologue des Coutumes de Beauvaisis, pourquoi Beaumanoir affirme-t-il vouloir rédiger son livre ?", "options": {"A": "Pour remplacer définitivement le droit romain", "B": "Pour abolir les coutumes orales", "C": "Pour que les gens du pays puissent se défendre et distinguer le droit du tort", "D": "Pour obtenir une rémunération du pape"}, "reponse": "C", "explication": "Beaumanoir veut que ceux qui vivent en paix soient brièvement instruits de la manière de se défendre contre des actions injustes, en distinguant le droit du tort selon la coutume de Beauvaisis.", "piege": false}, {"num": 24, "id": "DJRS-057", "groupe": "La coutume : définition, difficultés et rédaction", "difficulte": "difficile", "type": "QCU", "question": "Pourquoi la coutume réformée au 16e siècle devient-elle « figée » jusqu'au Code civil de 1804 ?", "options": {"A": "Parce que la coutume n'était plus utilisée en pratique", "B": "Parce que le roi a interdit toute modification des coutumes", "C": "Parce que les juges n'ont plus le droit d'interpréter les textes", "D": "Parce qu'une nouvelle homologation est trop difficile à obtenir (reconvoquer les 3 états, trouver un consensus)"}, "reponse": "D", "explication": "Modifier une coutume homologuée exige de reconvoquer l'assemblée des 3 ordres, retrouver un consensus et faire valider le texte par le souverain, ce qui est quasiment impossible à obtenir en pratique.", "piege": false}, {"num": 25, "id": "DJRS-065", "groupe": "La coutume : définition, difficultés et rédaction", "difficulte": "difficile", "type": "QCU", "question": "Pourquoi la coutume de Lorraine de 1519 n'a-t-elle jamais été imprimée, selon le cours ?", "options": {"A": "Parce que l'imprimerie était quasi inexistante en Lorraine à cette date", "B": "Parce qu'elle était rédigée en latin", "C": "Parce qu'elle a été immédiatement remplacée par celle de 1594", "D": "Parce qu'elle a été interdite par le duc"}, "reponse": "A", "explication": "En 1498, l'imprimerie est quasi inexistante : on recopie les coutumes à la main, d'où l'existence de 3 manuscrits non identiques de la coutume de Lorraine de 1519.", "piege": false}, {"num": 26, "id": "DJRS-049", "groupe": "La coutume : définition, difficultés et rédaction", "difficulte": "moyen", "type": "QCU", "question": "Qu'est-ce qu'une enquête par turbe ?", "options": {"A": "Une homologation royale automatique", "B": "Une procédure de preuve par réunion de témoins (notables locaux) attestant l'existence d'une règle coutumière", "C": "Une procédure d'ordalie judiciaire", "D": "Un recensement fiscal"}, "reponse": "B", "explication": "Pour trancher un litige, le juge réunit une dizaine de notables locaux qui attestent l'existence de la règle coutumière invoquée.", "piege": false}, {"num": 27, "id": "DJRS-060", "groupe": "La coutume : définition, difficultés et rédaction", "difficulte": "moyen", "type": "QCU", "question": "D'après le cours, qu'est-ce qu'un auteur de « coutumiers » comme Beaumanoir cherche en premier lieu lorsque la coutume locale est obscure ?", "options": {"A": "L'avis du pape", "B": "Un vote populaire local", "C": "Les coutumes voisines, avant les droits savants", "D": "Une consultation directe du roi"}, "reponse": "C", "explication": "Beaumanoir applique un ordre : d'abord le droit local, puis les coutumes des châtellenies voisines en cas de doute, et enfin les droits savants (droit commun) si besoin.", "piege": true}, {"num": 28, "id": "DJRS-062", "groupe": "La coutume : définition, difficultés et rédaction", "difficulte": "difficile", "type": "QCU", "question": "Quelles sont, selon Beaumanoir, les 4 sources utilisées pour rédiger son livre ?", "options": {"A": "La loi salique, le Bréviaire d'Alaric, l'Ordinatio Imperii et le traité de Verdun", "B": "Le Code théodosien, le Digeste, les Institutes et les Novelles", "C": "Les capitulaires, les lettres patentes, les remontrances et le lit de justice", "D": "La JP locale, les usages paisibles, les jugements des châtellenies voisines, et le droit commun (droits savants)"}, "reponse": "D", "explication": "Beaumanoir dit avoir consolidé son livre par la JP locale, les usages paisibles depuis longtemps, les jugements des châtellenies voisines pour les cas douteux, et le droit commun à tout le royaume.", "piege": false}, {"num": 29, "id": "DJRS-050", "groupe": "La coutume : définition, difficultés et rédaction", "difficulte": "difficile", "type": "QCU", "question": "Qui sont typiquement les témoins réunis lors d'une enquête par turbe ?", "options": {"A": "Des notables locaux lettrés ou occupant des fonctions importantes", "B": "Uniquement des membres du clergé", "C": "De simples paysans tirés au sort", "D": "Des juges professionnels venus de Paris"}, "reponse": "A", "explication": "Les témoins sont des notables locaux (nobles, clergé local, officiers), pas de simples paysans, car il faut des personnes lettrées capables d'attester fiablement la règle.", "piege": false}, {"num": 30, "id": "DJRS-048", "groupe": "La coutume : définition, difficultés et rédaction", "difficulte": "moyen", "type": "QCU", "question": "Qu'est-ce que le « détroit coutumier » ?", "options": {"A": "Le nom d'une assemblée des 3 ordres", "B": "Le ressort territorial sur lequel s'applique une coutume", "C": "Le nom d'un tribunal seigneurial", "D": "Une sanction pénale de l'Ancien droit"}, "reponse": "B", "explication": "Le détroit coutumier désigne la circonscription territoriale sur laquelle s'applique une coutume donnée, celle-ci variant d'un lieu à l'autre.", "piege": false}];
+
+let activeQuestions = [];
+let currentIndex = 0;
+let userAnswers = [];
+let score = 0;
+
+function escapeHtml(str) {
+  const div = document.createElement('div');
+  div.textContent = str;
+  return div.innerHTML;
+}
+
+function startQuiz() {
+  const chapitre = document.getElementById('chapitre-select').value;
+  activeQuestions = chapitre
+    ? ALL_QUESTIONS.filter(q => q.groupe === chapitre)
+    : ALL_QUESTIONS.slice();
+  currentIndex = 0;
+  userAnswers = new Array(activeQuestions.length).fill(null);
+  score = 0;
+  document.getElementById('start-screen').style.display = 'none';
+  document.getElementById('recap-screen').style.display = 'none';
+  document.getElementById('quiz-screen').style.display = 'block';
+  document.getElementById('score-bar').classList.remove('hidden');
+  renderQuestion();
+}
+
+function getSelectedLetters(qi) {
+  return userAnswers[qi] || [];
+}
+
+function selectOption(qi, letter) {
+  const q = activeQuestions[qi];
+  if (userAnswers[qi] && userAnswers[qi].validated) return;
+  let sel = userAnswers[qi] && userAnswers[qi].letters ? userAnswers[qi].letters.slice() : [];
+  if (q.type === 'QCU') {
+    sel = [letter];
+  } else {
+    const idx = sel.indexOf(letter);
+    if (idx >= 0) sel.splice(idx, 1);
+    else sel.push(letter);
+  }
+  userAnswers[qi] = { letters: sel, validated: false };
+  renderQuestion();
+}
+
+function validateAnswer(qi) {
+  const cur = userAnswers[qi];
+  if (!cur || !cur.letters || cur.letters.length === 0) return;
+  cur.validated = true;
+  const q = activeQuestions[qi];
+  const correctLetters = q.reponse.split('');
+  const selLetters = cur.letters.slice().sort();
+  const isCorrect = JSON.stringify(selLetters) === JSON.stringify(correctLetters.slice().sort());
+  cur.correct = isCorrect;
+  if (isCorrect) score++;
+  updateScoreBar();
+  renderQuestion();
+}
+
+function applyCard(qi, q, selected) {
+  const container = document.getElementById('options-' + qi);
+  if (!container) return;
+  const cur = userAnswers[qi];
+  const validated = cur && cur.validated;
+  const correctLetters = q.reponse.split('');
+  Array.from(container.children).forEach(btn => {
+    const letter = btn.dataset.letter;
+    btn.style.removeProperty('background');
+    btn.style.removeProperty('border-color');
+    if (validated) {
+      if (correctLetters.includes(letter)) {
+        btn.style.setProperty('background', '#2d4a2d', 'important');
+        btn.style.setProperty('border-color', '#6ec96e', 'important');
+      } else if (selected.includes(letter)) {
+        btn.style.setProperty('background', '#4a1f1f', 'important');
+        btn.style.setProperty('border-color', '#e06e6e', 'important');
+      }
+    } else if (selected.includes(letter)) {
+      btn.classList.add('selected');
+    } else {
+      btn.classList.remove('selected');
+    }
+  });
+}
+
+function renderExplication(qi) {
+  const q = activeQuestions[qi];
+  const cur = userAnswers[qi];
+  if (!cur || !cur.validated) return '';
+  const cls = cur.correct ? '' : 'wrong';
+  const verdict = cur.correct ? '✅ Bonne réponse !' : '❌ Pas tout à fait.';
+  return `<div class="explication ${cls}"><strong>${verdict}</strong><br>${escapeHtml(q.explication)}</div>`;
+}
+
+function renderQuestion() {
+  const qi = currentIndex;
+  const q = activeQuestions[qi];
+  const container = document.getElementById('quiz-screen');
+  const cur = userAnswers[qi] || { letters: [] };
+  const selected = cur.letters || [];
+  const validated = cur.validated;
+
+  const badges = [
+    `<span class="badge badge-${q.difficulte}">${q.difficulte}</span>`,
+    q.type === 'QCM' ? '<span class="badge" style="background:#2a3a4a;color:#9ec0e0;">QCM (plusieurs réponses)</span>' : '',
+    q.piege ? '<span class="badge badge-piege">⚠ piège</span>' : '',
+  ].join(' ');
+
+  let optionsHtml = '';
+  for (const letter of ['A', 'B', 'C', 'D']) {
+    if (!q.options[letter]) continue;
+    optionsHtml += `<button class="option" data-letter="${letter}" onclick="selectOption(${qi}, '${letter}')">
+      <span class="option-letter">${letter}.</span>${escapeHtml(q.options[letter])}
+    </button>`;
+  }
+
+  container.innerHTML = `
+    <div class="card">
+      <div class="q-meta">${badges}<span style="margin-left:auto;">${q.groupe}</span></div>
+      <div class="q-text">Q${qi + 1}/${activeQuestions.length}. ${escapeHtml(q.question)}</div>
+      <div id="options-${qi}">${optionsHtml}</div>
+      ${!validated ? `<button class="main-btn" onclick="validateAnswer(${qi})" ${selected.length === 0 ? 'disabled' : ''}>Valider</button>` : ''}
+      ${renderExplication(qi)}
+      ${validated ? `<button class="main-btn" onclick="nextQuestion()">${qi + 1 === activeQuestions.length ? 'Voir le récapitulatif' : 'Question suivante'}</button>` : ''}
+    </div>
+  `;
+  applyCard(qi, q, selected);
+}
+
+function nextQuestion() {
+  if (currentIndex + 1 >= activeQuestions.length) {
+    showRecap();
+  } else {
+    currentIndex++;
+    renderQuestion();
+  }
+}
+
+function updateScoreBar() {
+  const answered = userAnswers.filter(a => a && a.validated).length;
+  const total = activeQuestions.length;
+  document.getElementById('score-current').textContent = `${score}/${answered}`;
+  const pct = answered > 0 ? Math.round((score / answered) * 100) : 0;
+  document.getElementById('score-pct').textContent = pct + '%';
+  document.getElementById('progress-fill').style.width = (answered / total * 100) + '%';
+}
+
+function scoreClass(correct, total) {
+  const pct = total > 0 ? correct / total : 0;
+  if (pct >= 0.8) return 'score-great';
+  if (pct >= 0.5) return 'score-ok';
+  return 'score-low';
+}
+
+function showRecap() {
+  document.getElementById('quiz-screen').style.display = 'none';
+  document.getElementById('score-bar').classList.add('hidden');
+  const recap = document.getElementById('recap-screen');
+  recap.style.display = 'block';
+  const total = activeQuestions.length;
+  const cls = scoreClass(score, total);
+  let itemsHtml = '';
+  activeQuestions.forEach((q, i) => {
+    const a = userAnswers[i];
+    const ok = a && a.correct;
+    itemsHtml += `<div class="recap-item"><span>${i + 1}. ${escapeHtml(q.question.slice(0, 60))}${q.question.length > 60 ? '…' : ''}</span><span>${ok ? '✅' : '❌'}</span></div>`;
+  });
+  recap.innerHTML = `
+    <h2 style="color:#d4a843; margin-bottom:10px;">Résultat</h2>
+    <div class="${cls}" style="font-size:1.8rem; font-weight:700; margin-bottom:14px;">${score}/${total}</div>
+    <div id="recap-list">${itemsHtml}</div>
+    <button class="main-btn" style="margin-top:16px;" onclick="restartQuiz()">Recommencer</button>
+  `;
+}
+
+function restartQuiz() {
+  document.getElementById('recap-screen').style.display = 'none';
+  document.getElementById('start-screen').style.display = 'block';
+}
+</script>
+</body>
+</html>
