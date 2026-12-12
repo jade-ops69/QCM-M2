@@ -1,0 +1,353 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="apple-mobile-web-app-title" content="QCM ADJ">
+<link rel="apple-touch-icon" href="data:image/png;base64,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AACAUAQAAIQiAAAgFAEAAKEIAAAIRQAAQCgCAABCEQAAEIoAAIBQBAAAhCIAACAUAQAAoQgAAAhFAABAKAIAAEIRAAAQigAAgFAEAACEIgAAIBQBAAChCAAACEUAAEAoAgAAQhEAABCKAACAUAQAAIQiAAAgFAEAAKEIAAAIRQAAQCgCAABCEQAAEIoAAIBQBAAAhCIAACAUAQAAoQgAAAhFAABAKAIAAEIRAAAQigAAgFAEAACEIgAAIBQBAAChCAAACEUAAEAoAgAAQhEAABCKAACAUAQAAIQiAAAgFAEAAKEIAAAIRQAAQCgCAABCEQAAEIoAAIBQBAAAhCIAACAUAQAAoQgAAAhFAABAKAIAAEIRAAAQigAAgFAEAACEIgAAIBQBAAChCAAACEUAAEAoAgAAQhEAABCKAACAUAQAAIQiAAAgFAEAAKEIAAAIRQAAQCgCAABCEQAAEIoAAIBQBAAAhCIAACAUAQAAoQgAAAhFAABAKAIAAEIRAAAQigAAgFAEAACEIgAAIBQBAAChCAAACEUAAEAoAgAAQhEAABCKAACAUAQAAIQiAAAgFAEAAKEIAAAIRQAAQCgCAABCEQAAEIoAAIBQBAAAhCIAACAUAQAAoQgAAAhFAABAKAIAAEIRAAAQigAAgFAEAACEIgAAIBQBAAChCAAACEUAAEAoAgAAQhEAABCKAACAUAQAAIQiAAAgFAEAAKEIAAAIRQAAQCgCAABCEQAAEIoAAIBQBAAAhCIAACAUAQAAoQgAAAhFAABAKAIAAEJZVJz38/M9Kh4WAKAhPgEAgFAEAACEIgAAIBQBAAChCAAACEUAAEAoAgAAQhEAABCKAACAUMZBA5xCTx0AZOMTAAAIRQAAQCgCAABCEQAAEIoAAIBQBAAAhCIAACAUAQAAoQgAAAhFAABAKAIAAEIRAAAQigAAgFAEAACEIgAAIBQBAACh/j8X5HWkXKsjkQAAAABJRU5ErkJggg==">
+<title>QCM Analyse de documents juridiques</title>
+<style>
+  * { box-sizing: border-box; margin: 0; padding: 0; -webkit-tap-highlight-color: transparent; }
+  html, body {
+    background: #1a1612;
+    color: #f5f0e8;
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+    min-height: 100vh;
+  }
+  #app { max-width: 640px; margin: 0 auto; padding: 16px; padding-bottom: 100px; }
+  h1 {
+    font-size: 1.3rem;
+    color: #d4a843;
+    text-align: center;
+    margin-bottom: 4px;
+    font-weight: 700;
+  }
+  .subtitle { text-align: center; color: #b8a888; font-size: 0.85rem; margin-bottom: 18px; }
+  .card {
+    background: #241f19;
+    border: 1px solid #b8860b;
+    border-radius: 14px;
+    padding: 18px;
+    margin-bottom: 16px;
+  }
+  select, button.main-btn {
+    width: 100%;
+    padding: 14px;
+    border-radius: 10px;
+    border: 1px solid #b8860b;
+    background: #241f19;
+    color: #f5f0e8;
+    font-size: 1rem;
+    margin-bottom: 12px;
+  }
+  button.main-btn {
+    background: #b8860b;
+    color: #1a1612;
+    font-weight: 700;
+    border: none;
+    cursor: pointer;
+  }
+  button.main-btn:active { opacity: 0.8; }
+  button.main-btn:disabled { opacity: 0.4; }
+  #score-bar {
+    position: sticky;
+    top: 0;
+    z-index: 10;
+    background: #1a1612ee;
+    backdrop-filter: blur(6px);
+    padding: 10px 16px;
+    border-bottom: 1px solid #b8860b;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    font-size: 0.9rem;
+  }
+  #score-bar.hidden { display: none; }
+  .progress-track {
+    flex: 1;
+    height: 6px;
+    background: #3a3028;
+    border-radius: 3px;
+    margin: 0 12px;
+    overflow: hidden;
+  }
+  .progress-fill { height: 100%; background: #d4a843; transition: width 0.3s; }
+  .q-meta {
+    font-size: 0.75rem;
+    color: #b8a888;
+    margin-bottom: 8px;
+    display: flex;
+    gap: 8px;
+    flex-wrap: wrap;
+  }
+  .badge {
+    display: inline-block;
+    padding: 2px 8px;
+    border-radius: 6px;
+    font-size: 0.7rem;
+    font-weight: 600;
+  }
+  .badge-facile { background: #2d4a2d; color: #9ed49e; }
+  .badge-moyen { background: #4a3c1a; color: #e0c878; }
+  .badge-difficile { background: #4a1f1f; color: #e09e9e; }
+  .badge-piege { background: #5a2a0a; color: #f0b870; }
+  .q-text { font-size: 1.05rem; margin-bottom: 14px; line-height: 1.4; }
+  .option {
+    display: block;
+    width: 100%;
+    text-align: left;
+    padding: 12px 14px;
+    margin-bottom: 8px;
+    border-radius: 10px;
+    border: 1px solid #4a3c2a;
+    background: #2a241c;
+    color: #f5f0e8;
+    font-size: 0.95rem;
+    cursor: pointer;
+  }
+  .option.selected { border-color: #d4a843; background: #352c1f; }
+  .option-letter { font-weight: 700; color: #d4a843; margin-right: 8px; }
+  .explication {
+    margin-top: 14px;
+    padding: 12px;
+    border-radius: 10px;
+    background: #20231e;
+    border: 1px solid #3a4a35;
+    font-size: 0.9rem;
+    line-height: 1.5;
+  }
+  .explication.wrong { background: #231d1d; border-color: #4a3030; }
+  #recap-list { margin-top: 10px; }
+  .recap-item {
+    padding: 10px;
+    border-bottom: 1px solid #3a3028;
+    font-size: 0.85rem;
+    display: flex;
+    justify-content: space-between;
+  }
+  .score-great { color: #9ed49e; }
+  .score-ok { color: #e0c878; }
+  .score-low { color: #e09e9e; }
+  footer { text-align: center; color: #6a5d4e; font-size: 0.75rem; margin-top: 24px; }
+</style>
+</head>
+<body>
+<div id="score-bar" class="hidden">
+  <span id="score-current">0/0</span>
+  <div class="progress-track"><div class="progress-fill" id="progress-fill" style="width:0%"></div></div>
+  <span id="score-pct">0%</span>
+</div>
+<div id="app">
+  <h1>QCM — Analyse de documents juridiques</h1>
+  <div class="subtitle">M2 Droit Civil — S9 — 30 questions</div>
+
+  <div id="start-screen" class="card">
+    <label for="chapitre-select" style="display:block; margin-bottom:8px; color:#d4a843; font-size:0.9rem;">Filtrer par chapitre (optionnel)</label>
+    <select id="chapitre-select">
+      <option value="">Tous les chapitres</option>
+                <option value="Villers-Cotterêts et la procédure criminelle au XVIe siècle">Villers-Cotterêts et la procédure criminelle au XVIe siècle</option>
+                <option value="La Révolution et la réforme de la justice criminelle (1789-1795)">La Révolution et la réforme de la justice criminelle (1789-1795)</option>
+                <option value="L'ordonnance criminelle de 1670">L'ordonnance criminelle de 1670</option>
+                <option value="Rome : chronologie et édit de Milan">Rome : chronologie et édit de Milan</option>
+                <option value="Méthodologie du commentaire de texte et de la dissertation">Méthodologie du commentaire de texte et de la dissertation</option>
+                <option value="La justice politique révolutionnaire (1789-1799)">La justice politique révolutionnaire (1789-1799)</option>
+                <option value="Les critiques du XVIIIe siècle et les peines d'Ancien Régime">Les critiques du XVIIIe siècle et les peines d'Ancien Régime</option>
+                <option value="L'époque franque : preuves, procédure et institutions">L'époque franque : preuves, procédure et institutions</option>
+                <option value="Le roi fontaine de justice et l'essor de l'inquisitoire">Le roi fontaine de justice et l'essor de l'inquisitoire</option>
+    </select>
+    <button class="main-btn" onclick="startQuiz()">Démarrer le QCM</button>
+  </div>
+
+  <div id="quiz-screen" style="display:none;"></div>
+  <div id="recap-screen" style="display:none;" class="card"></div>
+
+  <footer>QCM de révision — usage personnel</footer>
+</div>
+
+<script>
+const ALL_QUESTIONS = [{"num": 1, "id": "ADJ-025", "groupe": "Villers-Cotterêts et la procédure criminelle au XVIe siècle", "difficulte": "moyen", "type": "QCM", "question": "D'après le préambule de l'ordonnance de Villers-Cotterêts, quels sont les 3 objectifs affichés par le roi pour justifier le texte ? (3 réponses attendues)", "options": {"A": "Abréger les procès", "B": "Unifier la langue administrative du royaume", "C": "Assurer la justice", "D": "Soulager les sujets"}, "reponse": "ACD", "explication": "Les 3 objectifs du préambule sont : assurer la justice (mission première du roi justicier), abréger les procès (lutter contre leur lenteur excessive) et soulager les sujets (diminuer les frais de justice, notamment les épices).", "piege": true}, {"num": 2, "id": "ADJ-052", "groupe": "La Révolution et la réforme de la justice criminelle (1789-1795)", "difficulte": "moyen", "type": "QCU", "question": "Quelle réforme majeure l'édit de 1788 apporte-t-il à la procédure criminelle d'Ancien Régime ?", "options": {"A": "Il crée pour la première fois le jugement par jury populaire", "B": "Il abolit l'usage de la sellette, impose la motivation des sentences et confirme l'interdiction de la question préparatoire", "C": "Il institue la séparation des pouvoirs judiciaire et exécutif", "D": "Il supprime totalement la peine de mort"}, "reponse": "B", "explication": "L'édit de 1788 porte en lui six changements : il abolit l'usage de la sellette, impose la motivation des sentences, confirme l'interdiction de la question préparatoire (et innove avec l'interdiction de la question préalable), modifie la majorité requise pour la condamnation à mort, instaure un délai avant l'exécution et accorde une réparation d'honneur à l'accusé absous.", "piege": false}, {"num": 3, "id": "ADJ-059", "groupe": "La Révolution et la réforme de la justice criminelle (1789-1795)", "difficulte": "difficile", "type": "QCU", "question": "Quel nouveau mandat le code de brumaire an IV (code des délits et des peines de 1795) crée-t-il, en plus des mandats d'amener et d'arrêt hérités de 1791 ?", "options": {"A": "Le mandat de comparution", "B": "Le mandat d'ajournement personnel", "C": "Le mandat de perquisition", "D": "Le mandat de dépôt"}, "reponse": "A", "explication": "Le code de brumaire an IV crée un troisième mandat, le mandat de comparution, dont les conditions d'emploi sont strictes : il faut que l'accusé n'ait pas répondu à un mandat d'amener pour répondre d'une infraction punie au-dessus de la valeur de trois journées de travail.", "piege": false}, {"num": 4, "id": "ADJ-035", "groupe": "L'ordonnance criminelle de 1670", "difficulte": "facile", "type": "QCU", "question": "Qui est le véritable artisan de l'ordonnance criminelle de 1670, bien que celle-ci soit promulguée par Louis XIV ?", "options": {"A": "Pussort, seul, sans intervention de Colbert", "B": "Colbert, son ministre", "C": "Lamoignon, premier président du Parlement de Paris", "D": "Le chancelier Séguier"}, "reponse": "B", "explication": "L'ordonnance de 1670 est promulguée par Louis XIV, mais celui qui manœuvre est Colbert, son ministre ; elle fait partie des 5 ordonnances de codification du droit voulues par Louis XIV à la fin du XVIIe siècle.", "piege": false}, {"num": 5, "id": "ADJ-004", "groupe": "Rome : chronologie et édit de Milan", "difficulte": "facile", "type": "QCU", "question": "En quelle année la Monarchie romaine s'achève-t-elle avec le renversement de Tarquin le Superbe, donnant naissance à la République ?", "options": {"A": "-27", "B": "-753", "C": "-509", "D": "-44"}, "reponse": "C", "explication": "La Monarchie s'achève en -509, avec le renversement du dernier roi de Rome, Tarquin le Superbe, par une révolution menée conjointement par l'Aristocratie romaine et la Plèbe ; c'est à sa place que naît la République romaine.", "piege": false}, {"num": 6, "id": "ADJ-001", "groupe": "Méthodologie du commentaire de texte et de la dissertation", "difficulte": "facile", "type": "QCU", "question": "Selon la méthodologie du commentaire de texte en histoire du droit, quelles sont les 3 informations à rechercher immédiatement avant même de lire le texte en détail ?", "options": {"A": "Le titre, le résumé et la conclusion", "B": "Le contexte politique, social et économique uniquement", "C": "Le plan, la problématique et l'accroche", "D": "L'auteur, la date et la nature du texte"}, "reponse": "D", "explication": "Avant même de lire le texte en détail, il faut immédiatement rechercher 3 informations : l'auteur, la date, et la nature du texte, qui permettent ensuite de cibler le contexte de rédaction.", "piege": false}, {"num": 7, "id": "ADJ-068", "groupe": "La justice politique révolutionnaire (1789-1799)", "difficulte": "difficile", "type": "QCU", "question": "D'après le décret du 28 mars 1793, lequel des cas suivants caractérise une situation d'émigration ?", "options": {"A": "Tout Français ayant quitté le territoire national depuis le 1er juillet 1789 et non rentré avant mai 1792", "B": "Tout Français ayant voyagé à l'étranger pour une durée inférieure à un mois", "C": "Tout étranger résidant en France depuis plus de 10 ans", "D": "Tout fonctionnaire ayant exercé une mission officielle de moins de 6 mois à l'étranger"}, "reponse": "A", "explication": "Le décret du 28 mars 1793 identifie 7 cas d'émigration, dont celui de tout Français ayant quitté le territoire national depuis le 1er juillet 1789 et n'étant pas rentré en France avant mai 1792 ; il faut relever le caractère rétroactif de cette mesure.", "piege": true}, {"num": 8, "id": "ADJ-042", "groupe": "Les critiques du XVIIIe siècle et les peines d'Ancien Régime", "difficulte": "facile", "type": "QCU", "question": "Quelles sont les principales caractéristiques de la procédure criminelle anglaise, opposées à la procédure française, selon le cours de la séance 7 ?", "options": {"A": "L'identité parfaite avec la procédure française de 1670", "B": "La dominante accusatoire, la publicité des procédures, les débats oraux et le jury", "C": "Le secret absolu de l'instruction et l'absence totale de jury", "D": "La prépondérance de l'écrit et l'absence de tout débat oral"}, "reponse": "B", "explication": "Le système anglais est caractérisé par la dominante accusatoire, la publicité des procédures, la place accordée aux débats oraux et par le jury, à l'inverse de la procédure criminelle française issue de l'ordonnance de 1670.", "piege": false}, {"num": 9, "id": "ADJ-069", "groupe": "La justice politique révolutionnaire (1789-1799)", "difficulte": "moyen", "type": "QCU", "question": "Selon la loi du 17 septembre 1793, lesquels des éléments suivants permettent de qualifier un individu de « suspect » ?", "options": {"A": "Le seul fait d'exercer une fonction publique, sans aucune autre condition", "B": "Le seul fait d'avoir voyagé à l'étranger avant 1789", "C": "Le fait de s'être montré, par sa conduite, ses relations, ses propos ou ses écrits, partisan de la tyrannie ou ennemi de la liberté", "D": "Le seul fait d'être né dans une famille noble, quelle que soit son attitude envers la Révolution"}, "reponse": "C", "explication": "La loi du 17 septembre 1793 donne une définition extensive des suspects, incluant notamment ceux qui, par leur conduite, leurs relations, leurs propos ou leurs écrits, se sont montrés partisans de la tyrannie ou du fédéralisme et ennemis de la liberté.", "piege": false}, {"num": 10, "id": "ADJ-046", "groupe": "Les critiques du XVIIIe siècle et les peines d'Ancien Régime", "difficulte": "difficile", "type": "QCU", "question": "Quelle est la position de Muyart de Vouglans face aux critiques de Beccaria sur la justice criminelle ?", "options": {"A": "Il propose l'abolition totale de la peine de mort, comme Beccaria", "B": "Il adhère pleinement aux thèses de Beccaria et milite pour leur application immédiate", "C": "Il reste neutre et refuse de prendre position sur le débat", "D": "Il défend ardemment l'ordonnance criminelle de 1670 et réclame même la censure du Traité des délits et des peines"}, "reponse": "D", "explication": "Muyart de Vouglans, ardent défenseur de l'ordonnance, répond à Beccaria par sa Lettre contenant la réfutation de quelques principes hasardés dans le Traité des délits et des peines et va jusqu'à réclamer la censure contre ce traité, qu'il juge être un simple ouvrage philosophique plutôt que juridique.", "piege": false}, {"num": 11, "id": "ADJ-029", "groupe": "Villers-Cotterêts et la procédure criminelle au XVIe siècle", "difficulte": "difficile", "type": "QCU", "question": "Lors de la confrontation sous l'ordonnance de 1539, sur quoi portent exactement les « reproches » que l'accusé peut formuler contre un témoin ?", "options": {"A": "Sur la qualité du témoin lui-même, pour le récuser, et non sur la négation des faits reprochés", "B": "Sur la compétence territoriale du tribunal saisi", "C": "Sur le montant de l'amende éventuellement encourue", "D": "Sur la véracité matérielle des faits reprochés à l'accusé"}, "reponse": "A", "explication": "Les reproches ne visent pas à nier les faits mais à récuser le témoin, càd à refuser que le témoin puisse témoigner car il n'est pas un témoin valable (exemple : un témoin qui n'a pas vu et entendu en même temps, un témoin de mauvaise vie...).", "piege": true}, {"num": 12, "id": "ADJ-017", "groupe": "L'époque franque : preuves, procédure et institutions", "difficulte": "moyen", "type": "QCU", "question": "Qu'est-ce qu'une ordalie, telle que décrite à propos du formulaire de l'époque franque (ordalie de l'eau bouillante) ?", "options": {"A": "Un mode de preuve rationnel fondé sur l'examen de pièces écrites", "B": "Une épreuve irrationnelle où l'on fait appel à Dieu pour déterminer la culpabilité ou l'innocence de l'accusé", "C": "Une procédure réservée aux litiges civils entre nobles", "D": "Un serment prêté devant le tribunal du roi uniquement"}, "reponse": "B", "explication": "L'ordalie est une épreuve irrationnelle : on fait appel à Dieu pour déterminer la culpabilité ou l'innocence d'un accusé, c'est le jugement de Dieu (épreuve de l'eau bouillante, du feu, de l'eau pour les sorcières...).", "piege": false}, {"num": 13, "id": "ADJ-049", "groupe": "Les critiques du XVIIIe siècle et les peines d'Ancien Régime", "difficulte": "moyen", "type": "QCU", "question": "Qu'est-ce que la mort civile, telle que définie par Richer et présentée dans le cours ?", "options": {"A": "La confiscation partielle des biens du condamné pendant 5 ans", "B": "Une simple interdiction temporaire d'exercer une fonction publique", "C": "Une fiction juridique faisant regarder le condamné comme mort naturellement au regard du droit civil, de manière définitive", "D": "Une peine réservée exclusivement aux femmes condamnées pour sorcellerie"}, "reponse": "C", "explication": "La mort civile est une fiction par laquelle on regarde celui qui l'a encourue comme mort naturellement relativement au droit civil ; comme on ne peut pas être mort naturellement pour un temps, quand on est mort civilement, on l'est pour toujours.", "piege": false}, {"num": 14, "id": "ADJ-039", "groupe": "L'ordonnance criminelle de 1670", "difficulte": "difficile", "type": "QCU", "question": "Dans l'instruction préparatoire de l'ordonnance de 1670, quelle est la distinction entre le décret de prise de corps et le décret d'ajournement personnel ?", "options": {"A": "Le décret d'ajournement personnel est plus sévère que le décret de prise de corps", "B": "Le décret de prise de corps concerne uniquement les affaires civiles", "C": "Les deux décrets sont strictement identiques dans leurs effets", "D": "Le décret de prise de corps entraîne l'arrestation de l'accusé, tandis que le décret d'ajournement personnel l'oblige seulement à se présenter devant le juge"}, "reponse": "D", "explication": "Le décret de prise de corps est le plus sévère : en vertu de ce décret, l'accusé est arrêté et constitué prisonnier. Le décret d'ajournement personnel oblige seulement l'accusé à se présenter en personne devant le juge pour être interrogé.", "piege": false}, {"num": 15, "id": "ADJ-045", "groupe": "Les critiques du XVIIIe siècle et les peines d'Ancien Régime", "difficulte": "moyen", "type": "QCU", "question": "Dans son Traité des délits et des peines (1764), que préconise Beccaria en matière de preuves ?", "options": {"A": "L'usage des preuves morales plutôt que des preuves légales, en faisant confiance au simple bon sens du juge", "B": "Le maintien intégral du système des preuves légales médiévales", "C": "L'instauration d'un serment obligatoire pour l'accusé", "D": "La généralisation de la torture comme mode de preuve"}, "reponse": "A", "explication": "Beccaria préfère l'usage des preuves morales aux preuves légales : il promeut « l'ignorance qui juge par le sentiment » et affirme que pour juger il ne faut que le simple bon sens, moins trompeur que tout le savoir d'un juge.", "piege": false}, {"num": 16, "id": "ADJ-023", "groupe": "Le roi fontaine de justice et l'essor de l'inquisitoire", "difficulte": "moyen", "type": "QCU", "question": "Dans le plan retenu pour le commentaire du texte d'Esmein, quelle problématique est proposée ?", "options": {"A": "Comment la soumission préalable de la justice conduit-elle à sa réforme intégrale ?", "B": "Dans quelle mesure l'évolution de l'organisation judiciaire a-t-elle permis la modification de la procédure ?", "C": "En quoi l'affirmation du principe selon lequel le roi est empereur en son royaume permet-elle de le reconnaître comme source de toute justice ?", "D": "Dans quelle mesure le maintien de l'ordre public nécessite-t-il la tolérance des cultes ?"}, "reponse": "B", "explication": "La problématique retenue pour le commentaire du texte d'Esmein est : « Dans quelle mesure l'évolution de l'organisation judiciaire a-t-elle permis la modification de la procédure ? », avec un plan en deux parties sur l'organisation judiciaire puis la procédure elle-même.", "piege": true}, {"num": 17, "id": "ADJ-057", "groupe": "La Révolution et la réforme de la justice criminelle (1789-1795)", "difficulte": "difficile", "type": "QCU", "question": "Pourquoi l'accusation publique est-elle retirée aux commissaires du roi par le décret provisoire du 10 août 1790 ?", "options": {"A": "Parce que les tribunaux criminels avaient été supprimés à cette date", "B": "Parce que le roi lui-même avait renoncé à ce pouvoir par lettre patente", "C": "En application du principe de séparation des pouvoirs, pour éviter que l'accusation publique ne reste entre les mains du pouvoir exécutif", "D": "Parce que les commissaires du roi avaient été jugés incompétents pour exercer cette fonction"}, "reponse": "C", "explication": "La Révolution ne peut être comprise sans revenir au principe de la séparation des pouvoirs : le commissaire du roi est l'agent du pouvoir exécutif auprès des tribunaux, et il ne peut détenir le droit d'accusation publique, confié à un accusateur public élu par les électeurs du département.", "piege": false}, {"num": 18, "id": "ADJ-007", "groupe": "Rome : chronologie et édit de Milan", "difficulte": "moyen", "type": "QCU", "question": "Quel nom porte le passage du Principat au Dominat opéré par Dioclétien à partir de 285 ?", "options": {"A": "Le passage d'une Monarchie à une République véritable", "B": "La suppression définitive de toute magistrature républicaine dès -27", "C": "L'instauration du Principat lui-même par Auguste", "D": "Un changement où l'empereur devient le véritable maître des personnes et des terres, un lien de sujétion s'établissant avec ses sujets"}, "reponse": "D", "explication": "Le Dominat (de « dominus » = le seigneur, maître) marque le moment où l'empereur devient, au sens juridique romain, le véritable maître des personnes et des terres, un lien de sujétion s'établissant désormais entre lui et ses sujets, contrairement au Principat.", "piege": false}, {"num": 19, "id": "ADJ-065", "groupe": "La justice politique révolutionnaire (1789-1799)", "difficulte": "moyen", "type": "QCU", "question": "Pourquoi Robespierre refuse-t-il la fonction de juge et président du Tribunal du 17 août 1792, bien qu'il y ait été élu ?", "options": {"A": "Parce qu'il estime qu'il devra juger ses propres ennemis et serait ainsi juge et partie", "B": "Parce qu'il considère ce tribunal comme illégal", "C": "Parce qu'il préfère se consacrer uniquement à la Convention nationale", "D": "Parce que ses adversaires politiques s'y opposent formellement"}, "reponse": "A", "explication": "Robespierre est élu juge et président du Tribunal du 17 août mais refuse en mettant en avant qu'il devra juger ses ennemis et donc qu'il est juge et partie dans chaque affaire.", "piege": false}, {"num": 20, "id": "ADJ-012", "groupe": "L'époque franque : preuves, procédure et institutions", "difficulte": "moyen", "type": "QCU", "question": "Comment le juge franc tranche-t-il lors d'un serment par cojureurs ?", "options": {"A": "Il se réfère uniquement à des preuves écrites préexistantes", "B": "Il compte le nombre de cojureurs de chaque partie et la partie qui en a le plus de son côté l'emporte", "C": "Il fait appel à une ordalie en complément systématique", "D": "Il interroge personnellement chaque cojureur sur les faits de l'affaire"}, "reponse": "B", "explication": "Le juge compte : il suffit d'avoir un seul cojureur de plus que son adversaire pour emporter sa conviction, ce qui est éloigné d'une justice rationnelle.", "piege": false}, {"num": 21, "id": "ADJ-058", "groupe": "La Révolution et la réforme de la justice criminelle (1789-1795)", "difficulte": "moyen", "type": "QCU", "question": "Devant le tribunal criminel départemental institué en 1791, à quelles trois questions le jury de jugement doit-il répondre pour rendre son verdict ?", "options": {"A": "L'accusé est-il noble ou roturier ? A-t-il des antécédents ? Peut-il payer une amende ?", "B": "Le ministère public a-t-il requis la condamnation ? La partie civile est-elle présente ? Le délai d'appel est-il expiré ?", "C": "Le fait est-il constant ? L'accusé est-il convaincu de l'avoir accompli ? L'a-t-il accompli intentionnellement ?", "D": "Le crime est-il puni de mort ? Le juge a-t-il recommandé la torture ? L'accusé a-t-il avoué ?"}, "reponse": "C", "explication": "Le président résume les débats et invite le jury à se retirer pour répondre à ces trois questions : le fait est-il constant ? L'accusé est-il convaincu de l'avoir accompli ? L'a-t-il accompli intentionnellement ? La condamnation exige une majorité de 9 voix sur 12.", "piege": false}, {"num": 22, "id": "ADJ-056", "groupe": "La Révolution et la réforme de la justice criminelle (1789-1795)", "difficulte": "moyen", "type": "QCM", "question": "D'après la loi des 16-29 septembre 1791 et les lois complémentaires de 1791, quels sont les trois niveaux de tribunaux créés dans la nouvelle architecture judiciaire révolutionnaire ? (3 réponses attendues)", "options": {"A": "Les tribunaux de simple police", "B": "Les tribunaux de police correctionnelle", "C": "Les tribunaux seigneuriaux", "D": "Les tribunaux criminels"}, "reponse": "ABD", "explication": "La nouvelle architecture judiciaire révolutionnaire comprend trois niveaux : les tribunaux de simple police (dans chaque commune), les tribunaux de police correctionnelle (au chef-lieu de chaque canton) et les tribunaux criminels (au niveau du département, jugeant les crimes). Les tribunaux seigneuriaux, hérités de l'Ancien Régime, sont au contraire supprimés.", "piege": true}, {"num": 23, "id": "ADJ-016", "groupe": "L'époque franque : preuves, procédure et institutions", "difficulte": "difficile", "type": "QCM", "question": "Parmi les affirmations suivantes sur la procédure accusatoire de l'époque franque, lesquelles sont exactes ? (2 réponses attendues)", "options": {"A": "Elle se pratique exclusivement devant le tribunal du palais (le roi)", "B": "Elle est secrète et fait du juge un véritable acteur du procès", "C": "Elle implique l'obligation de comparaître en personne, sans représentation par procureur ni ministère d'avocat", "D": "Elle est la conséquence du droit à la vengeance privée, les parties ayant le choix entre se venger ou demander au juge de condamner l'individu"}, "reponse": "CD", "explication": "La procédure accusatoire est la conséquence du droit à la vengeance privée : si le juge ne peut pas se saisir d'office, c'est parce que les parties ont le choix entre se venger elles-mêmes ou demander au juge de condamner. Elle implique aussi l'obligation de comparaître en personne, sans procureur ni avocat. Le secret et le rôle actif du juge caractérisent au contraire la procédure inquisitoire, pratiquée devant le tribunal du palais.", "piege": true}, {"num": 24, "id": "ADJ-033", "groupe": "Villers-Cotterêts et la procédure criminelle au XVIe siècle", "difficulte": "moyen", "type": "QCU", "question": "Que permettent les indices dans la théorie médiévale des preuves légales, selon le cours de la séance 5 ?", "options": {"A": "Ils ne suffisent pas à condamner mais permettent de soumettre l'accusé à la question, qui ne peut être ordonnée qu'en présence d'indices graves", "B": "Ils remplacent entièrement le témoignage dans la procédure", "C": "Ils ne peuvent jamais être utilisés, quel que soit leur nombre", "D": "Ils constituent à eux seuls une preuve pleine permettant la condamnation"}, "reponse": "A", "explication": "Les indices sont des preuves inférieures à la preuve semi-pleine : ils ne suffisent pas pour condamner, mais ils forment une probatio indicativa, preuve indicative grâce à laquelle on peut employer la torture (la question) pour parvenir à arracher la vérité à l'accusé.", "piege": false}, {"num": 25, "id": "ADJ-051", "groupe": "Les critiques du XVIIIe siècle et les peines d'Ancien Régime", "difficulte": "difficile", "type": "QCM", "question": "Parmi les affaires judiciaires évoquées par Voltaire au XVIIIe siècle, lesquelles illustrent les critiques des Lumières contre l'arbitraire judiciaire et l'intolérance religieuse ? (2 réponses attendues)", "options": {"A": "L'affaire Dreyfus", "B": "L'affaire du chevalier de La Barre", "C": "L'affaire Catilina", "D": "L'affaire Calas"}, "reponse": "BD", "explication": "L'affaire Calas (1761-1765) et l'affaire du chevalier de La Barre (1765-1766), toutes deux dénoncées par Voltaire, illustrent les préjugés religieux, l'insuffisance des droits de la défense et l'arbitraire judiciaire sous l'Ancien Régime. Catilina relève de l'Antiquité romaine et l'affaire Dreyfus est postérieure, à la fin du XIXe siècle.", "piege": true}, {"num": 26, "id": "ADJ-040", "groupe": "L'ordonnance criminelle de 1670", "difficulte": "moyen", "type": "QCU", "question": "Combien de juges sont au minimum nécessaires pour rendre un jugement en dernier ressort sous l'ordonnance de 1670 ?", "options": {"A": "12 juges", "B": "3 juges", "C": "7 juges", "D": "5 juges"}, "reponse": "C", "explication": "Le jugement nécessite la présence de 7 juges, c'est une formation collégiale ; en appel, les jugements interlocutoires ne peuvent être rendus que par 3 juges au moins, ceux rendus en dernier ressort devant l'être par au moins 7 juges.", "piege": true}, {"num": 27, "id": "ADJ-024", "groupe": "Villers-Cotterêts et la procédure criminelle au XVIe siècle", "difficulte": "facile", "type": "QCU", "question": "Quelle innovation célèbre l'ordonnance de Villers-Cotterêts (1539) apporte-t-elle à la justice et à l'administration ?", "options": {"A": "Elle impose le français comme langue de la justice et de l'administration, à la place du latin", "B": "Elle abolit définitivement la torture judiciaire", "C": "Elle crée le premier code de procédure criminelle unifié du royaume", "D": "Elle instaure le jury populaire en matière criminelle"}, "reponse": "A", "explication": "L'ordonnance de Villers-Cotterêts impose le français dans les actes de la justice et de l'administration : jusqu'en 1539 la langue de l'administration était le latin, à partir de 1539 le français devient la langue de la justice et de l'administration.", "piege": false}, {"num": 28, "id": "ADJ-026", "groupe": "Villers-Cotterêts et la procédure criminelle au XVIe siècle", "difficulte": "difficile", "type": "QCU", "question": "Pourquoi le texte de 1539 se qualifie-t-il lui-même d'« édit » alors que les historiens le classent comme une ordonnance ?", "options": {"A": "Parce qu'il a été abrogé puis rétabli sous forme d'édit par François Ier", "B": "Parce qu'il s'applique à tout le royaume comme une ordonnance, mais ne traite que d'un seul domaine (la justice), ce qui le rapproche de l'édit", "C": "Parce qu'il a été rédigé exclusivement par le chancelier sans intervention du roi", "D": "Parce qu'il ne concerne que la ville de Villers-Cotterêts"}, "reponse": "B", "explication": "Le texte s'applique à tout le royaume (typique de l'ordonnance) mais ne traite que de la justice, un seul domaine (ce qui le rapproche de l'édit) : il est donc difficile à classer et les historiens en débattent.", "piege": true}, {"num": 29, "id": "ADJ-010", "groupe": "L'époque franque : preuves, procédure et institutions", "difficulte": "facile", "type": "QCU", "question": "D'après la loi des Wisigoths commentée en cours, dans quel cas le serment peut-il être utilisé comme mode de preuve ?", "options": {"A": "Systématiquement, avant même de rechercher d'autres preuves", "B": "Seulement si l'accusé le demande expressément", "C": "Seulement lorsque la conscience du juge ne peut s'appuyer sur aucune preuve rationnelle (écrit, témoignage, aveu, enquête)", "D": "Uniquement en matière civile, jamais en matière pénale"}, "reponse": "C", "explication": "Le texte réglemente le mode de preuve du serment : il ne doit être invoqué que dans les causes où la conscience du juge ne peut s'appuyer sur aucune écriture, preuve ou indice certain de la vérité. Il existe une hiérarchie des preuves : les preuves rationnelles d'abord, le serment ensuite.", "piege": false}, {"num": 30, "id": "ADJ-067", "groupe": "La justice politique révolutionnaire (1789-1799)", "difficulte": "difficile", "type": "QCU", "question": "Quelle est la principale innovation de la loi du 22 prairial an II (10 juin 1794) dans la procédure devant le Tribunal révolutionnaire ?", "options": {"A": "Elle transfère la compétence du Tribunal révolutionnaire aux tribunaux criminels départementaux", "B": "Elle rétablit la torture préparatoire supprimée depuis 1780", "C": "Elle instaure pour la première fois le droit à un avocat pour tous les accusés", "D": "Elle supprime l'interrogatoire préalable, rend l'audition des témoins facultative et n'autorise plus que la mort ou l'acquittement"}, "reponse": "D", "explication": "La loi du 22 prairial an II retire tous ses droits à l'accusé : suppression de l'interrogatoire préalable, audition des témoins laissée au choix du tribunal, privation de l'assistance d'un défenseur, et les jugements ne peuvent plus être que de condamnation à mort ou d'acquittement ; elle inaugure la Grande Terreur.", "piege": false}];
+
+let activeQuestions = [];
+let currentIndex = 0;
+let userAnswers = [];
+let score = 0;
+
+function escapeHtml(str) {
+  const div = document.createElement('div');
+  div.textContent = str;
+  return div.innerHTML;
+}
+
+function startQuiz() {
+  const chapitre = document.getElementById('chapitre-select').value;
+  activeQuestions = chapitre
+    ? ALL_QUESTIONS.filter(q => q.groupe === chapitre)
+    : ALL_QUESTIONS.slice();
+  currentIndex = 0;
+  userAnswers = new Array(activeQuestions.length).fill(null);
+  score = 0;
+  document.getElementById('start-screen').style.display = 'none';
+  document.getElementById('recap-screen').style.display = 'none';
+  document.getElementById('quiz-screen').style.display = 'block';
+  document.getElementById('score-bar').classList.remove('hidden');
+  renderQuestion();
+}
+
+function getSelectedLetters(qi) {
+  return userAnswers[qi] || [];
+}
+
+function selectOption(qi, letter) {
+  const q = activeQuestions[qi];
+  if (userAnswers[qi] && userAnswers[qi].validated) return;
+  let sel = userAnswers[qi] && userAnswers[qi].letters ? userAnswers[qi].letters.slice() : [];
+  if (q.type === 'QCU') {
+    sel = [letter];
+  } else {
+    const idx = sel.indexOf(letter);
+    if (idx >= 0) sel.splice(idx, 1);
+    else sel.push(letter);
+  }
+  userAnswers[qi] = { letters: sel, validated: false };
+  renderQuestion();
+}
+
+function validateAnswer(qi) {
+  const cur = userAnswers[qi];
+  if (!cur || !cur.letters || cur.letters.length === 0) return;
+  cur.validated = true;
+  const q = activeQuestions[qi];
+  const correctLetters = q.reponse.split('');
+  const selLetters = cur.letters.slice().sort();
+  const isCorrect = JSON.stringify(selLetters) === JSON.stringify(correctLetters.slice().sort());
+  cur.correct = isCorrect;
+  if (isCorrect) score++;
+  updateScoreBar();
+  renderQuestion();
+}
+
+function applyCard(qi, q, selected) {
+  const container = document.getElementById('options-' + qi);
+  if (!container) return;
+  const cur = userAnswers[qi];
+  const validated = cur && cur.validated;
+  const correctLetters = q.reponse.split('');
+  Array.from(container.children).forEach(btn => {
+    const letter = btn.dataset.letter;
+    btn.style.removeProperty('background');
+    btn.style.removeProperty('border-color');
+    if (validated) {
+      if (correctLetters.includes(letter)) {
+        btn.style.setProperty('background', '#2d4a2d', 'important');
+        btn.style.setProperty('border-color', '#6ec96e', 'important');
+      } else if (selected.includes(letter)) {
+        btn.style.setProperty('background', '#4a1f1f', 'important');
+        btn.style.setProperty('border-color', '#e06e6e', 'important');
+      }
+    } else if (selected.includes(letter)) {
+      btn.classList.add('selected');
+    } else {
+      btn.classList.remove('selected');
+    }
+  });
+}
+
+function renderExplication(qi) {
+  const q = activeQuestions[qi];
+  const cur = userAnswers[qi];
+  if (!cur || !cur.validated) return '';
+  const cls = cur.correct ? '' : 'wrong';
+  const verdict = cur.correct ? '✅ Bonne réponse !' : '❌ Pas tout à fait.';
+  return `<div class="explication ${cls}"><strong>${verdict}</strong><br>${escapeHtml(q.explication)}</div>`;
+}
+
+function renderQuestion() {
+  const qi = currentIndex;
+  const q = activeQuestions[qi];
+  const container = document.getElementById('quiz-screen');
+  const cur = userAnswers[qi] || { letters: [] };
+  const selected = cur.letters || [];
+  const validated = cur.validated;
+
+  const badges = [
+    `<span class="badge badge-${q.difficulte}">${q.difficulte}</span>`,
+    q.type === 'QCM' ? '<span class="badge" style="background:#2a3a4a;color:#9ec0e0;">QCM (plusieurs réponses)</span>' : '',
+    q.piege ? '<span class="badge badge-piege">⚠ piège</span>' : '',
+  ].join(' ');
+
+  let optionsHtml = '';
+  for (const letter of ['A', 'B', 'C', 'D']) {
+    if (!q.options[letter]) continue;
+    optionsHtml += `<button class="option" data-letter="${letter}" onclick="selectOption(${qi}, '${letter}')">
+      <span class="option-letter">${letter}.</span>${escapeHtml(q.options[letter])}
+    </button>`;
+  }
+
+  container.innerHTML = `
+    <div class="card">
+      <div class="q-meta">${badges}<span style="margin-left:auto;">${q.groupe}</span></div>
+      <div class="q-text">Q${qi + 1}/${activeQuestions.length}. ${escapeHtml(q.question)}</div>
+      <div id="options-${qi}">${optionsHtml}</div>
+      ${!validated ? `<button class="main-btn" onclick="validateAnswer(${qi})" ${selected.length === 0 ? 'disabled' : ''}>Valider</button>` : ''}
+      ${renderExplication(qi)}
+      ${validated ? `<button class="main-btn" onclick="nextQuestion()">${qi + 1 === activeQuestions.length ? 'Voir le récapitulatif' : 'Question suivante'}</button>` : ''}
+    </div>
+  `;
+  applyCard(qi, q, selected);
+}
+
+function nextQuestion() {
+  if (currentIndex + 1 >= activeQuestions.length) {
+    showRecap();
+  } else {
+    currentIndex++;
+    renderQuestion();
+  }
+}
+
+function updateScoreBar() {
+  const answered = userAnswers.filter(a => a && a.validated).length;
+  const total = activeQuestions.length;
+  document.getElementById('score-current').textContent = `${score}/${answered}`;
+  const pct = answered > 0 ? Math.round((score / answered) * 100) : 0;
+  document.getElementById('score-pct').textContent = pct + '%';
+  document.getElementById('progress-fill').style.width = (answered / total * 100) + '%';
+}
+
+function scoreClass(correct, total) {
+  const pct = total > 0 ? correct / total : 0;
+  if (pct >= 0.8) return 'score-great';
+  if (pct >= 0.5) return 'score-ok';
+  return 'score-low';
+}
+
+function showRecap() {
+  document.getElementById('quiz-screen').style.display = 'none';
+  document.getElementById('score-bar').classList.add('hidden');
+  const recap = document.getElementById('recap-screen');
+  recap.style.display = 'block';
+  const total = activeQuestions.length;
+  const cls = scoreClass(score, total);
+  let itemsHtml = '';
+  activeQuestions.forEach((q, i) => {
+    const a = userAnswers[i];
+    const ok = a && a.correct;
+    itemsHtml += `<div class="recap-item"><span>${i + 1}. ${escapeHtml(q.question.slice(0, 60))}${q.question.length > 60 ? '…' : ''}</span><span>${ok ? '✅' : '❌'}</span></div>`;
+  });
+  recap.innerHTML = `
+    <h2 style="color:#d4a843; margin-bottom:10px;">Résultat</h2>
+    <div class="${cls}" style="font-size:1.8rem; font-weight:700; margin-bottom:14px;">${score}/${total}</div>
+    <div id="recap-list">${itemsHtml}</div>
+    <button class="main-btn" style="margin-top:16px;" onclick="restartQuiz()">Recommencer</button>
+  `;
+}
+
+function restartQuiz() {
+  document.getElementById('recap-screen').style.display = 'none';
+  document.getElementById('start-screen').style.display = 'block';
+}
+</script>
+</body>
+</html>
