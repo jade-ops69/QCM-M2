@@ -1,0 +1,354 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="apple-mobile-web-app-title" content="QCM PRN">
+<link rel="apple-touch-icon" href="data:image/png;base64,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">
+<title>QCM Patrimoine des ressources naturelles</title>
+<style>
+  * { box-sizing: border-box; margin: 0; padding: 0; -webkit-tap-highlight-color: transparent; }
+  html, body {
+    background: #1a1612;
+    color: #f5f0e8;
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+    min-height: 100vh;
+  }
+  #app { max-width: 640px; margin: 0 auto; padding: 16px; padding-bottom: 100px; }
+  h1 {
+    font-size: 1.3rem;
+    color: #d4a843;
+    text-align: center;
+    margin-bottom: 4px;
+    font-weight: 700;
+  }
+  .subtitle { text-align: center; color: #b8a888; font-size: 0.85rem; margin-bottom: 18px; }
+  .card {
+    background: #241f19;
+    border: 1px solid #b8860b;
+    border-radius: 14px;
+    padding: 18px;
+    margin-bottom: 16px;
+  }
+  select, button.main-btn {
+    width: 100%;
+    padding: 14px;
+    border-radius: 10px;
+    border: 1px solid #b8860b;
+    background: #241f19;
+    color: #f5f0e8;
+    font-size: 1rem;
+    margin-bottom: 12px;
+  }
+  button.main-btn {
+    background: #b8860b;
+    color: #1a1612;
+    font-weight: 700;
+    border: none;
+    cursor: pointer;
+  }
+  button.main-btn:active { opacity: 0.8; }
+  button.main-btn:disabled { opacity: 0.4; }
+  #score-bar {
+    position: sticky;
+    top: 0;
+    z-index: 10;
+    background: #1a1612ee;
+    backdrop-filter: blur(6px);
+    padding: 10px 16px;
+    border-bottom: 1px solid #b8860b;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    font-size: 0.9rem;
+  }
+  #score-bar.hidden { display: none; }
+  .progress-track {
+    flex: 1;
+    height: 6px;
+    background: #3a3028;
+    border-radius: 3px;
+    margin: 0 12px;
+    overflow: hidden;
+  }
+  .progress-fill { height: 100%; background: #d4a843; transition: width 0.3s; }
+  .q-meta {
+    font-size: 0.75rem;
+    color: #b8a888;
+    margin-bottom: 8px;
+    display: flex;
+    gap: 8px;
+    flex-wrap: wrap;
+  }
+  .badge {
+    display: inline-block;
+    padding: 2px 8px;
+    border-radius: 6px;
+    font-size: 0.7rem;
+    font-weight: 600;
+  }
+  .badge-facile { background: #2d4a2d; color: #9ed49e; }
+  .badge-moyen { background: #4a3c1a; color: #e0c878; }
+  .badge-difficile { background: #4a1f1f; color: #e09e9e; }
+  .badge-piege { background: #5a2a0a; color: #f0b870; }
+  .q-text { font-size: 1.05rem; margin-bottom: 14px; line-height: 1.4; }
+  .option {
+    display: block;
+    width: 100%;
+    text-align: left;
+    padding: 12px 14px;
+    margin-bottom: 8px;
+    border-radius: 10px;
+    border: 1px solid #4a3c2a;
+    background: #2a241c;
+    color: #f5f0e8;
+    font-size: 0.95rem;
+    cursor: pointer;
+  }
+  .option.selected { border-color: #d4a843; background: #352c1f; }
+  .option-letter { font-weight: 700; color: #d4a843; margin-right: 8px; }
+  .explication {
+    margin-top: 14px;
+    padding: 12px;
+    border-radius: 10px;
+    background: #20231e;
+    border: 1px solid #3a4a35;
+    font-size: 0.9rem;
+    line-height: 1.5;
+  }
+  .explication.wrong { background: #231d1d; border-color: #4a3030; }
+  #recap-list { margin-top: 10px; }
+  .recap-item {
+    padding: 10px;
+    border-bottom: 1px solid #3a3028;
+    font-size: 0.85rem;
+    display: flex;
+    justify-content: space-between;
+  }
+  .score-great { color: #9ed49e; }
+  .score-ok { color: #e0c878; }
+  .score-low { color: #e09e9e; }
+  footer { text-align: center; color: #6a5d4e; font-size: 0.75rem; margin-top: 24px; }
+</style>
+</head>
+<body>
+<div id="score-bar" class="hidden">
+  <span id="score-current">0/0</span>
+  <div class="progress-track"><div class="progress-fill" id="progress-fill" style="width:0%"></div></div>
+  <span id="score-pct">0%</span>
+</div>
+<div id="app">
+  <h1>QCM — Patrimoine des ressources naturelles</h1>
+  <div class="subtitle">M2 Droit Civil — S9 — 30 questions</div>
+
+  <div id="start-screen" class="card">
+    <label for="chapitre-select" style="display:block; margin-bottom:8px; color:#d4a843; font-size:0.9rem;">Filtrer par chapitre (optionnel)</label>
+    <select id="chapitre-select">
+      <option value="">Tous les chapitres</option>
+                <option value="Introduction générale sur les ressources naturelles et la forêt">Introduction générale sur les ressources naturelles et la forêt</option>
+                <option value="La gestion de l'eau professionnelle, la police des eaux et l'hydroélectricité">La gestion de l'eau professionnelle, la police des eaux et l'hydroélectricité</option>
+                <option value="L'Ordonnance de 1669 et le contrôle de l'exploitation forestière">L'Ordonnance de 1669 et le contrôle de l'exploitation forestière</option>
+                <option value="Le droit au pâturage, de panage et de glandée">Le droit au pâturage, de panage et de glandée</option>
+                <option value="Le droit d'usage et des usagers forestiers">Le droit d'usage et des usagers forestiers</option>
+                <option value="La Révolution et le XIXe siècle : statut de l'eau">La Révolution et le XIXe siècle : statut de l'eau</option>
+                <option value="La période monarchique et l'eau">La période monarchique et l'eau</option>
+                <option value="Les fondements antiques et francs de la forêt">Les fondements antiques et francs de la forêt</option>
+                <option value="La gestion de l'eau à usage domestique">La gestion de l'eau à usage domestique</option>
+                <option value="Le statut de l'eau à Rome et au Moyen Âge">Le statut de l'eau à Rome et au Moyen Âge</option>
+    </select>
+    <button class="main-btn" onclick="startQuiz()">Démarrer le QCM</button>
+  </div>
+
+  <div id="quiz-screen" style="display:none;"></div>
+  <div id="recap-screen" style="display:none;" class="card"></div>
+
+  <footer>QCM de révision — usage personnel</footer>
+</div>
+
+<script>
+const ALL_QUESTIONS = [{"num": 1, "id": "PRN-003", "groupe": "Introduction générale sur les ressources naturelles et la forêt", "difficulte": "moyen", "type": "QCU", "question": "D'après le cours, qu'est-ce qui explique historiquement l'intervention des pouvoirs publics (PP) en matière de gestion des ressources naturelles dès avant le 19e siècle ?", "options": {"A": "La peur de manquer de bois, substance essentielle jusqu'au milieu du 19e siècle", "B": "La découverte du pétrole comme ressource stratégique", "C": "La théorisation du concept de développement durable, apparu dès le Moyen Âge", "D": "La signature de la Charte de l'environnement"}, "reponse": "A", "explication": "C'est la peur de manquer qui explique l'intervention des PP, essentiellement à travers le bois, substance essentielle jusqu'au milieu du 19e siècle ; on intervient sans théoriser, ce n'est qu'à la fin du 20e siècle que le concept de développement durable apparaît.", "piege": false}, {"num": 2, "id": "PRN-064", "groupe": "La gestion de l'eau professionnelle, la police des eaux et l'hydroélectricité", "difficulte": "moyen", "type": "QCU", "question": "Pourquoi le monde agricole pose-t-il un problème particulier dans la gestion de l'eau, selon le cours ?", "options": {"A": "Il est totalement exempté de toute réglementation sur les prélèvements", "B": "Il prélève l'eau au printemps, quand le niveau des cours d'eau est déjà bas, et le recours massif aux engrais et pesticides contamine les eaux souterraines", "C": "Il ne consomme quasiment aucune eau comparé à l'industrie", "D": "Il n'a jamais fait l'objet d'aucune mesure dérogatoire en cas de pénurie"}, "reponse": "B", "explication": "Le monde agricole prélève l'eau au moment où elle manque, les prélèvements se faisant au printemps quand le niveau des cours d'eau est déjà bas ; de plus, le recours massif aux engrais et pesticides contamine les eaux souterraines, la pollution au nitrate ayant augmenté de 37% de 1996 à 2018.", "piege": false}, {"num": 3, "id": "PRN-032", "groupe": "L'Ordonnance de 1669 et le contrôle de l'exploitation forestière", "difficulte": "difficile", "type": "QCU", "question": "Comment se répartit la hiérarchie administrative mise en place par l'Ordonnance de 1669, de la base au sommet ?", "options": {"A": "Les baillis et sénéchaux, maintenus comme seule autorité forestière", "B": "Le garde marteau, puis le roi directement, sans aucun échelon intermédiaire", "C": "Les grueries (avec le gruyer), puis la maîtrise particulière (maître particulier et lieutenant), puis la grande maîtrise au sommet", "D": "Les intendants de province, seuls compétents pour toute la matière forestière"}, "reponse": "C", "explication": "À la base, les grueries surveillent les bois éloignés, avec à leur tête le gruyer qui statue en 1ère instance. La maîtrise particulière, avec le maître particulier et son lieutenant, statue en appel des grueries et en 1ère instance pour ses propres constats. Au sommet, la grande maîtrise, regroupant plusieurs maîtrises particulières, statue en appel.", "piege": false}, {"num": 4, "id": "PRN-027", "groupe": "Le droit au pâturage, de panage et de glandée", "difficulte": "moyen", "type": "QCU", "question": "D'après l'Ordonnance de 1669 (Titre 28), comment la glandée en forêt royale est-elle attribuée ?", "options": {"A": "Elle est interdite dans toutes les forêts royales depuis le 16e siècle", "B": "Elle est réservée exclusivement aux animaux appartenant au clergé", "C": "Elle est accordée gratuitement et sans limitation à tous les habitants du royaume", "D": "Elle est adjugée, c'est-à-dire vendue et non gratuite, limitée dans le temps et réservée aux porcs marqués compris dans l'adjudication"}, "reponse": "D", "explication": "Au sein de son Titre 28, l'Ordonnance de 1669 prévoit que la glandée est adjugée, vendue et non gratuite, limitée dans la durée à quelques mois, et réservée aux porcs marqués et compris dans l'adjudication.", "piege": false}, {"num": 5, "id": "PRN-015", "groupe": "Le droit d'usage et des usagers forestiers", "difficulte": "facile", "type": "QCU", "question": "Comment le cours définit-il l'usage forestier ?", "options": {"A": "Le droit d'exiger, en raison de son domicile, pour ses besoins et ceux de sa famille, une portion des produits de la forêt d'autrui sans pouvoir la vendre", "B": "Le droit de vendre librement le bois prélevé en forêt à des tiers", "C": "Le droit pour tout individu de devenir propriétaire d'une parcelle forestière après usage prolongé", "D": "Le droit exclusif du seigneur de disposer des produits de sa forêt"}, "reponse": "A", "explication": "L'usage forestier est le droit d'exiger en raison de son domicile, pour ses besoins et ceux de sa famille, une portion des produits de la forêt d'autrui sans pouvoir la vendre.", "piege": false}, {"num": 6, "id": "PRN-058", "groupe": "La Révolution et le XIXe siècle : statut de l'eau", "difficulte": "difficile", "type": "QCU", "question": "Quelle limite la loi de 1898 impose-t-elle au propriétaire d'un fonds où jaillit une source, au bénéfice des habitants d'une agglomération ?", "options": {"A": "Il peut détourner librement le cours de ses eaux au préjudice des usagers inférieurs, sans aucune restriction", "B": "Il n'a pas le droit de priver les habitants d'une agglomération d'une eau nécessaire à leur consommation humaine et animale", "C": "Il doit obligatoirement céder la propriété de sa source à la première demande d'une commune", "D": "Il doit verser une redevance annuelle fixe à l'État, quel que soit l'usage de la source"}, "reponse": "B", "explication": "Le propriétaire du fonds n'a pas le droit de priver les habitants d'une agglomération d'une eau nécessaire pour leur consommation humaine et animale (cette règle ne joue pas pour des raisons agricoles) ; il ne peut pas non plus détourner le cours de ses eaux naturelles au préjudice des usagers inférieurs.", "piege": false}, {"num": 7, "id": "PRN-050", "groupe": "La période monarchique et l'eau", "difficulte": "difficile", "type": "QCU", "question": "Que révèle l'arrêt du Conseil du roi de 1553 relatif aux rivières flottables ?", "options": {"A": "Le roi renonce définitivement à toute autorité sur les petites rivières", "B": "Seules les grandes rivières navigables relèvent désormais de la compétence royale", "C": "Les officiers des eaux et forêts peuvent visiter toutes les rivières, même petites, et ordonner la destruction des bâtiments empêchant le flottage du bois", "D": "Le flottage du bois est interdit sur l'ensemble du territoire à partir de cette date"}, "reponse": "C", "explication": "L'arrêt de 1553 affirme que les officiers des eaux et forêts peuvent visiter toutes les rivières, même petites, et ordonner la destruction des bâtiments empêchant le flottage du bois : le roi a ainsi également autorité sur les rivières flottables, par extension du droit de regard de l'administration des eaux et forêts.", "piege": false}, {"num": 8, "id": "PRN-012", "groupe": "Les fondements antiques et francs de la forêt", "difficulte": "moyen", "type": "QCU", "question": "Que change le capitulaire de Cergy-sur-Oise de Charles le Chauve dans la gestion des forêts ?", "options": {"A": "Il transfère l'intégralité des forêts royales à l'Église", "B": "Il supprime les capitulaires de Villis antérieurs sans les remplacer", "C": "Il interdit définitivement toute chasse seigneuriale sur le territoire du royaume", "D": "Il cherche à empêcher les seigneurs et comtes de créer des Foresta sur leur domaine, tout en rendant les fonctions comtales héréditaires"}, "reponse": "D", "explication": "Le capitulaire de Cergy-sur-Oise de Charles le Chauve cherche à faire en sorte que les seigneurs et les comtes ne créent pas de Foresta en leur domaine, et cherche aussi à rendre les fonctions comtales héréditaires, ce qui explique la féodalité à venir.", "piege": false}, {"num": 9, "id": "PRN-033", "groupe": "L'Ordonnance de 1669 et le contrôle de l'exploitation forestière", "difficulte": "moyen", "type": "QCU", "question": "À quelles conditions l'administration des eaux et forêts peut-elle intervenir sur les bois privés sans y être invitée ?", "options": {"A": "Si elle se saisit d'une affaire avant le juge seigneurial, en vertu du droit de prévention", "B": "Uniquement si le roi en personne l'ordonne par lettre patente", "C": "Uniquement en cas de guerre déclarée", "D": "Jamais : son intervention sur les bois privés est systématiquement subordonnée à une demande expresse"}, "reponse": "A", "explication": "L'administration peut intervenir sur demande, mais aussi sans y être invitée si elle se saisit d'une affaire avant le juge seigneurial, en application du droit de prévention ; sa compétence est alors identique à celle qu'elle exerce dans les forêts du roi.", "piege": false}, {"num": 10, "id": "PRN-006", "groupe": "Les fondements antiques et francs de la forêt", "difficulte": "facile", "type": "QCU", "question": "Chez les romains, quel statut juridique s'applique aux arbres qui ne sont pas considérés comme sacrés ?", "options": {"A": "Le statut de res publicae, réservé au seul usage de l'État", "B": "Le statut de res nullius, permettant à tout un chacun d'y prélever ce dont il a besoin", "C": "Le statut d'alleu, propriété exclusive du premier occupant", "D": "Le statut de bien de la couronne, inaliénable et imprescriptible"}, "reponse": "B", "explication": "Les arbres non sacrés disposent du statut juridique res nullius : tout un chacun peut y prélever ce dont il a besoin, ce qui explique les coupes massives pratiquées par les romains.", "piege": false}, {"num": 11, "id": "PRN-055", "groupe": "La Révolution et le XIXe siècle : statut de l'eau", "difficulte": "moyen", "type": "QCU", "question": "Comment le Code civil de 1804 traite-t-il la question de l'eau ?", "options": {"A": "Il ignore totalement la question de l'eau, qui ne sera traitée qu'en 1992", "B": "Il supprime toute référence à la propriété du fonds en matière d'eau", "C": "Il se contente d'affirmer la domanialité des cours d'eau navigables et flottables, et conçoit les droits d'autrui comme des servitudes dérogeant au droit de propriété", "D": "Il instaure un régime entièrement nouveau de nationalisation complète de l'eau"}, "reponse": "C", "explication": "Le Code civil de 1804, Code de la propriété, se contente d'affirmer la domanialité des cours d'eau navigables et flottables ; il préserve les droits du propriétaire du fonds et fait des droits d'autrui des servitudes d'eau, conçues comme des dérogations au droit de propriété.", "piege": false}, {"num": 12, "id": "PRN-036", "groupe": "L'Ordonnance de 1669 et le contrôle de l'exploitation forestière", "difficulte": "moyen", "type": "QCU", "question": "Dans les anciennes coutumes, à quel âge fixait-on généralement l'exploitation des taillis de feuillus, et quel nom portait ce bois ?", "options": {"A": "40 ans, ce bois étant appelé « bois d'œuvre »", "B": "120 ans, ce bois étant appelé « baliveau »", "C": "1 an, ce bois étant appelé « bois mort »", "D": "5 ou 6 ans, ce bois de petit diamètre étant appelé « taillis revenant »"}, "reponse": "D", "explication": "Les anciennes coutumes fixaient l'âge d'exploitation des taillis à 5 ou 6 ans, permettant d'obtenir un bois de petit diamètre destiné au bois d'affouage ; ce bois soumis à ce type d'aménagement était appelé « taillis revenant ».", "piege": false}, {"num": 13, "id": "PRN-069", "groupe": "La gestion de l'eau professionnelle, la police des eaux et l'hydroélectricité", "difficulte": "difficile", "type": "QCU", "question": "Pourquoi la France refuse-t-elle, malgré les exigences du droit de l'Union européenne sur l'ouverture à la concurrence, de confier ses barrages hydroélectriques à des sociétés étrangères ?", "options": {"A": "Parce qu'elle y voit un risque pour la sécurité de son approvisionnement en eau, et propose en alternative une quasi-régie détenue à 100% par l'État", "B": "Parce que la Constitution française interdit toute concession à une entité non française", "C": "Parce qu'aucune société étrangère n'a jamais manifesté d'intérêt pour ce secteur", "D": "Parce que le droit de l'UE interdit explicitement toute ouverture du secteur hydroélectrique à la concurrence"}, "reponse": "A", "explication": "Confier des barrages à une société étrangère représente, pour la France, un risque pour la sécurité d'approvisionnement en eau ; la France propose donc la mise en place d'une quasi-régie détenue à 100% par l'État, bien qu'aucune décision définitive n'ait encore été prise (statuquo), tout en autorisant des délais glissants moyennant le paiement de redevances spécifiques.", "piege": false}, {"num": 14, "id": "PRN-034", "groupe": "L'Ordonnance de 1669 et le contrôle de l'exploitation forestière", "difficulte": "difficile", "type": "QCU", "question": "Pourquoi l'Ordonnance de 1669 a-t-elle rencontré une forte résistance lors de son application en Alsace ?", "options": {"A": "Parce que l'Alsace refusait toute autorité du roi de France depuis le Moyen Âge", "B": "Le différentiel entre les pratiques ancestrales de Haguenau et les règles de l'Ordonnance était trop fort", "C": "Parce que l'Alsace ne possédait aucune forêt à l'époque", "D": "Parce que l'Ordonnance n'a jamais été traduite en allemand"}, "reponse": "B", "explication": "Rattachée à la France en 1648, l'Alsace ne voit l'Ordonnance appliquée qu'en 1696. Les populations locales n'apprécient pas, le différentiel entre les pratiques ancestrales de Haguenau, où les bourgeois pouvaient prélever librement le bois et envoyer leurs porcs en forêt, et les règles nouvelles de l'Ordonnance, étant trop important.", "piege": false}, {"num": 15, "id": "PRN-062", "groupe": "La gestion de l'eau à usage domestique", "difficulte": "moyen", "type": "QCU", "question": "Comment évolue, à partir de 2006, la tarification de l'eau pour les ménages en France ?", "options": {"A": "La tarification est entièrement supprimée au profit d'un système de troc", "B": "Un tarif unique et identique est imposé sans aucune exception", "C": "Le législateur retient une tarification progressive de l'eau, avec des prix réduits pour les plus démunis, abandonnant forfaits et tarifs uniformes au m3", "D": "Le prix de l'eau devient totalement gratuit pour tous les usagers"}, "reponse": "C", "explication": "On exige une certaine vérité sur les prix pratiqués, raison pour laquelle on ne veut plus de forfait ou de tarif uniforme par m3, une certaine quantité d'eau étant jugée indispensable aux besoins de la vie ; le législateur retient en 2006 une tarification progressive avec des prix réduits pour les plus démunis.", "piege": false}, {"num": 16, "id": "PRN-052", "groupe": "La Révolution et le XIXe siècle : statut de l'eau", "difficulte": "moyen", "type": "QCM", "question": "Quels griefs les révolutionnaires adressent-ils au système d'Ancien Régime en matière d'eau ? (3 réponses attendues)", "options": {"A": "Le maintien des marais, considérés comme des espaces humides et malsains", "B": "L'absence totale de toute législation relative à l'eau avant 1789", "C": "Les nombreux péages qui empêchent la libre circulation des biens et des personnes", "D": "La pratique des étangs, qui prive les terres et les bêtes d'eau puis provoque des inondations ruinant les récoltes"}, "reponse": "ACD", "explication": "Les révolutionnaires reprochent au système d'Ancien Régime les nombreux péages, la pratique des étangs (privation d'eau puis inondations ruinant les récoltes) et le maintien des marais jugés malsains. Une législation sur l'eau existait bel et bien avant 1789 (notamment l'Ordonnance de 1669), ce qui exclut la proposition D.", "piege": true}, {"num": 17, "id": "PRN-019", "groupe": "Le droit d'usage et des usagers forestiers", "difficulte": "difficile", "type": "QCU", "question": "Dans la procédure de délivrance du bois, que se passe-t-il, selon la coutume de Lorraine, si le forestier ne répond pas à la demande de l'usager dans le délai imparti ?", "options": {"A": "L'usager perd définitivement son droit d'usage pour l'année en cours", "B": "Passé 24H, l'usager peut se servir lui-même, mais la coupe individuelle reste interdite et une délivrance reste nécessaire", "C": "Le seigneur peut vendre le bois correspondant à un tiers", "D": "L'usager doit s'adresser directement au roi pour obtenir satisfaction"}, "reponse": "B", "explication": "Selon la coutume de Lorraine, si le forestier ne s'exécute pas, l'usager peut prendre le bois sans fraude passé un délai de 24H, mais la coupe individuelle reste interdite : il faut dans tous les cas une délivrance en nature ou évaluée en argent.", "piege": true}, {"num": 18, "id": "PRN-004", "groupe": "Introduction générale sur les ressources naturelles et la forêt", "difficulte": "difficile", "type": "QCU", "question": "Qu'est-ce que la « théorie du double domaine » développée par les romanistes pour expliquer le concept de propriété forestière d'Ancien Régime ?", "options": {"A": "Une distinction entre domaine public et domaine privé de l'État", "B": "Un partage à parts égales entre le roi et l'Église sur toutes les forêts du royaume", "C": "Une distinction entre propriété mobilière et propriété immobilière des bois", "D": "Un domaine éminent, appartenant au seigneur qui exerce l'autorité, et un domaine utile, qui revient à celui qui exploite le fonds et en tire les fruits"}, "reponse": "D", "explication": "La théorie du double domaine distingue un domaine éminent, pour celui qui exerce l'autorité et détient les prérogatives honorifiques et fiscales, et un domaine utile, qui appartient à celui qui exploite le fonds et qui tire les fruits de la chose ; en matière forestière, le domaine éminent revient au seigneur et le domaine utile aux riverains usagers.", "piege": false}, {"num": 19, "id": "PRN-061", "groupe": "La gestion de l'eau à usage domestique", "difficulte": "difficile", "type": "QCU", "question": "Pourquoi le compteur d'eau, introduit à Paris en 1870, est-il présenté comme un véritable progrès ?", "options": {"A": "Il permet de lutter contre le gaspillage de l'eau, alors que la consommation parisienne ne cessait d'augmenter", "B": "Il a été inventé spécifiquement pour l'industrie et non pour les ménages", "C": "Il supprime totalement le paiement de l'eau par les usagers", "D": "Il est à l'origine de la première distribution gratuite d'eau en France"}, "reponse": "A", "explication": "Le compteur d'eau est introduit à Paris en 1870 car on se rend compte que les Parisiens consomment de plus en plus d'eau ; ce compteur, destiné à lutter contre le gaspillage, est présenté comme un véritable progrès.", "piege": false}, {"num": 20, "id": "PRN-021", "groupe": "Le droit d'usage et des usagers forestiers", "difficulte": "moyen", "type": "QCU", "question": "En l'absence de précision de la Charte quant à la qualité du bois pouvant être prélevé, quelle règle l'usager doit-il respecter ?", "options": {"A": "Il doit s'abstenir de tout prélèvement tant que la Charte ne précise rien", "B": "Il doit prendre en priorité le bois mort ou le bois vif en faisant un tri, le bois dur n'étant pris qu'en dernier recours", "C": "Il doit obligatoirement prélever du bois dur portant fruit", "D": "Il peut prélever indifféremment n'importe quel type de bois sans restriction"}, "reponse": "B", "explication": "Si la Charte reste silencieuse sur la qualité, l'usager doit, en priorité, prendre le bois mort ou du bois vif en effectuant un tri : il ne peut prendre du bois dur qu'en dernier recours, afin d'être le moins préjudiciable possible à la forêt.", "piege": false}, {"num": 21, "id": "PRN-041", "groupe": "Le statut de l'eau à Rome et au Moyen Âge", "difficulte": "difficile", "type": "QCU", "question": "Pourquoi les jurisconsultes romains ont-ils fait de l'eau un accessoire de la terre, selon la formule d'Ulpien ?", "options": {"A": "Parce que le droit romain ignorait totalement la notion de bien meuble", "B": "Parce que l'empereur avait personnellement décrété ce rattachement par édit", "C": "Parce que l'eau, fluide qui s'échappe et s'écoule, n'offre aucune fixité propre, contrairement à la terre sur laquelle elle coule", "D": "Parce que l'eau était considérée comme un bien sacré ne pouvant appartenir à aucun fonds"}, "reponse": "C", "explication": "L'eau est un fluide, et pour la qualifier juridiquement, les jurisconsultes romains ont cherché quelque chose de solide : le seul élément de fixité est la terre. Ulpien affirme ainsi que « les sources et les puits sont les accessoires des fonds », l'eau n'ayant pas de statut juridique autonome.", "piege": false}, {"num": 22, "id": "PRN-026", "groupe": "Le droit au pâturage, de panage et de glandée", "difficulte": "difficile", "type": "QCU", "question": "Dans quel délai s'étend le panage, et que désigne l'arrière-glandée ?", "options": {"A": "L'arrière-glandée désigne la récolte de glands destinée uniquement aux chevaux", "B": "Le panage dure toute l'année sans aucune limite calendaire", "C": "Le panage est pratiqué uniquement en plein été, de juin à août", "D": "Le panage commence à la Saint Michel et se termine à la Saint André, l'arrière-glandée pouvant se prolonger jusqu'à la Saint Georges, soit jusqu'en avril"}, "reponse": "D", "explication": "Le panage commence à la Saint Michel et se termine à la Saint André, période automnale ; au-delà, on envisage l'arrière-glandée, pouvant aller jusqu'à la Saint Georges, soit jusqu'en avril.", "piege": false}, {"num": 23, "id": "PRN-046", "groupe": "Le statut de l'eau à Rome et au Moyen Âge", "difficulte": "moyen", "type": "QCU", "question": "Que révèle le fait que les monarques carolingiens, à travers Charlemagne, distinguent rivières navigables et non navigables ?", "options": {"A": "Que les cours d'eau navigables sont rattachés au domaine royal, source de redevances et de revenus pour l'empereur", "B": "Que cette distinction disparaît immédiatement avec la période féodale", "C": "Que toutes les rivières, sans exception, deviennent propriété exclusive de l'Église", "D": "Que seules les rivières non navigables intéressent le pouvoir royal"}, "reponse": "A", "explication": "Charlemagne considère que les cours d'eau navigables font partie de son domaine (domanialité) et du domaine public ; lui seul peut y prélever des droits, ce qui est source de revenus et affirme que ces cours d'eau appartiennent à l'empereur. Rien n'est en revanche prévu pour les autres cours d'eau à cette époque.", "piege": false}, {"num": 24, "id": "PRN-048", "groupe": "La période monarchique et l'eau", "difficulte": "moyen", "type": "QCU", "question": "Dans l'affaire de la fin du 14e siècle où un archevêque est condamné à supprimer un étang, quel principe le juge met-il en avant ?", "options": {"A": "Que les archevêques disposent d'une immunité totale face à la justice royale", "B": "Que l'on peut s'emparer d'un héritage privé pour l'utilité publique lorsque le ravitaillement des populations est en péril", "C": "Que les étangs seigneuriaux sont interdits en toutes circonstances dès cette époque", "D": "Que seul le pape peut trancher ce type de litige"}, "reponse": "B", "explication": "L'étang aménagé par l'archevêque avait tellement ralenti la rivière que le moulin ne pouvait plus fonctionner, menaçant le ravitaillement des populations. Le juge affirme qu'il faut démolir l'étang car l'on peut s'emparer d'un héritage privé pour l'utilité publique.", "piege": false}, {"num": 25, "id": "PRN-018", "groupe": "Le droit d'usage et des usagers forestiers", "difficulte": "moyen", "type": "QCU", "question": "Qu'est-ce que le droit d'affouage, tel que défini dans le cours ?", "options": {"A": "Le droit de prélever du bois d'œuvre pour la construction de bâtiments uniquement", "B": "Le droit exclusif du seigneur de vendre le bois de chauffage aux villes voisines", "C": "Le droit, pour les riverains des forêts seigneuriales, de ramasser du bois pour se chauffer, le commerce de ce bois étant en principe interdit", "D": "Un impôt royal prélevé sur les ventes de bois de chauffage"}, "reponse": "C", "explication": "Le droit d'affouage est le droit, pour les riverains des forêts seigneuriales, de ramasser du bois pour se chauffer ; en principe, le commerce du droit d'affouage est interdit, règle qui a traversé les siècles jusqu'au Code forestier de 2012.", "piege": false}, {"num": 26, "id": "PRN-066", "groupe": "La gestion de l'eau professionnelle, la police des eaux et l'hydroélectricité", "difficulte": "moyen", "type": "QCU", "question": "Quelle différence de régime la loi de 1992 établit-elle entre le régime d'autorisation et le régime de déclaration pour les installations affectant l'eau ?", "options": {"A": "Les deux régimes produisent exactement les mêmes effets juridiques", "B": "Seule l'autorisation nécessite une étude d'impact, la déclaration n'imposant aucun document", "C": "Le silence de l'administration vaut toujours accord, quel que soit le régime concerné", "D": "Pour l'autorisation, le silence du préfet vaut refus ; pour la déclaration, le silence de l'administration vaut accord"}, "reponse": "D", "explication": "Pour l'autorisation, si le préfet ne répond pas dans les délais, son silence vaut refus. Pour la déclaration, qui présuppose que l'administration va être d'accord, le silence de l'administration vaut accord ; à l'inverse, si le préfet n'est pas d'accord avec une déclaration, il doit s'y opposer expressément.", "piege": true}, {"num": 27, "id": "PRN-009", "groupe": "Les fondements antiques et francs de la forêt", "difficulte": "moyen", "type": "QCU", "question": "Quelle peine la loi Salique prévoit-elle pour celui qui coupe un arbre sur le terrain d'autrui, et quel parallèle cela révèle-t-il ?", "options": {"A": "Une peine pécuniaire de 15 sous, soit la même peine que pour une blessure à la tête faisant couler le sang, révélant un quasi-parallèle entre l'arbre et l'être humain", "B": "La peine de mort systématique, montrant l'importance absolue accordée à la forêt", "C": "Aucune sanction, le vol de bois n'étant pas incriminé par les lois barbares", "D": "Une amende symbolique très inférieure à celle prévue pour les atteintes aux personnes"}, "reponse": "A", "explication": "La loi Salique envisage une peine pécuniaire de 15 sous pour celui qui coupe un arbre sur le terrain d'autrui ou déjà réservé ; cette même peine sanctionne une blessure à la tête faisant couler le sang, ce qui révèle un parallèle entre l'arbre et l'être humain.", "piege": true}, {"num": 28, "id": "PRN-039", "groupe": "L'Ordonnance de 1669 et le contrôle de l'exploitation forestière", "difficulte": "moyen", "type": "QCU", "question": "Dans le cadre de la lutte contre les incendies, quelle mesure le préfet peut-il prendre après un incendie en forêt ?", "options": {"A": "Obliger automatiquement à l'expropriation de tous les terrains incendiés", "B": "Interdire le pâturage pendant 10 ans, période pouvant être prorogée de 10 ans supplémentaires", "C": "Supprimer définitivement tout droit d'usage sur la forêt concernée", "D": "Imposer une amende identique à tous les riverains de la forêt sinistrée"}, "reponse": "B", "explication": "Après un incendie, le préfet peut interdire le pâturage pendant 10 ans, cette période pouvant être prorogée pour 10 années supplémentaires ; il peut aussi réglementer certains agissements (feu, tabac, incinération) pendant 7 mois dans les zones vulnérables.", "piege": false}, {"num": 29, "id": "PRN-011", "groupe": "Les fondements antiques et francs de la forêt", "difficulte": "difficile", "type": "QCU", "question": "Qu'est-ce que la Foresta, telle qu'elle apparaît sous les Mérovingiens ?", "options": {"A": "Le nom donné à l'ensemble des forêts privées du royaume", "B": "Une zone en défense réservée à la protection de certaines catégories d'animaux, distincte de la Garenne", "C": "Une parcelle forestière mise en défense par le monarque pour y pratiquer la chasse", "D": "Une institution créée par Charlemagne pour remplacer les rachimbourgs"}, "reponse": "C", "explication": "Les monarques mérovingiens vont mettre en défense une partie de leurs forêts pour assurer leur activité de prédilection, la chasse : ces parcelles mises sous défense portent le nom de Foresta ; les Garennes seront construites par la suite pour protéger des catégories d'animaux.", "piege": true}, {"num": 30, "id": "PRN-042", "groupe": "Le statut de l'eau à Rome et au Moyen Âge", "difficulte": "moyen", "type": "QCU", "question": "Selon le droit romain, quelle règle détermine la nature juridique (publique ou privée) d'une eau ?", "options": {"A": "Seul l'empereur peut décider, au cas par cas, du statut de chaque cours d'eau", "B": "Toute eau est nécessairement publique, quel que soit le fonds concerné", "C": "La nature de l'eau dépend uniquement de sa salinité", "D": "Elle varie en fonction de la nature juridique du fonds sur lequel l'eau s'écoule : terre publique, eau publique ; terre privée, eau privée"}, "reponse": "D", "explication": "Le régime juridique de l'eau varie en fonction de la nature juridique du fonds sur lequel elle s'écoule : si le fonds est public, les eaux sont publiques ; si le fonds est privé, les eaux sont privées.", "piege": false}];
+
+let activeQuestions = [];
+let currentIndex = 0;
+let userAnswers = [];
+let score = 0;
+
+function escapeHtml(str) {
+  const div = document.createElement('div');
+  div.textContent = str;
+  return div.innerHTML;
+}
+
+function startQuiz() {
+  const chapitre = document.getElementById('chapitre-select').value;
+  activeQuestions = chapitre
+    ? ALL_QUESTIONS.filter(q => q.groupe === chapitre)
+    : ALL_QUESTIONS.slice();
+  currentIndex = 0;
+  userAnswers = new Array(activeQuestions.length).fill(null);
+  score = 0;
+  document.getElementById('start-screen').style.display = 'none';
+  document.getElementById('recap-screen').style.display = 'none';
+  document.getElementById('quiz-screen').style.display = 'block';
+  document.getElementById('score-bar').classList.remove('hidden');
+  renderQuestion();
+}
+
+function getSelectedLetters(qi) {
+  return userAnswers[qi] || [];
+}
+
+function selectOption(qi, letter) {
+  const q = activeQuestions[qi];
+  if (userAnswers[qi] && userAnswers[qi].validated) return;
+  let sel = userAnswers[qi] && userAnswers[qi].letters ? userAnswers[qi].letters.slice() : [];
+  if (q.type === 'QCU') {
+    sel = [letter];
+  } else {
+    const idx = sel.indexOf(letter);
+    if (idx >= 0) sel.splice(idx, 1);
+    else sel.push(letter);
+  }
+  userAnswers[qi] = { letters: sel, validated: false };
+  renderQuestion();
+}
+
+function validateAnswer(qi) {
+  const cur = userAnswers[qi];
+  if (!cur || !cur.letters || cur.letters.length === 0) return;
+  cur.validated = true;
+  const q = activeQuestions[qi];
+  const correctLetters = q.reponse.split('');
+  const selLetters = cur.letters.slice().sort();
+  const isCorrect = JSON.stringify(selLetters) === JSON.stringify(correctLetters.slice().sort());
+  cur.correct = isCorrect;
+  if (isCorrect) score++;
+  updateScoreBar();
+  renderQuestion();
+}
+
+function applyCard(qi, q, selected) {
+  const container = document.getElementById('options-' + qi);
+  if (!container) return;
+  const cur = userAnswers[qi];
+  const validated = cur && cur.validated;
+  const correctLetters = q.reponse.split('');
+  Array.from(container.children).forEach(btn => {
+    const letter = btn.dataset.letter;
+    btn.style.removeProperty('background');
+    btn.style.removeProperty('border-color');
+    if (validated) {
+      if (correctLetters.includes(letter)) {
+        btn.style.setProperty('background', '#2d4a2d', 'important');
+        btn.style.setProperty('border-color', '#6ec96e', 'important');
+      } else if (selected.includes(letter)) {
+        btn.style.setProperty('background', '#4a1f1f', 'important');
+        btn.style.setProperty('border-color', '#e06e6e', 'important');
+      }
+    } else if (selected.includes(letter)) {
+      btn.classList.add('selected');
+    } else {
+      btn.classList.remove('selected');
+    }
+  });
+}
+
+function renderExplication(qi) {
+  const q = activeQuestions[qi];
+  const cur = userAnswers[qi];
+  if (!cur || !cur.validated) return '';
+  const cls = cur.correct ? '' : 'wrong';
+  const verdict = cur.correct ? '✅ Bonne réponse !' : '❌ Pas tout à fait.';
+  return `<div class="explication ${cls}"><strong>${verdict}</strong><br>${escapeHtml(q.explication)}</div>`;
+}
+
+function renderQuestion() {
+  const qi = currentIndex;
+  const q = activeQuestions[qi];
+  const container = document.getElementById('quiz-screen');
+  const cur = userAnswers[qi] || { letters: [] };
+  const selected = cur.letters || [];
+  const validated = cur.validated;
+
+  const badges = [
+    `<span class="badge badge-${q.difficulte}">${q.difficulte}</span>`,
+    q.type === 'QCM' ? '<span class="badge" style="background:#2a3a4a;color:#9ec0e0;">QCM (plusieurs réponses)</span>' : '',
+    q.piege ? '<span class="badge badge-piege">⚠ piège</span>' : '',
+  ].join(' ');
+
+  let optionsHtml = '';
+  for (const letter of ['A', 'B', 'C', 'D']) {
+    if (!q.options[letter]) continue;
+    optionsHtml += `<button class="option" data-letter="${letter}" onclick="selectOption(${qi}, '${letter}')">
+      <span class="option-letter">${letter}.</span>${escapeHtml(q.options[letter])}
+    </button>`;
+  }
+
+  container.innerHTML = `
+    <div class="card">
+      <div class="q-meta">${badges}<span style="margin-left:auto;">${q.groupe}</span></div>
+      <div class="q-text">Q${qi + 1}/${activeQuestions.length}. ${escapeHtml(q.question)}</div>
+      <div id="options-${qi}">${optionsHtml}</div>
+      ${!validated ? `<button class="main-btn" onclick="validateAnswer(${qi})" ${selected.length === 0 ? 'disabled' : ''}>Valider</button>` : ''}
+      ${renderExplication(qi)}
+      ${validated ? `<button class="main-btn" onclick="nextQuestion()">${qi + 1 === activeQuestions.length ? 'Voir le récapitulatif' : 'Question suivante'}</button>` : ''}
+    </div>
+  `;
+  applyCard(qi, q, selected);
+}
+
+function nextQuestion() {
+  if (currentIndex + 1 >= activeQuestions.length) {
+    showRecap();
+  } else {
+    currentIndex++;
+    renderQuestion();
+  }
+}
+
+function updateScoreBar() {
+  const answered = userAnswers.filter(a => a && a.validated).length;
+  const total = activeQuestions.length;
+  document.getElementById('score-current').textContent = `${score}/${answered}`;
+  const pct = answered > 0 ? Math.round((score / answered) * 100) : 0;
+  document.getElementById('score-pct').textContent = pct + '%';
+  document.getElementById('progress-fill').style.width = (answered / total * 100) + '%';
+}
+
+function scoreClass(correct, total) {
+  const pct = total > 0 ? correct / total : 0;
+  if (pct >= 0.8) return 'score-great';
+  if (pct >= 0.5) return 'score-ok';
+  return 'score-low';
+}
+
+function showRecap() {
+  document.getElementById('quiz-screen').style.display = 'none';
+  document.getElementById('score-bar').classList.add('hidden');
+  const recap = document.getElementById('recap-screen');
+  recap.style.display = 'block';
+  const total = activeQuestions.length;
+  const cls = scoreClass(score, total);
+  let itemsHtml = '';
+  activeQuestions.forEach((q, i) => {
+    const a = userAnswers[i];
+    const ok = a && a.correct;
+    itemsHtml += `<div class="recap-item"><span>${i + 1}. ${escapeHtml(q.question.slice(0, 60))}${q.question.length > 60 ? '…' : ''}</span><span>${ok ? '✅' : '❌'}</span></div>`;
+  });
+  recap.innerHTML = `
+    <h2 style="color:#d4a843; margin-bottom:10px;">Résultat</h2>
+    <div class="${cls}" style="font-size:1.8rem; font-weight:700; margin-bottom:14px;">${score}/${total}</div>
+    <div id="recap-list">${itemsHtml}</div>
+    <button class="main-btn" style="margin-top:16px;" onclick="restartQuiz()">Recommencer</button>
+  `;
+}
+
+function restartQuiz() {
+  document.getElementById('recap-screen').style.display = 'none';
+  document.getElementById('start-screen').style.display = 'block';
+}
+</script>
+</body>
+</html>
