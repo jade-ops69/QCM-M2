@@ -1,0 +1,354 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="apple-mobile-web-app-title" content="QCM FDPE">
+<link rel="apple-touch-icon" href="data:image/png;base64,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">
+<title>QCM Fondements du droit public européen</title>
+<style>
+  * { box-sizing: border-box; margin: 0; padding: 0; -webkit-tap-highlight-color: transparent; }
+  html, body {
+    background: #1a1612;
+    color: #f5f0e8;
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+    min-height: 100vh;
+  }
+  #app { max-width: 640px; margin: 0 auto; padding: 16px; padding-bottom: 100px; }
+  h1 {
+    font-size: 1.3rem;
+    color: #d4a843;
+    text-align: center;
+    margin-bottom: 4px;
+    font-weight: 700;
+  }
+  .subtitle { text-align: center; color: #b8a888; font-size: 0.85rem; margin-bottom: 18px; }
+  .card {
+    background: #241f19;
+    border: 1px solid #b8860b;
+    border-radius: 14px;
+    padding: 18px;
+    margin-bottom: 16px;
+  }
+  select, button.main-btn {
+    width: 100%;
+    padding: 14px;
+    border-radius: 10px;
+    border: 1px solid #b8860b;
+    background: #241f19;
+    color: #f5f0e8;
+    font-size: 1rem;
+    margin-bottom: 12px;
+  }
+  button.main-btn {
+    background: #b8860b;
+    color: #1a1612;
+    font-weight: 700;
+    border: none;
+    cursor: pointer;
+  }
+  button.main-btn:active { opacity: 0.8; }
+  button.main-btn:disabled { opacity: 0.4; }
+  #score-bar {
+    position: sticky;
+    top: 0;
+    z-index: 10;
+    background: #1a1612ee;
+    backdrop-filter: blur(6px);
+    padding: 10px 16px;
+    border-bottom: 1px solid #b8860b;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    font-size: 0.9rem;
+  }
+  #score-bar.hidden { display: none; }
+  .progress-track {
+    flex: 1;
+    height: 6px;
+    background: #3a3028;
+    border-radius: 3px;
+    margin: 0 12px;
+    overflow: hidden;
+  }
+  .progress-fill { height: 100%; background: #d4a843; transition: width 0.3s; }
+  .q-meta {
+    font-size: 0.75rem;
+    color: #b8a888;
+    margin-bottom: 8px;
+    display: flex;
+    gap: 8px;
+    flex-wrap: wrap;
+  }
+  .badge {
+    display: inline-block;
+    padding: 2px 8px;
+    border-radius: 6px;
+    font-size: 0.7rem;
+    font-weight: 600;
+  }
+  .badge-facile { background: #2d4a2d; color: #9ed49e; }
+  .badge-moyen { background: #4a3c1a; color: #e0c878; }
+  .badge-difficile { background: #4a1f1f; color: #e09e9e; }
+  .badge-piege { background: #5a2a0a; color: #f0b870; }
+  .q-text { font-size: 1.05rem; margin-bottom: 14px; line-height: 1.4; }
+  .option {
+    display: block;
+    width: 100%;
+    text-align: left;
+    padding: 12px 14px;
+    margin-bottom: 8px;
+    border-radius: 10px;
+    border: 1px solid #4a3c2a;
+    background: #2a241c;
+    color: #f5f0e8;
+    font-size: 0.95rem;
+    cursor: pointer;
+  }
+  .option.selected { border-color: #d4a843; background: #352c1f; }
+  .option-letter { font-weight: 700; color: #d4a843; margin-right: 8px; }
+  .explication {
+    margin-top: 14px;
+    padding: 12px;
+    border-radius: 10px;
+    background: #20231e;
+    border: 1px solid #3a4a35;
+    font-size: 0.9rem;
+    line-height: 1.5;
+  }
+  .explication.wrong { background: #231d1d; border-color: #4a3030; }
+  #recap-list { margin-top: 10px; }
+  .recap-item {
+    padding: 10px;
+    border-bottom: 1px solid #3a3028;
+    font-size: 0.85rem;
+    display: flex;
+    justify-content: space-between;
+  }
+  .score-great { color: #9ed49e; }
+  .score-ok { color: #e0c878; }
+  .score-low { color: #e09e9e; }
+  footer { text-align: center; color: #6a5d4e; font-size: 0.75rem; margin-top: 24px; }
+</style>
+</head>
+<body>
+<div id="score-bar" class="hidden">
+  <span id="score-current">0/0</span>
+  <div class="progress-track"><div class="progress-fill" id="progress-fill" style="width:0%"></div></div>
+  <span id="score-pct">0%</span>
+</div>
+<div id="app">
+  <h1>QCM — Fondements du droit public européen</h1>
+  <div class="subtitle">M2 Droit Civil — S9 — 30 questions</div>
+
+  <div id="start-screen" class="card">
+    <label for="chapitre-select" style="display:block; margin-bottom:8px; color:#d4a843; font-size:0.9rem;">Filtrer par chapitre (optionnel)</label>
+    <select id="chapitre-select">
+      <option value="">Tous les chapitres</option>
+                <option value="Le sacre et la théologie politique carolingienne">Le sacre et la théologie politique carolingienne</option>
+                <option value="Clovis et la fondation mérovingienne">Clovis et la fondation mérovingienne</option>
+                <option value="La fin de l'Empire romain d'Occident et les compilations juridiques">La fin de l'Empire romain d'Occident et les compilations juridiques</option>
+                <option value="La justice franque : Mallus, rachimbourgs, ordalies">La justice franque : Mallus, rachimbourgs, ordalies</option>
+                <option value="Le Principat et le Dominat">Le Principat et le Dominat</option>
+                <option value="L'échec carolingien, le traité de Verdun et la crise de l'an mil">L'échec carolingien, le traité de Verdun et la crise de l'an mil</option>
+                <option value="Introduction, méthode et origines du phénomène impérial">Introduction, méthode et origines du phénomène impérial</option>
+                <option value="Charlemagne : conquêtes et renaissance carolingienne">Charlemagne : conquêtes et renaissance carolingienne</option>
+                <option value="L'imperium romain : sources et effets (de la royauté à la res publica)">L'imperium romain : sources et effets (de la royauté à la res publica)</option>
+                <option value="De l'Empire à l'État moderne : la querelle des titulatures">De l'Empire à l'État moderne : la querelle des titulatures</option>
+    </select>
+    <button class="main-btn" onclick="startQuiz()">Démarrer le QCM</button>
+  </div>
+
+  <div id="quiz-screen" style="display:none;"></div>
+  <div id="recap-screen" style="display:none;" class="card"></div>
+
+  <footer>QCM de révision — usage personnel</footer>
+</div>
+
+<script>
+const ALL_QUESTIONS = [{"num": 1, "id": "FDPE-046", "groupe": "Le sacre et la théologie politique carolingienne", "difficulte": "difficile", "type": "QCU", "question": "Comment la théorie de la « personne géminée » (ou des deux corps du roi) progresse-t-elle vers l'idée moderne d'État ?", "options": {"C": "Elle distingue la personne mortelle du roi d'une dignité permanente qui lui survit, préfigurant l'idée d'une couronne et d'un État distincts du souverain", "A": "Elle affirme que le roi possède littéralement deux corps physiques distincts dans la réalité biologique", "B": "Elle nie toute distinction entre la personne du roi et sa fonction, les deux étant parfaitement confondues", "D": "Elle ne concerne que la succession au trône et n'a aucun lien avec la notion d'État"}, "reponse": "C", "explication": "La théorie de la personne géminée distingue le corps naturel et mortel du roi d'un corps politique ou d'une dignité qui, elle, ne meurt pas : cette distinction entre la personne et la fonction est une étape théorique importante vers l'idée moderne d'une couronne, puis d'un État, distincts du souverain qui l'incarne provisoirement.", "piege": false}, {"num": 2, "id": "FDPE-035", "groupe": "Clovis et la fondation mérovingienne", "difficulte": "difficile", "type": "QCU", "question": "Selon Adalbéron de Laon, comment la société féodale est-elle organisée, et qu'est-ce que cela implique pour l'existence de l'État ?", "options": {"C": "Une société d'ordres (ceux qui prient, ceux qui combattent, ceux qui travaillent), où le pouvoir se morcelle localement, rendant difficile l'existence d'un État unifié", "A": "Une société centralisée autour d'un État fort et unique, comparable à l'Empire romain tardif", "B": "Une société organisée exclusivement autour du commerce et des marchands", "D": "Une société parfaitement égalitaire, sans aucune distinction de rang ni de fonction"}, "reponse": "C", "explication": "Adalbéron de Laon décrit une société d'ordres (oratores, bellatores, laboratores). Avec la féodalité, le pouvoir se morcelle localement entre seigneurs, ce qui contribue à la disparition, dans les faits, d'un État unifié et centralisé comparable au modèle impérial romain.", "piege": false}, {"num": 3, "id": "FDPE-020", "groupe": "La fin de l'Empire romain d'Occident et les compilations juridiques", "difficulte": "facile", "type": "QCU", "question": "À quelle date l'Empire romain d'Occident s'effondre-t-il officiellement, et quel événement le symbolise ?", "options": {"C": "476, lorsque le roi barbare Odoacre dépose le dernier empereur d'Occident, Romulus Augustule", "A": "212, avec l'édit de Caracalla accordant la citoyenneté à tous les hommes libres", "B": "800, avec le couronnement de Charlemagne comme empereur d'Occident", "D": "1453, avec la prise de Constantinople par les Ottomans"}, "reponse": "C", "explication": "L'Empire romain d'Occident s'effondre en 476, lorsque le chef barbare Odoacre dépose le dernier empereur, le jeune Romulus Augustule. L'Empire d'Orient (byzantin), lui, continue d'exister bien après cette date.", "piege": false}, {"num": 4, "id": "FDPE-030", "groupe": "Clovis et la fondation mérovingienne", "difficulte": "facile", "type": "QCU", "question": "D'où vient le nom de la dynastie « mérovingienne » ?", "options": {"C": "De Mérovée, ancêtre légendaire de Clovis, qui donne son nom à la dynastie bien qu'il ne soit pas lui-même roi au sens plein", "A": "D'un mot grec signifiant « ceux qui viennent de la mer »", "B": "Du titre latin « merovingus » porté par tous les empereurs romains d'Occident", "D": "Du nom de la ville de Soissons, capitale du royaume franc"}, "reponse": "C", "explication": "La dynastie tire son nom de Mérovée, figure semi-légendaire présentée comme l'ancêtre de Clovis, qui lui donne le nom de « mérovingienne », même si le véritable fondateur politique de la dynastie est Clovis lui-même.", "piege": false}, {"num": 5, "id": "FDPE-031", "groupe": "Clovis et la fondation mérovingienne", "difficulte": "moyen", "type": "QCU", "question": "Quelle est la portée politique de la victoire de Clovis contre Syagrius ?", "options": {"B": "Elle marque la rupture avec le dernier représentant de l'autorité romaine en Gaule, ouvrant la voie à l'installation durable du pouvoir franc sur le territoire", "A": "Elle permet à Clovis de devenir directement empereur romain d'Occident", "C": "Elle se solde par une défaite de Clovis et le maintien de l'autorité romaine en Gaule", "D": "Elle concerne exclusivement un conflit religieux entre ariens et catholiques"}, "reponse": "B", "explication": "En battant Syagrius, dernier représentant de l'autorité romaine en Gaule du Nord, Clovis rompt avec les restes de l'administration romaine et ouvre la voie à l'affirmation durable du pouvoir franc sur le territoire.", "piege": false}, {"num": 6, "id": "FDPE-043", "groupe": "La justice franque : Mallus, rachimbourgs, ordalies", "difficulte": "moyen", "type": "QCU", "question": "Quel était l'objectif de Charlemagne en instituant les missi dominici ?", "options": {"D": "Rationaliser et recentraliser la justice, en envoyant des inspecteurs itinérants veiller à ce que les affaires mal jugées soient portées devant la justice impériale", "A": "Organiser exclusivement le recensement de la population de l'empire", "B": "Créer un nouvel impôt destiné à financer les guerres contre les Saxons", "C": "Remplacer intégralement et définitivement toutes les justices locales existantes par une juridiction unique"}, "reponse": "D", "explication": "Les missi dominici (« envoyés du maître »), un clerc et un laïc, sont envoyés par Charlemagne pour investiguer et veiller à ce que les causes mal jugées localement soient portées à la justice de l'empereur, dans un objectif de rationalisation et de recentralisation de la justice.", "piege": false}, {"num": 7, "id": "FDPE-012", "groupe": "Le Principat et le Dominat", "difficulte": "facile", "type": "QCU", "question": "Une confusion fréquente consiste à croire que Jules César a été empereur. Qu'en est-il réellement, selon le cours ?", "options": {"C": "César n'a jamais été empereur : la magistrature impériale n'existait pas encore de son vivant, il a agi dans le cadre de la République (dictature, consulat)", "A": "César a été le tout premier empereur romain, avant même Auguste", "B": "César a partagé le titre d'empereur avec le Sénat de façon collégiale", "D": "César a refusé le titre d'empereur par pure modestie personnelle"}, "reponse": "C", "explication": "César n'a JAMAIS été empereur : il a vécu et agi entièrement dans le cadre de la République et la magistrature impériale n'existait pas encore. Il incarne cependant, par sa concentration croissante de pouvoirs, la mutation qui ouvre la voie à l'Empire, sans en être lui-même le titulaire.", "piege": true}, {"num": 8, "id": "FDPE-062", "groupe": "L'échec carolingien, le traité de Verdun et la crise de l'an mil", "difficulte": "difficile", "type": "QCU", "question": "Qu'établit l'Ordinatio imperii de 817, et pourquoi échoue-t-elle finalement ?", "options": {"C": "Elle attribue la titulature impériale à l'aîné (Lothaire) ; elle échoue car la naissance tardive de Charles le Chauve oblige à refaire le partage et les fils se révoltent", "A": "Elle partage l'empire à parts rigoureusement égales entre tous les fils de Louis le Pieux, sans aucune prééminence pour l'aîné", "B": "Elle est un succès complet, appliquée sans contestation jusqu'au traité de Verdun", "D": "Elle concerne exclusivement la succession religieuse, sans aucun enjeu territorial"}, "reponse": "C", "explication": "L'Ordinatio imperii de 817 concilie tradition du partage et unité de l'Empire : Lothaire, l'aîné, reçoit la titulature impériale avec prééminence, les cadets des royaumes secondaires. Mais la naissance de Charles le Chauve en 823 oblige à refaire le partage, et les fils aînés se révoltent dès 830, menant à l'échec du système.", "piege": false}, {"num": 9, "id": "FDPE-044", "groupe": "Le sacre et la théologie politique carolingienne", "difficulte": "moyen", "type": "QCU", "question": "Qui sont les Pippinides, et quel est l'événement charnière de leur accession au trône en 751 ?", "options": {"D": "La famille de Charles Martel et Pépin le Bref, maires du palais qui finissent par déposer le dernier roi mérovingien et se faire eux-mêmes couronner roi en 751", "A": "Une dynastie rivale des Carolingiens qui n'a jamais accédé au pouvoir", "B": "Les descendants directs de Clovis qui règnent sans interruption jusqu'en 987", "C": "Une famille de marchands byzantins installés en Gaule au 6e siècle"}, "reponse": "D", "explication": "Les Pippinides (Charles Martel, puis Pépin le Bref) occupent d'abord la fonction de maire du palais sous les derniers rois mérovingiens, avant que Pépin le Bref ne se fasse couronner roi en 751, mettant fin à la dynastie mérovingienne et fondant la dynastie carolingienne.", "piege": false}, {"num": 10, "id": "FDPE-005", "groupe": "Introduction, méthode et origines du phénomène impérial", "difficulte": "moyen", "type": "QCU", "question": "Pourquoi les civilisations sumériennes et babyloniennes, malgré le Code d'Hammourabi, n'ont-elles pas inventé le droit au sens du Jus ?", "options": {"A": "Elles ne distinguaient pas le droit du reste de la vie sociale, même si elles pratiquaient déjà un rapport à la normativité (interdits, règles)", "B": "Elles ignoraient totalement toute forme de règle ou d'interdit social", "C": "Elles considéraient le droit comme une invention exclusivement religieuse sans aucune portée sociale", "D": "Elles avaient codifié le droit avant les Romains et n'avaient donc rien à en retirer"}, "reponse": "A", "explication": "Ces civilisations pratiquaient le droit sans le savoir, comme M. Jourdain faisait de la prose : elles organisaient la vie sociale par un rapport à la normativité, mais sans ériger le droit en discipline distincte. Ce sont les Romains qui ont créé le droit comme discipline particulière de l'esprit.", "piege": true}, {"num": 11, "id": "FDPE-055", "groupe": "Charlemagne : conquêtes et renaissance carolingienne", "difficulte": "difficile", "type": "QCU", "question": "En quoi la renaissance législative carolingienne reste-t-elle, malgré ses progrès, marquée par une continuité avec l'esprit mérovingien ?", "options": {"C": "Si les capitulaires sont plus nombreux et mieux « ficelés », l'esprit de la loi reste conservatoire : on légifère souvent pour rappeler ce qui existe déjà", "A": "Aucune continuité n'existe : la rupture avec l'esprit mérovingien est totale et immédiate", "B": "Les capitulaires suppriment immédiatement et totalement le pluralisme juridique mérovingien", "D": "Les capitulaires sont en réalité moins nombreux que les lois mérovingiennes"}, "reponse": "C", "explication": "La renaissance législative carolingienne est à la fois quantitative (plus de lois) et qualitative (des lois mieux construites), mais l'esprit de la loi demeure en grande partie conservatoire, comme chez les Mérovingiens : on légifère souvent pour rappeler ce qui est déjà là plutôt que pour innover.", "piege": true}, {"num": 12, "id": "FDPE-050", "groupe": "Le sacre et la théologie politique carolingienne", "difficulte": "moyen", "type": "QCU", "question": "Pourquoi le cours insiste-t-il sur la nécessité d'un « art d'État » (l'art mosan) accompagnant la renovatio imperii de Charlemagne ?", "options": {"B": "Dans une société où l'on ne lit ni n'écrit, les mots seuls ne suffisent pas à faire comprendre une idée abstraite comme l'Empire : il faut des objets et des images", "A": "Parce que l'art mosan était en réalité une obligation imposée par le pape Léon III", "C": "Parce que l'écriture était strictement interdite dans l'ensemble de l'empire carolingien", "D": "Parce que Charlemagne souhaitait uniquement décorer son palais sans aucune portée politique"}, "reponse": "B", "explication": "Dans une société de l'oralité où l'individu ne lit ni n'écrit et où la culture individuelle par le savoir n'existe guère, les mots seuls ne suffisent pas à faire comprendre une notion abstraite comme l'Empire : il faut donc des objets, des monuments, des images — d'où le développement d'un art d'État.", "piege": false}, {"num": 13, "id": "FDPE-021", "groupe": "La fin de l'Empire romain d'Occident et les compilations juridiques", "difficulte": "moyen", "type": "QCU", "question": "Qu'est-ce que le « droit vulgaire » qui se développe après la chute de l'Empire d'Occident ?", "options": {"A": "Une forme simplifiée et dégradée du droit romain classique, adaptée aux royaumes barbares qui n'ont plus les moyens intellectuels de maîtriser toute sa complexité", "B": "Une codification officielle décidée par l'empereur byzantin pour l'Occident", "C": "Le nom donné au droit romain classique encore parfaitement appliqué sans aucune évolution", "D": "Un droit exclusivement religieux imposé par l'Église après 476"}, "reponse": "A", "explication": "Avec la chute de l'Empire d'Occident, le droit romain savant devient trop complexe à maîtriser pour les royaumes barbares : il se simplifie et se dégrade en un « droit vulgaire », plus accessible mais appauvri par rapport à la richesse du droit romain classique.", "piege": false}, {"num": 14, "id": "FDPE-063", "groupe": "L'échec carolingien, le traité de Verdun et la crise de l'an mil", "difficulte": "moyen", "type": "QCU", "question": "Que décide le traité de Verdun de 843 ?", "options": {"B": "Il partage l'empire en 3 royaumes égaux entre les fils de Louis le Pieux, Lothaire conservant un titre impérial désormais honorifique", "A": "Il réunifie définitivement l'ensemble de l'empire carolingien sous l'autorité unique de Charles le Chauve", "C": "Il met fin à la dynastie carolingienne au profit des Robertiens", "D": "Il instaure le Saint-Empire romain germanique sur les ruines de l'empire carolingien"}, "reponse": "B", "explication": "Le traité de Verdun (843) partage l'empire en 3 royaumes égaux entre les fils de Louis le Pieux : Charles le Chauve reçoit la Francie occidentale, Louis le Germanique la Francie orientale, et Lothaire la Francie médiane, tout en conservant un titre impérial désormais vidé de sa prééminence.", "piege": false}, {"num": 15, "id": "FDPE-024", "groupe": "La fin de l'Empire romain d'Occident et les compilations juridiques", "difficulte": "difficile", "type": "QCU", "question": "Que recouvre le Corpus iuris civilis élaboré sous Justinien, et quel est son rôle historique ultérieur ?", "options": {"B": "Il regroupe le Code, le Digeste, les Institutes et les Novelles, et servira de base à la renaissance du droit romain au 12e siècle en Occident", "A": "Il s'agit d'un texte uniquement religieux, sans portée juridique", "C": "Il ne concerne que le droit pénal byzantin et n'a eu aucune influence en Occident", "D": "Il a été rédigé par Charlemagne pour unifier le droit de son empire"}, "reponse": "B", "explication": "Le Corpus iuris civilis (Code, Digeste, Institutes, Novelles) est la grande compilation du droit romain réalisée sous l'empereur byzantin Justinien au 6e siècle. Redécouvert en Occident, il nourrira la renaissance du droit romain au 12e siècle dans les universités (Bologne notamment).", "piege": false}, {"num": 16, "id": "FDPE-054", "groupe": "Charlemagne : conquêtes et renaissance carolingienne", "difficulte": "facile", "type": "QCU", "question": "Que sont les capitulaires, textes de nature législative sous les Carolingiens ?", "options": {"D": "Des lois divisées en chapitres (capitula en latin), qui rénovent et amendent les lois personnelles existantes sans les remplacer", "A": "Des registres fiscaux recensant l'ensemble des impôts dus par chaque comté", "B": "Des lois qui abolissent totalement et immédiatement le pluralisme juridique hérité des Mérovingiens", "C": "Des traités militaires exclusivement consacrés aux campagnes contre les Saxons"}, "reponse": "D", "explication": "Les capitulaires sont des lois médiévales divisées en chapitres (capitula). Ils viennent rénover, amender et moderniser les lois personnelles existantes (loi salique, loi Gombette, etc.) sans les remplacer : le pluralisme juridique continue, simplement rénové.", "piege": false}, {"num": 17, "id": "FDPE-033", "groupe": "Clovis et la fondation mérovingienne", "difficulte": "moyen", "type": "QCU", "question": "En quelle année Clovis se convertit-il et se fait-il baptiser, et quelle est la portée de cet acte ?", "options": {"A": "498 : il se convertit directement au catholicisme (et non à l'arianisme comme d'autres rois barbares), ce qui lui vaut le soutien de l'épiscopat gallo-romain", "B": "476 : sa conversion coïncide avec la chute de l'Empire romain d'Occident", "C": "800 : sa conversion coïncide avec le couronnement impérial de Charlemagne", "D": "Clovis ne s'est jamais converti et est resté païen toute sa vie"}, "reponse": "A", "explication": "Clovis se convertit et se fait baptiser en 498. À la différence d'autres rois barbares convertis à l'arianisme, il choisit le catholicisme, ce qui lui assure le soutien précieux de l'épiscopat gallo-romain et facilite son intégration politique en Gaule.", "piege": false}, {"num": 18, "id": "FDPE-058", "groupe": "Charlemagne : conquêtes et renaissance carolingienne", "difficulte": "difficile", "type": "QCM", "question": "Parmi les termes doctrinaux employés par Alcuin pour penser la nature du pouvoir de Charlemagne, lesquels sont cités dans le cours ? (2 réponses attendues)", "options": {"A": "Res publica (la chose publique)", "B": "Status imperii (l'État impérial, renvoyant historiquement au Dominat)", "C": "Jus gentium (le droit des gens)", "D": "Habeas corpus"}, "reponse": "AB", "explication": "Dans la doctrine d'Alcuin, le cours relève deux notions pour penser le pouvoir de Charles : res publica, notion transversale et intemporelle de la romanité, et status imperii, qui renvoie historiquement à un moment précis de l'empire, le Dominat.", "piege": true}, {"num": 19, "id": "FDPE-037", "groupe": "Clovis et la fondation mérovingienne", "difficulte": "difficile", "type": "QCU", "question": "En quoi la conception franque de la propriété/possession diffère-t-elle de la conception romaine évoquée en cours ?", "options": {"B": "La conception franque reste liée à la possession effective et à la force du lien communautaire, tandis que la conception romaine développe une notion abstraite de la propriété", "A": "Les Francs ignoraient totalement toute notion de possession ou d'appropriation des biens", "C": "Les deux conceptions sont rigoureusement identiques, sans aucune différence notable", "D": "La conception romaine repose uniquement sur la force, sans aucun fondement juridique"}, "reponse": "B", "explication": "Le droit romain développe une notion abstraite et élaborée de la propriété (droit réel, distinct de la possession matérielle), alors que la conception franque demeure plus concrète, liée à la détention effective et aux rapports de force communautaires.", "piege": false}, {"num": 20, "id": "FDPE-019", "groupe": "Le Principat et le Dominat", "difficulte": "difficile", "type": "QCU", "question": "Quel est l'ordre chronologique correct du phénomène compilatoire évoqué dans le cours ?", "options": {"B": "Codes grégorien et hermogénien (4e s., non officiels), puis Code théodosien (438, premier code officiel), puis compilations justiniennes (6e s.)", "A": "Code théodosien, puis codes grégorien et hermogénien, puis compilations justiniennes", "C": "Tous ces textes ont été rédigés simultanément, en une seule compilation unique", "D": "Compilations justiniennes, puis Code théodosien, puis codes grégorien et hermogénien"}, "reponse": "B", "explication": "Le phénomène compilatoire suit cet ordre : les codes grégorien et hermogénien (4e siècle, initiative privée ou semi-officielle), le Code théodosien (438, première compilation officielle), puis les compilations justiniennes (529/534, Code, Digeste, Institutes, Novelles).", "piege": false}, {"num": 21, "id": "FDPE-041", "groupe": "La justice franque : Mallus, rachimbourgs, ordalies", "difficulte": "difficile", "type": "QCU", "question": "Qu'est-ce que le tribunal du palais sous les Mérovingiens, et en quoi se distingue-t-il du mallus local ?", "options": {"A": "C'est une juridiction qui se tient directement auprès du roi, pour les affaires les plus importantes, alors que le mallus traite les litiges de proximité", "B": "C'est un synonyme strictement équivalent du mallus, sans aucune différence de compétence", "C": "C'est une institution qui n'existe que sous les Carolingiens, pas sous les Mérovingiens", "D": "C'est une juridiction exclusivement religieuse, compétente seulement pour les clercs"}, "reponse": "A", "explication": "Le tribunal du palais se tient dans l'entourage direct du roi et traite les affaires jugées les plus importantes, alors que le mallus local, animé par les rachimbourgs, gère la justice de proximité pour les litiges courants.", "piege": false}, {"num": 22, "id": "FDPE-059", "groupe": "Charlemagne : conquêtes et renaissance carolingienne", "difficulte": "moyen", "type": "QCU", "question": "Sur quelle alliance la légitimité de la dynastie carolingienne repose-t-elle principalement, selon le cours ?", "options": {"A": "L'alliance de l'autel et du trône : réaliser l'idéal chrétien et faire l'unité du peuple chrétien par-delà les différences ethniques", "B": "Une alliance exclusivement militaire avec l'Empire byzantin, sans aucune dimension religieuse", "C": "Une alliance commerciale avec les marchands normands", "D": "Le seul droit du sang, sans aucune légitimation religieuse ou politique supplémentaire"}, "reponse": "A", "explication": "La dynastie carolingienne est marquée par l'alliance de l'autel et du trône : sa légitimité repose sur une mission religieuse, réaliser l'idéal chrétien et faire l'unité du peuple chrétien au-delà des différences ethniques, ce qui pousse Charlemagne et Louis le Pieux à maîtriser la production des normes juridiques.", "piege": false}, {"num": 23, "id": "FDPE-010", "groupe": "L'imperium romain : sources et effets (de la royauté à la res publica)", "difficulte": "difficile", "type": "QCU", "question": "Quelle est la différence entre le modèle de l'intégration et celui de l'assimilation dans l'expansion romaine ?", "options": {"D": "L'intégration permet à l'étranger de conserver des particularités et une part de son droit, alors que l'assimilation impose de devenir semblable sous un droit uniforme", "A": "L'assimilation est le seul modèle appliqué par Rome, du début à la fin de son histoire", "B": "L'intégration consiste à détruire systématiquement les institutions des peuples vaincus", "C": "Les deux modèles sont rigoureusement identiques et interchangeables dans le cours"}, "reponse": "D", "explication": "Le modèle de l'intégration permet à une personne étrangère d'être intégrée tout en conservant certaines particularités et une part de son propre droit (pluralisme juridique, personnalité des lois), tandis que l'assimilation implique de devenir semblable aux autres, sous un droit uniformément imposé.", "piege": false}, {"num": 24, "id": "FDPE-004", "groupe": "Introduction, méthode et origines du phénomène impérial", "difficulte": "difficile", "type": "QCU", "question": "En quoi l'hégémonie grecque (par exemple celle d'Athènes) se distingue-t-elle du modèle vertical des monarchies orientales ?", "options": {"B": "Elle renvoie à un rapport d'influence et de direction fonctionnant en réseau (les ligues de cités), plutôt qu'à un rapport statique et vertical de domination pure", "A": "Elle a toujours été qualifiée d'« empire athénien » par les historiens grecs eux-mêmes", "C": "Elle repose exclusivement sur la force militaire, sans aucune forme d'influence diplomatique", "D": "Elle ignore totalement la notion de puissance, à la différence des monarchies orientales"}, "reponse": "B", "explication": "L'étymologie du mot (« hēgemôn » = celui qui guide) désigne un mouvement dynamique. La « suprématie » évoque un rapport statique et vertical ; l'hégémonie renvoie davantage à l'influence et au réseau (ligue de Délos, ligue du Péloponnèse) qu'à la domination verticale des monarchies orientales.", "piege": false}, {"num": 25, "id": "FDPE-007", "groupe": "L'imperium romain : sources et effets (de la royauté à la res publica)", "difficulte": "moyen", "type": "QCU", "question": "Que s'est-il passé lors de la sécession de la Plèbe au milieu du -5e siècle, et quelle en fut la conséquence juridique majeure ?", "options": {"C": "La pression économique de la Plèbe a abouti à la reconnaissance du principe de légalité, concrétisé par la loi des XII Tables", "A": "Les patriciens ont volontairement codifié le droit sans aucune pression extérieure", "B": "La Plèbe a immédiatement obtenu l'égalité politique complète avec l'aristocratie patricienne", "D": "La royauté a été rétablie à la demande de la Plèbe elle-même"}, "reponse": "C", "explication": "Ceux qui ne possédaient pas de terres ont cessé de cultiver, exerçant une pression économique sur l'aristocratie ; cela a abouti à la reconnaissance du principe de légalité, concrétisé par la loi des XII Tables, gravant sur 12 tables le droit civil jusque-là oral et coutumier.", "piege": false}, {"num": 26, "id": "FDPE-032", "groupe": "Clovis et la fondation mérovingienne", "difficulte": "moyen", "type": "QCU", "question": "Que symbolise l'épisode du vase de Soissons dans la geste de Clovis ?", "options": {"D": "L'affirmation progressive de l'autorité personnelle de Clovis sur ses propres guerriers, au-delà des règles coutumières du partage du butin", "A": "Le premier acte de conversion officielle de Clovis au catholicisme", "B": "La fondation officielle de la ville de Reims", "C": "La signature d'un traité de paix entre Francs et Wisigoths"}, "reponse": "D", "explication": "Dans l'épisode du vase de Soissons, Clovis impose son autorité personnelle face à un guerrier qui refuse de lui céder sa part du butin au nom de la coutume égalitaire du partage : l'épisode illustre la construction progressive d'un pouvoir royal qui s'affranchit des logiques purement coutumières.", "piege": false}, {"num": 27, "id": "FDPE-034", "groupe": "Clovis et la fondation mérovingienne", "difficulte": "difficile", "type": "QCU", "question": "Que signifient les codicilles consulaires reçus par Clovis de l'empereur byzantin Anastase Ier en 508, avec le titre de « consul et Auguste » ?", "options": {"A": "Une reconnaissance et une légitimation du pouvoir de Clovis par l'autorité romaine survivante (l'Empire byzantin), l'insérant dans une filiation romaine", "B": "Un simple acte religieux sans aucune portée politique ou symbolique", "C": "La cession officielle et définitive du titre d'empereur d'Occident à Clovis par Byzance", "D": "Une déclaration de guerre de Byzance contre le royaume franc"}, "reponse": "A", "explication": "En recevant de l'empereur byzantin Anastase Ier des codicilles consulaires avec le titre de « consul et Auguste » en 508, Clovis voit son pouvoir reconnu et légitimé dans une filiation romaine, bien qu'il ne devienne pas empereur lui-même : c'est un jeu subtil de légitimation réciproque.", "piege": false}, {"num": 28, "id": "FDPE-015", "groupe": "Le Principat et le Dominat", "difficulte": "moyen", "type": "QCU", "question": "En quoi le mot dominus, utilisé sous le Dominat, diffère-t-il du mot princeps utilisé sous le Principat ?", "options": {"A": "Dominus signifie sans ambiguïté « le maître », alors que princeps cachait la monarchie derrière l'idée du « premier des citoyens »", "B": "Princeps signifie « le maître » et dominus signifie « le premier des citoyens »", "C": "Les deux mots désignent exactement la même réalité institutionnelle, sans aucune différence de sens", "D": "Dominus est un titre purement religieux sans aucune portée politique"}, "reponse": "A", "explication": "Le terme dominus est sans ambiguïté, contrairement à princeps qui cachait la monarchie : l'empereur n'est plus un « premier des citoyens » composant avec les institutions républicaines, mais un maître, dont la personne devient sacrée.", "piege": false}, {"num": 29, "id": "FDPE-011", "groupe": "Le Principat et le Dominat", "difficulte": "moyen", "type": "QCU", "question": "Comment se fait le passage de la République romaine à l'Empire, selon le cours ?", "options": {"D": "De manière progressive et habile, par l'émergence durable d'une nouvelle magistrature, celle de princeps, sans déclaration officielle ni rupture brutale", "A": "Par une proclamation officielle solennelle de César se faisant couronner empereur", "B": "Par une rupture brutale immédiatement après l'assassinat de César", "C": "Par un vote populaire massif abolissant formellement les institutions républicaines"}, "reponse": "D", "explication": "Rome ne s'est jamais officiellement proclamée « empire » : le passage se fait progressivement, par l'émergence de la magistrature de princeps (« le premier ») qu'Octave inaugure en prenant le nom d'Auguste, tout en conservant les apparences des institutions républicaines.", "piege": false}, {"num": 30, "id": "FDPE-029", "groupe": "De l'Empire à l'État moderne : la querelle des titulatures", "difficulte": "moyen", "type": "QCU", "question": "Quand et comment le Saint-Empire romain germanique disparaît-il, et que se passe-t-il parallèlement à l'Est ?", "options": {"D": "Il disparaît en 1804/1806 avec l'Autriche, tandis qu'à l'Est, l'Empire byzantin puis ottoman assure une forme de continuité de l'idée impériale", "A": "Il n'a jamais véritablement existé, le titre étant resté purement théorique dès sa création", "B": "Il disparaît en 476, en même temps que l'Empire romain d'Occident", "C": "Il disparaît en 843 avec le traité de Verdun"}, "reponse": "D", "explication": "Le Saint-Empire romain germanique disparaît au début du 19e siècle (1804-1806, autour de l'Autriche napoléonienne), alors qu'à l'Est, l'Empire byzantin, puis l'Empire ottoman après 1453, assurent une forme de continuité historique et symbolique de l'idée d'empire.", "piege": false}];
+
+let activeQuestions = [];
+let currentIndex = 0;
+let userAnswers = [];
+let score = 0;
+
+function escapeHtml(str) {
+  const div = document.createElement('div');
+  div.textContent = str;
+  return div.innerHTML;
+}
+
+function startQuiz() {
+  const chapitre = document.getElementById('chapitre-select').value;
+  activeQuestions = chapitre
+    ? ALL_QUESTIONS.filter(q => q.groupe === chapitre)
+    : ALL_QUESTIONS.slice();
+  currentIndex = 0;
+  userAnswers = new Array(activeQuestions.length).fill(null);
+  score = 0;
+  document.getElementById('start-screen').style.display = 'none';
+  document.getElementById('recap-screen').style.display = 'none';
+  document.getElementById('quiz-screen').style.display = 'block';
+  document.getElementById('score-bar').classList.remove('hidden');
+  renderQuestion();
+}
+
+function getSelectedLetters(qi) {
+  return userAnswers[qi] || [];
+}
+
+function selectOption(qi, letter) {
+  const q = activeQuestions[qi];
+  if (userAnswers[qi] && userAnswers[qi].validated) return;
+  let sel = userAnswers[qi] && userAnswers[qi].letters ? userAnswers[qi].letters.slice() : [];
+  if (q.type === 'QCU') {
+    sel = [letter];
+  } else {
+    const idx = sel.indexOf(letter);
+    if (idx >= 0) sel.splice(idx, 1);
+    else sel.push(letter);
+  }
+  userAnswers[qi] = { letters: sel, validated: false };
+  renderQuestion();
+}
+
+function validateAnswer(qi) {
+  const cur = userAnswers[qi];
+  if (!cur || !cur.letters || cur.letters.length === 0) return;
+  cur.validated = true;
+  const q = activeQuestions[qi];
+  const correctLetters = q.reponse.split('');
+  const selLetters = cur.letters.slice().sort();
+  const isCorrect = JSON.stringify(selLetters) === JSON.stringify(correctLetters.slice().sort());
+  cur.correct = isCorrect;
+  if (isCorrect) score++;
+  updateScoreBar();
+  renderQuestion();
+}
+
+function applyCard(qi, q, selected) {
+  const container = document.getElementById('options-' + qi);
+  if (!container) return;
+  const cur = userAnswers[qi];
+  const validated = cur && cur.validated;
+  const correctLetters = q.reponse.split('');
+  Array.from(container.children).forEach(btn => {
+    const letter = btn.dataset.letter;
+    btn.style.removeProperty('background');
+    btn.style.removeProperty('border-color');
+    if (validated) {
+      if (correctLetters.includes(letter)) {
+        btn.style.setProperty('background', '#2d4a2d', 'important');
+        btn.style.setProperty('border-color', '#6ec96e', 'important');
+      } else if (selected.includes(letter)) {
+        btn.style.setProperty('background', '#4a1f1f', 'important');
+        btn.style.setProperty('border-color', '#e06e6e', 'important');
+      }
+    } else if (selected.includes(letter)) {
+      btn.classList.add('selected');
+    } else {
+      btn.classList.remove('selected');
+    }
+  });
+}
+
+function renderExplication(qi) {
+  const q = activeQuestions[qi];
+  const cur = userAnswers[qi];
+  if (!cur || !cur.validated) return '';
+  const cls = cur.correct ? '' : 'wrong';
+  const verdict = cur.correct ? '✅ Bonne réponse !' : '❌ Pas tout à fait.';
+  return `<div class="explication ${cls}"><strong>${verdict}</strong><br>${escapeHtml(q.explication)}</div>`;
+}
+
+function renderQuestion() {
+  const qi = currentIndex;
+  const q = activeQuestions[qi];
+  const container = document.getElementById('quiz-screen');
+  const cur = userAnswers[qi] || { letters: [] };
+  const selected = cur.letters || [];
+  const validated = cur.validated;
+
+  const badges = [
+    `<span class="badge badge-${q.difficulte}">${q.difficulte}</span>`,
+    q.type === 'QCM' ? '<span class="badge" style="background:#2a3a4a;color:#9ec0e0;">QCM (plusieurs réponses)</span>' : '',
+    q.piege ? '<span class="badge badge-piege">⚠ piège</span>' : '',
+  ].join(' ');
+
+  let optionsHtml = '';
+  for (const letter of ['A', 'B', 'C', 'D']) {
+    if (!q.options[letter]) continue;
+    optionsHtml += `<button class="option" data-letter="${letter}" onclick="selectOption(${qi}, '${letter}')">
+      <span class="option-letter">${letter}.</span>${escapeHtml(q.options[letter])}
+    </button>`;
+  }
+
+  container.innerHTML = `
+    <div class="card">
+      <div class="q-meta">${badges}<span style="margin-left:auto;">${q.groupe}</span></div>
+      <div class="q-text">Q${qi + 1}/${activeQuestions.length}. ${escapeHtml(q.question)}</div>
+      <div id="options-${qi}">${optionsHtml}</div>
+      ${!validated ? `<button class="main-btn" onclick="validateAnswer(${qi})" ${selected.length === 0 ? 'disabled' : ''}>Valider</button>` : ''}
+      ${renderExplication(qi)}
+      ${validated ? `<button class="main-btn" onclick="nextQuestion()">${qi + 1 === activeQuestions.length ? 'Voir le récapitulatif' : 'Question suivante'}</button>` : ''}
+    </div>
+  `;
+  applyCard(qi, q, selected);
+}
+
+function nextQuestion() {
+  if (currentIndex + 1 >= activeQuestions.length) {
+    showRecap();
+  } else {
+    currentIndex++;
+    renderQuestion();
+  }
+}
+
+function updateScoreBar() {
+  const answered = userAnswers.filter(a => a && a.validated).length;
+  const total = activeQuestions.length;
+  document.getElementById('score-current').textContent = `${score}/${answered}`;
+  const pct = answered > 0 ? Math.round((score / answered) * 100) : 0;
+  document.getElementById('score-pct').textContent = pct + '%';
+  document.getElementById('progress-fill').style.width = (answered / total * 100) + '%';
+}
+
+function scoreClass(correct, total) {
+  const pct = total > 0 ? correct / total : 0;
+  if (pct >= 0.8) return 'score-great';
+  if (pct >= 0.5) return 'score-ok';
+  return 'score-low';
+}
+
+function showRecap() {
+  document.getElementById('quiz-screen').style.display = 'none';
+  document.getElementById('score-bar').classList.add('hidden');
+  const recap = document.getElementById('recap-screen');
+  recap.style.display = 'block';
+  const total = activeQuestions.length;
+  const cls = scoreClass(score, total);
+  let itemsHtml = '';
+  activeQuestions.forEach((q, i) => {
+    const a = userAnswers[i];
+    const ok = a && a.correct;
+    itemsHtml += `<div class="recap-item"><span>${i + 1}. ${escapeHtml(q.question.slice(0, 60))}${q.question.length > 60 ? '…' : ''}</span><span>${ok ? '✅' : '❌'}</span></div>`;
+  });
+  recap.innerHTML = `
+    <h2 style="color:#d4a843; margin-bottom:10px;">Résultat</h2>
+    <div class="${cls}" style="font-size:1.8rem; font-weight:700; margin-bottom:14px;">${score}/${total}</div>
+    <div id="recap-list">${itemsHtml}</div>
+    <button class="main-btn" style="margin-top:16px;" onclick="restartQuiz()">Recommencer</button>
+  `;
+}
+
+function restartQuiz() {
+  document.getElementById('recap-screen').style.display = 'none';
+  document.getElementById('start-screen').style.display = 'block';
+}
+</script>
+</body>
+</html>
