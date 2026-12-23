@@ -1,0 +1,353 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="apple-mobile-web-app-title" content="QCM TA&amp;PJ">
+<link rel="apple-touch-icon" href="data:image/png;base64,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">
+<title>QCM Technique d'argumentation et de persuasion juridique</title>
+<style>
+  * { box-sizing: border-box; margin: 0; padding: 0; -webkit-tap-highlight-color: transparent; }
+  html, body {
+    background: #1a1612;
+    color: #f5f0e8;
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+    min-height: 100vh;
+  }
+  #app { max-width: 640px; margin: 0 auto; padding: 16px; padding-bottom: 100px; }
+  h1 {
+    font-size: 1.3rem;
+    color: #d4a843;
+    text-align: center;
+    margin-bottom: 4px;
+    font-weight: 700;
+  }
+  .subtitle { text-align: center; color: #b8a888; font-size: 0.85rem; margin-bottom: 18px; }
+  .card {
+    background: #241f19;
+    border: 1px solid #b8860b;
+    border-radius: 14px;
+    padding: 18px;
+    margin-bottom: 16px;
+  }
+  select, button.main-btn {
+    width: 100%;
+    padding: 14px;
+    border-radius: 10px;
+    border: 1px solid #b8860b;
+    background: #241f19;
+    color: #f5f0e8;
+    font-size: 1rem;
+    margin-bottom: 12px;
+  }
+  button.main-btn {
+    background: #b8860b;
+    color: #1a1612;
+    font-weight: 700;
+    border: none;
+    cursor: pointer;
+  }
+  button.main-btn:active { opacity: 0.8; }
+  button.main-btn:disabled { opacity: 0.4; }
+  #score-bar {
+    position: sticky;
+    top: 0;
+    z-index: 10;
+    background: #1a1612ee;
+    backdrop-filter: blur(6px);
+    padding: 10px 16px;
+    border-bottom: 1px solid #b8860b;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    font-size: 0.9rem;
+  }
+  #score-bar.hidden { display: none; }
+  .progress-track {
+    flex: 1;
+    height: 6px;
+    background: #3a3028;
+    border-radius: 3px;
+    margin: 0 12px;
+    overflow: hidden;
+  }
+  .progress-fill { height: 100%; background: #d4a843; transition: width 0.3s; }
+  .q-meta {
+    font-size: 0.75rem;
+    color: #b8a888;
+    margin-bottom: 8px;
+    display: flex;
+    gap: 8px;
+    flex-wrap: wrap;
+  }
+  .badge {
+    display: inline-block;
+    padding: 2px 8px;
+    border-radius: 6px;
+    font-size: 0.7rem;
+    font-weight: 600;
+  }
+  .badge-facile { background: #2d4a2d; color: #9ed49e; }
+  .badge-moyen { background: #4a3c1a; color: #e0c878; }
+  .badge-difficile { background: #4a1f1f; color: #e09e9e; }
+  .badge-piege { background: #5a2a0a; color: #f0b870; }
+  .q-text { font-size: 1.05rem; margin-bottom: 14px; line-height: 1.4; }
+  .option {
+    display: block;
+    width: 100%;
+    text-align: left;
+    padding: 12px 14px;
+    margin-bottom: 8px;
+    border-radius: 10px;
+    border: 1px solid #4a3c2a;
+    background: #2a241c;
+    color: #f5f0e8;
+    font-size: 0.95rem;
+    cursor: pointer;
+  }
+  .option.selected { border-color: #d4a843; background: #352c1f; }
+  .option-letter { font-weight: 700; color: #d4a843; margin-right: 8px; }
+  .explication {
+    margin-top: 14px;
+    padding: 12px;
+    border-radius: 10px;
+    background: #20231e;
+    border: 1px solid #3a4a35;
+    font-size: 0.9rem;
+    line-height: 1.5;
+  }
+  .explication.wrong { background: #231d1d; border-color: #4a3030; }
+  #recap-list { margin-top: 10px; }
+  .recap-item {
+    padding: 10px;
+    border-bottom: 1px solid #3a3028;
+    font-size: 0.85rem;
+    display: flex;
+    justify-content: space-between;
+  }
+  .score-great { color: #9ed49e; }
+  .score-ok { color: #e0c878; }
+  .score-low { color: #e09e9e; }
+  footer { text-align: center; color: #6a5d4e; font-size: 0.75rem; margin-top: 24px; }
+</style>
+</head>
+<body>
+<div id="score-bar" class="hidden">
+  <span id="score-current">0/0</span>
+  <div class="progress-track"><div class="progress-fill" id="progress-fill" style="width:0%"></div></div>
+  <span id="score-pct">0%</span>
+</div>
+<div id="app">
+  <h1>QCM — Technique d'argumentation et de persuasion juridique</h1>
+  <div class="subtitle">M2 Droit Civil — S9 — 30 questions</div>
+
+  <div id="start-screen" class="card">
+    <label for="chapitre-select" style="display:block; margin-bottom:8px; color:#d4a843; font-size:0.9rem;">Filtrer par chapitre (optionnel)</label>
+    <select id="chapitre-select">
+      <option value="">Tous les chapitres</option>
+                <option value="La démocratie athénienne : liberté, empire et démagogie">La démocratie athénienne : liberté, empire et démagogie</option>
+                <option value="Dracon, Solon et la tyrannie de Pisistrate">Dracon, Solon et la tyrannie de Pisistrate</option>
+                <option value="L'Héliée : composition, serment et compétences">L'Héliée : composition, serment et compétences</option>
+                <option value="Le discours rhétorique : genres, preuves et lieux">Le discours rhétorique : genres, preuves et lieux</option>
+                <option value="Prolongements gréco-romains à nos jours">Prolongements gréco-romains à nos jours</option>
+                <option value="Sophistique et naissance de la rhétorique">Sophistique et naissance de la rhétorique</option>
+                <option value="Le procès athénien : procédure et débat judiciaire">Le procès athénien : procédure et débat judiciaire</option>
+                <option value="Les réformes de Clisthène">Les réformes de Clisthène</option>
+                <option value="Dispositio, élocution, action et mémoire">Dispositio, élocution, action et mémoire</option>
+    </select>
+    <button class="main-btn" onclick="startQuiz()">Démarrer le QCM</button>
+  </div>
+
+  <div id="quiz-screen" style="display:none;"></div>
+  <div id="recap-screen" style="display:none;" class="card"></div>
+
+  <footer>QCM de révision — usage personnel</footer>
+</div>
+
+<script>
+const ALL_QUESTIONS = [{"num": 1, "id": "TAPJ-005", "groupe": "La démocratie athénienne : liberté, empire et démagogie", "difficulte": "moyen", "type": "QCU", "question": "Comment se présente l'empire athénien au 5e siècle ?", "options": {"A": "Un empire maritime d'au moins 150 cités qui jurent d'avoir les mêmes amis et les mêmes ennemis qu'Athènes", "B": "Un empire sans aucune présence militaire athénienne dans les cités alliées", "C": "Un empire terrestre limité au Péloponnèse, dirigé conjointement avec Sparte", "D": "Un empire où chaque cité garde sa propre diplomatie et sa propre défense"}, "reponse": "A", "explication": "L'empire athénien s'établit autour de la mer. Athènes prend en main la diplomatie et la défense, et contrôle aussi la justice, la monnaie et la fiscalité. Sparte, elle, est implantée dans le Péloponnèse.", "piege": false}, {"num": 2, "id": "TAPJ-024", "groupe": "Dracon, Solon et la tyrannie de Pisistrate", "difficulte": "facile", "type": "QCU", "question": "Que sont les archontes après la disparition de la royauté vers -683 ?", "options": {"D": "Des magistrats aristocratiques qui dirigent la cité en groupe, à la place d'un roi", "A": "Des généraux élus chaque année par l'armée", "B": "Des juges tirés au sort parmi tout le peuple", "C": "Des prêtres chargés des sacrifices publics"}, "reponse": "D", "explication": "Les archontes représentent un élément royal de type aristocratique. Ils joueront un rôle prépondérant jusqu'à Clisthène : le pays est aux mains d'aristocrates.", "piege": false}, {"num": 3, "id": "TAPJ-030", "groupe": "L'Héliée : composition, serment et compétences", "difficulte": "moyen", "type": "QCU", "question": "Qu'est-ce qui fait l'héliaste ?", "options": {"B": "Le fait d'avoir prêté serment ; le serment, qui se termine par une imprécation, a une partie politique et une partie judiciaire", "A": "Le fait d'être issu d'une famille d'archontes", "C": "Le fait d'avoir été stratège", "D": "Le fait d'avoir fait des études de droit"}, "reponse": "B", "explication": "Le serment (Démosthène) fait jurer par Zeus, Poséidon et Déméter. L'héliaste appelle sur lui et sa maison l'extermination s'il le viole. La sanction est d'abord religieuse.", "piege": false}, {"num": 4, "id": "TAPJ-053", "groupe": "Le discours rhétorique : genres, preuves et lieux", "difficulte": "moyen", "type": "QCU", "question": "Comment les témoignages sont-ils reçus à Athènes ?", "options": {"B": "Hommes libres sous serment ; esclaves soumis à la torture, avec l'accord du maître et des deux parties", "A": "Tous les témoins sont torturés, sans exception", "C": "Seuls les magistrats peuvent témoigner", "D": "Seuls les esclaves peuvent témoigner, sous serment"}, "reponse": "B", "explication": "Si le propriétaire n'est pas d'accord, l'esclave ne peut pas être torturé. Un homme libre peut être forcé à témoigner, mais pas torturé, sauf sous une tyrannie.", "piege": false}, {"num": 5, "id": "TAPJ-013", "groupe": "Dracon, Solon et la tyrannie de Pisistrate", "difficulte": "moyen", "type": "QCU", "question": "En quoi consiste la révolution juridique de Dracon ?", "options": {"B": "Il met par écrit des lois pénales et passe de la vengeance collective à une responsabilité individuelle dirigée par l'État", "A": "Il abolit toutes les dettes et partage les terres entre les citoyens pauvres", "C": "Il crée l'Héliée et le tirage au sort des jurés", "D": "Il instaure la démocratie directe et l'Ecclésia souveraine"}, "reponse": "B", "explication": "Les « lois draconiennes » sont devenues synonymes de sévérité, mais elles étaient plus douces que ce qui existait. L'individu remplace le lignage et l'État dirige la peine. Il ne désamorce pourtant pas la violence politique.", "piege": false}, {"num": 6, "id": "TAPJ-059", "groupe": "Prolongements gréco-romains à nos jours", "difficulte": "moyen", "type": "QCU", "question": "Comment fonctionne le procès romano-canonique ?", "options": {"C": "Il repose sur les preuves légales : il faut une preuve parfaite, dont l'aveu (obtenu par la torture), sinon on acquitte", "A": "Il repose sur les ordalies", "B": "Il repose uniquement sur le serment des parties", "D": "Il repose sur l'intime conviction des jurés"}, "reponse": "C", "explication": "La Carolina (1532) détaille la théorie des indices et exige l'aveu ou la conviction par 2 témoins. Les défenses sont admises surtout par écrit.", "piege": false}, {"num": 7, "id": "TAPJ-050", "groupe": "Le discours rhétorique : genres, preuves et lieux", "difficulte": "difficile", "type": "QCU", "question": "Que montre le discours de Lysias, Sur le meurtre d'Ératosthène ?", "options": {"C": "Le portrait d'un mari naïf (éthos) écarte l'idée d'un piège ; il invoque une loi remontant à Dracon sur l'amant pris en flagrant délit", "A": "Un accusé qui avoue un meurtre prémédité et demande la peine de mort", "B": "Un accusateur qui réclame l'exil d'un adversaire politique", "D": "Une défense fondée uniquement sur des témoignages d'esclaves"}, "reponse": "C", "explication": "Écrit vers 400 par Lysias et récité par Euphilétos, le discours fait passer le mari pour un « gros bêta » : il faut que les jurés pensent qu'ils auraient réagi de la même façon. Le verdict est inconnu.", "piege": false}, {"num": 8, "id": "TAPJ-045", "groupe": "Sophistique et naissance de la rhétorique", "difficulte": "difficile", "type": "QCU", "question": "Que montre le mythe d'Épiméthée (Protagoras) ?", "options": {"A": "L'homme, laissé nu, reçoit le feu puis le langage qui permet de construire des cités ; la parole permet tout", "B": "L'homme doit renoncer à la technique pour rester libre", "C": "Les animaux dominent les hommes grâce à leurs armes naturelles", "D": "Les dieux punissent les hommes qui parlent trop"}, "reponse": "A", "explication": "Épiméthée fait mal son travail : il distribue les facultés aux animaux et il ne reste rien pour l'homme. La parole ne se cantonne donc pas à l'ordre judiciaire.", "piege": false}, {"num": 9, "id": "TAPJ-047", "groupe": "Le discours rhétorique : genres, preuves et lieux", "difficulte": "facile", "type": "QCU", "question": "Quels sont les trois genres de discours et lequel est le plus fondamental pour les Grecs ?", "options": {"D": "Délibératif, épidictique et judiciaire ; le judiciaire (qui porte sur le passé) est le plus fondamental", "A": "Délibératif, épidictique et judiciaire ; le délibératif est le plus fondamental", "B": "Politique, religieux et judiciaire ; le religieux est le plus fondamental", "C": "Judiciaire, militaire et épidictique ; le militaire est le plus fondamental"}, "reponse": "D", "explication": "Le genre judiciaire porte sur le passé et raisonne par syllogismes à partir de prémisses probables. Le genre épidictique fait l'éloge ou le blâme d'une personne.", "piege": false}, {"num": 10, "id": "TAPJ-060", "groupe": "Prolongements gréco-romains à nos jours", "difficulte": "difficile", "type": "QCU", "question": "Que dit le cours de la défense pénale clandestine sous l'Ancien Régime ?", "options": {"D": "L'ordonnance de 1539 interdit l'avocat à l'accusé, mais les hauts magistrats tolèrent des défenses malgré celle de 1670", "A": "Les parlementaires respectent strictement l'interdiction de l'avocat", "B": "La défense disparaît complètement jusqu'à la Révolution", "C": "Les ordonnances de 1539 et 1670 imposent un avocat à tout accusé"}, "reponse": "D", "explication": "La défense s'organise de façon clandestine par des intermédiaires (famille, prêtres). Les parlementaires invoquent un pouvoir arbitraire qu'ils estiment tenir de leur statut.", "piege": false}, {"num": 11, "id": "TAPJ-029", "groupe": "L'Héliée : composition, serment et compétences", "difficulte": "facile", "type": "QCU", "question": "Comment l'Héliée est-elle composée chaque année ?", "options": {"D": "6 000 citoyens de plus de 30 ans, répartis en 10 cours de 201 à 1 501 jurés", "A": "300 magistrats professionnels répartis en 3 cours", "B": "6 000 nobles désignés par les archontes", "C": "10 000 citoyens de tous âges, siégeant ensemble"}, "reponse": "D", "explication": "Une justice démocratique est une justice rendue par les citoyens. La plus petite cour compte 201 citoyens, la plus importante 1 501 (procès politiques).", "piege": false}, {"num": 12, "id": "TAPJ-036", "groupe": "Le procès athénien : procédure et débat judiciaire", "difficulte": "moyen", "type": "QCU", "question": "Quel est le rôle des magistrats dans la phase préparatoire du procès ?", "options": {"A": "Ils recueillent la défense, les serments, les témoignages et les preuves, mais ne mènent pas l'enquête", "B": "Ils choisissent les jurés et décident de la peine", "C": "Ils représentent l'accusé comme avocats", "D": "Ils mènent l'enquête et jugent seuls les affaires importantes"}, "reponse": "A", "explication": "Le jeu des parties fausse le jeu du procès pénal : l'État apparaît très peu, c'est un combat entre deux parties qui peut être déséquilibré.", "piege": false}, {"num": 13, "id": "TAPJ-007", "groupe": "La démocratie athénienne : liberté, empire et démagogie", "difficulte": "difficile", "type": "QCU", "question": "Pourquoi le professeur voit-il une contradiction dans le discours de Périclès sur l'empire ?", "options": {"B": "Périclès parle de « tyrannie » sur les autres cités tout en disant qu'elle favorise les idées démocratiques, ce qui est incompatible avec leur domination", "A": "Périclès refuse de parler de l'empire alors qu'il en est le principal bénéficiaire", "C": "Périclès affirme que l'empire est inutile alors qu'il finance toute la démocratie", "D": "Périclès prétend qu'Athènes pourrait quitter l'empire sans aucun risque"}, "reponse": "B", "explication": "Périclès reconnaît lui-même une « tyrannie » sur les autres cités, dont on ne peut sortir sous peine d'effondrement, tout en la présentant comme noble car favorable à la démocratie. Le prof y voit de la démagogie : on ne favorise pas la démocratie en tenant des cités en dépendance.", "piege": false}, {"num": 14, "id": "TAPJ-021", "groupe": "Dracon, Solon et la tyrannie de Pisistrate", "difficulte": "difficile", "type": "QCU", "question": "Pourquoi la tyrannie de Pisistrate est-elle qualifiée de « douce » tout en restant une vraie tyrannie ?", "options": {"B": "Elle desserre l'emprise des familles aristocratiques, mène de grands travaux et favorise l'essor économique, d'où une classe moyenne", "A": "Elle abolit toute forme d'impôt pour les citoyens", "C": "Elle repose sur le vote régulier de l'Ecclésia", "D": "Elle respecte les coutumes des ancêtres et n'utilise jamais la force"}, "reponse": "B", "explication": "Hérodote et Aristote n'en gardent pas une image sanguinaire. La classe moyenne qui apparaît fournit les combattants de la phalange et de la marine : sans elle, pas de démocratie (Aristote).", "piege": false}, {"num": 15, "id": "TAPJ-014", "groupe": "Dracon, Solon et la tyrannie de Pisistrate", "difficulte": "moyen", "type": "QCU", "question": "Quelles sont les deux grandes mesures sociales de Solon ?", "options": {"A": "Il abolit les dettes publiques et privées, mais refuse le partage des terres", "B": "Il maintient les dettes mais interdit l'esclavage pour dettes", "C": "Il abolit les dettes et impose le partage des terres", "D": "Il partage les terres mais maintient l'esclavage pour dettes"}, "reponse": "A", "explication": "Solon met fin à l'esclavage pour dettes en abolissant les dettes, mais refuse le partage des terres, qui aurait détruit le droit de propriété et déstabilisé la cité.", "piege": true}, {"num": 16, "id": "TAPJ-012", "groupe": "La démocratie athénienne : liberté, empire et démagogie", "difficulte": "moyen", "type": "QCM", "question": "Parmi ces épisodes de violence politique athénienne, lesquels sont cités dans le cours ? (3 réponses)", "options": {"A": "La tyrannie des Trente en 404", "B": "La condamnation de Périclès à l'ostracisme en 431", "C": "Les troubles de 411 après la défaite de Syracuse", "D": "L'assassinat du leader démocrate Éphialtès"}, "reponse": "ACD", "explication": "Le cours cite l'assassinat d'Éphialtès, les troubles de 411 et la tyrannie des Trente en 404 (avec Critias). Périclès n'a pas été ostracisé en 431 : c'est l'année du début de la guerre du Péloponnèse.", "piege": true}, {"num": 17, "id": "TAPJ-016", "groupe": "Dracon, Solon et la tyrannie de Pisistrate", "difficulte": "difficile", "type": "QCU", "question": "Comment Solon se présente-t-il dans sa poésie face aux conflits sociaux ?", "options": {"C": "Comme un loup enragé face à une meute de chiens, médiateur entre l'aristocratie et les plus miséreux", "A": "Comme un prêtre qui rend la justice au nom des dieux", "B": "Comme un chef de guerre qui écrase l'aristocratie", "D": "Comme un tyran qui impose sa volonté à tous"}, "reponse": "C", "explication": "Il se pose en médiateur entre l'aristocratie qui défend ses privilèges et les plus pauvres qui réclament le partage des terres. Il explique les troubles par la démesure (hybris).", "piege": false}, {"num": 18, "id": "TAPJ-033", "groupe": "L'Héliée : composition, serment et compétences", "difficulte": "difficile", "type": "QCU", "question": "Pourquoi l'Héliée peut-elle écarter une loi votée par l'Ecclésia ?", "options": {"C": "Parce qu'elle est composée de citoyens ayant prêté serment ; l'accusation en illégalité s'est développée à partir de 415", "A": "Parce qu'elle dispose de la force armée", "B": "Parce qu'elle est dirigée par les archontes", "D": "Parce qu'elle est composée de magistrats plus âgés et plus riches"}, "reponse": "C", "explication": "Après 3 condamnations, l'auteur d'un projet illégal perd ses droits civiques. Aristophon se vantait pourtant d'avoir été accusé 75 fois et toujours acquitté : c'est une arme ordinaire du jeu politique.", "piege": false}, {"num": 19, "id": "TAPJ-028", "groupe": "Les réformes de Clisthène", "difficulte": "difficile", "type": "QCU", "question": "Quel modèle intellectuel est présenté comme ayant inspiré Clisthène ?", "options": {"A": "Le pythagorisme, avec ses communautés qui portent des messages dans la cité", "B": "Le modèle spartiate de la Gerousia", "C": "La philosophie de Platon", "D": "Le droit romain des XII Tables"}, "reponse": "A", "explication": "Les Grecs ont très tôt fait confiance à leur raison et expliqué le monde sans recourir aux dieux. Parmi ces courants, le pythagorisme inspire directement Clisthène (le prof renvoie aussi à Ismard et Macé, La Cité et le nombre, 2024).", "piege": false}, {"num": 20, "id": "TAPJ-056", "groupe": "Dispositio, élocution, action et mémoire", "difficulte": "moyen", "type": "QCU", "question": "Que désigne l'antilogie ?", "options": {"A": "L'art de préparer les arguments adverses et de les renverser, avec parfois ironie ou plaisanterie (Antiphon, tétralogies)", "B": "Le refus de répondre à l'adversaire", "C": "Le serment prêté avant le discours", "D": "Un type de plan sans exorde"}, "reponse": "A", "explication": "En préparant le dossier, il faut envisager les arguments proposés contre soi. La première tétralogie d'Antiphon présente accusation et défense sur le même meurtre.", "piege": false}, {"num": 21, "id": "TAPJ-017", "groupe": "Dracon, Solon et la tyrannie de Pisistrate", "difficulte": "moyen", "type": "QCU", "question": "Que révèle l'épisode de Cylon sur la famille de Clisthène ?", "options": {"C": "Cylon est tué dans un sanctuaire sous l'archonte Mégaclès, ce qui laisse sur les Alcméonides une souillure pendant un siècle", "A": "Cylon réussit son coup d'État grâce aux Alcméonides", "B": "Cylon est ostracisé par Clisthène après son échec", "D": "Les Alcméonides sont exilés par Dracon pour avoir soutenu Cylon"}, "reponse": "C", "explication": "Cylon, aristocrate, tente un coup d'État qui échoue. Sa mort dans un sanctuaire est un sacrilège. Clisthène en tirera pourtant un argument : sa famille a toujours lutté contre la tyrannie.", "piege": false}, {"num": 22, "id": "TAPJ-001", "groupe": "La démocratie athénienne : liberté, empire et démagogie", "difficulte": "facile", "type": "QCU", "question": "Que oppose Benjamin Constant quand il distingue la liberté des Anciens et celle des Modernes ?", "options": {"A": "Une liberté très collective, qui mobilise sans cesse le citoyen, face à une liberté plus paisible, vécue surtout dans la sphère privée", "B": "Une liberté réservée aux philosophes chez les Anciens, face à une liberté accordée à tous chez les Modernes", "C": "Une liberté sans aucune loi chez les Anciens, face à une liberté entièrement codifiée chez les Modernes", "D": "Une liberté purement religieuse chez les Anciens, face à une liberté purement économique chez les Modernes"}, "reponse": "A", "explication": "Constant pense au système athénien : le citoyen y est pris dans la collectivité et doit exercer constamment son « métier de citoyen ». La liberté des Modernes (née avec la Révolution et l'Empire) est plus paisible : on en jouit surtout dans sa vie privée.", "piege": false}, {"num": 23, "id": "TAPJ-041", "groupe": "Le procès athénien : procédure et débat judiciaire", "difficulte": "difficile", "type": "QCU", "question": "Que montre le procès de Socrate (399) ?", "options": {"B": "Un jury de 501 citoyens, une condamnation par 280 voix contre 221, puis un discours sur la peine", "A": "Un jury de 30 juges qui condamne à l'unanimité", "C": "Un jury de 6 000 citoyens qui l'acquitte", "D": "Un jury de 201 citoyens qui l'exile"}, "reponse": "B", "explication": "Le cours précise que 30 voix de moins auraient suffi pour l'acquitter, et que 60 citoyens assurent la majorité sur la peine. Platon rapporte que Socrate propose d'être nourri au Prytanée.", "piege": false}, {"num": 24, "id": "TAPJ-026", "groupe": "Les réformes de Clisthène", "difficulte": "moyen", "type": "QCU", "question": "Que veut dire le cours en affirmant que, à Athènes, on a « intégré la noblesse à la démocratie » ?", "options": {"D": "Personne n'est exclu : les familles aristocratiques jouent le jeu, contrairement à la France de 1789", "A": "La noblesse est chassée d'Athènes par Clisthène", "B": "La noblesse conserve seule le droit de voter", "C": "La noblesse est supprimée comme en 1789"}, "reponse": "D", "explication": "Clisthène poursuit aussi un but personnel : que sa famille ne périclite pas. Ceux qui perdent tout sont ceux qui ne jouent pas le jeu et se crispent sur le passé.", "piege": false}, {"num": 25, "id": "TAPJ-042", "groupe": "Sophistique et naissance de la rhétorique", "difficulte": "moyen", "type": "QCU", "question": "Quelle est l'origine de la rhétorique selon les traditions citées ?", "options": {"D": "Elle serait née dans le cadre du procès, avec Corax et Tisias à Syracuse après la chute de la tyrannie en 465", "A": "Elle est née dans les assemblées politiques de Sparte", "B": "Elle a été inventée par Platon pour combattre les sophistes", "C": "Elle est née dans les temples comme art religieux"}, "reponse": "D", "explication": "La rhétorique ne s'acclimate que dans un État libre. Le prof signale à vérifier qu'il s'agit sans doute de la chute des Deinoménides et non des Denys. Quintilien conteste l'origine judiciaire.", "piege": false}, {"num": 26, "id": "TAPJ-006", "groupe": "La démocratie athénienne : liberté, empire et démagogie", "difficulte": "facile", "type": "QCU", "question": "Que sont les clérouquies, qui manifestent le mieux la présence d'Athènes dans son empire ?", "options": {"D": "Des colonies militaires établies dans les principales cités contrôlées, comparables à des bases", "A": "Des assemblées où les cités alliées votaient les lois d'Athènes", "B": "Des impôts annuels versés par les cités à la ligue de Délos", "C": "Des tribunaux itinérants chargés de juger les cités alliées"}, "reponse": "D", "explication": "Les clérouquies sont des colonies militaires (le prof les compare à des « bases », comme les bases françaises ou américaines). L'empire nourrit ces soldats et, par ses richesses, environ 10 000 citoyens athéniens.", "piege": false}, {"num": 27, "id": "TAPJ-037", "groupe": "Le procès athénien : procédure et débat judiciaire", "difficulte": "moyen", "type": "QCU", "question": "Quelle est la procédure devant les Onze ?", "options": {"C": "Une procédure expéditive pour les voleurs pris en flagrant délit : mis à mort s'ils avouent, sinon jugés par le tribunal", "A": "Une procédure d'appel des décisions de l'Héliée", "B": "Une procédure réservée aux crimes de sang", "D": "La procédure ordinaire de tous les procès pénaux"}, "reponse": "C", "explication": "C'est une exception et plutôt un procès inquisitoire, décrit par Aristote.", "piege": false}, {"num": 28, "id": "TAPJ-010", "groupe": "La démocratie athénienne : liberté, empire et démagogie", "difficulte": "difficile", "type": "QCU", "question": "Pourquoi la démagogie a-t-elle pris en 415 avec l'expédition de Sicile ?", "options": {"C": "Dans un climat de guerre, les esprits affolés ont cru aux promesses d'Alcibiade, qui vantait des richesses à portée de main", "A": "Parce que Périclès avait imposé l'expédition par la force contre l'avis de l'Ecclésia", "B": "Parce que l'Héliée avait ordonné l'expédition après un procès", "D": "Parce que Sparte avait offert son aide militaire à Athènes contre Syracuse"}, "reponse": "C", "explication": "Alcibiade, leader très beau, pousse à l'expédition contre Syracuse. Elle échoue de peu, Athènes y gaspille la puissance qui aurait servi contre Sparte, et en 411 cela finit par une tyrannie de quelques mois.", "piege": false}, {"num": 29, "id": "TAPJ-002", "groupe": "La démocratie athénienne : liberté, empire et démagogie", "difficulte": "moyen", "type": "QCU", "question": "Pour Karl Popper, pourquoi Athènes au 5e et au 4e siècle est-elle un modèle opposé à la pensée de Platon ?", "options": {"B": "Athènes est une société ouverte et libre politiquement, alors que Platon fantasme sur un modèle spartiate qui annonce la société fermée", "A": "Athènes est une société fermée qui impose une place à chacun, comme dans la pensée de Platon", "C": "Athènes est dirigée par un roi philosophe, alors que Platon défend la démocratie directe", "D": "Athènes est une société sans aucune loi, alors que Platon défend un strict respect des lois écrites"}, "reponse": "B", "explication": "Popper (« La société ouverte et ses ennemis ») reproche à Platon sa justice « chacun à sa place » et sa mécanique parfaite imaginée, qui fonde le totalitarisme. Athènes, à l'inverse, est une société ouverte et libre politiquement.", "piege": false}, {"num": 30, "id": "TAPJ-057", "groupe": "Dispositio, élocution, action et mémoire", "difficulte": "difficile", "type": "QCU", "question": "Que sont l'action et la mémoire dans la rhétorique ?", "options": {"B": "L'action est la prononciation du discours (Démosthène lui donnait la première place), la mémoire est l'apprentissage par cœur, plus romaine", "A": "L'action est le serment, la mémoire est la narration", "C": "L'action est l'écriture du discours, la mémoire est le plan", "D": "L'action est la plaidoirie écrite, la mémoire est le vote"}, "reponse": "B", "explication": "Le ton, la voix et le geste comptent. Cicéron : sans l'action, le plus grand orateur peut ne pas compter. La mémoire apparaît avec des moyens mnémotechniques à l'époque romaine.", "piege": false}];
+
+let activeQuestions = [];
+let currentIndex = 0;
+let userAnswers = [];
+let score = 0;
+
+function escapeHtml(str) {
+  const div = document.createElement('div');
+  div.textContent = str;
+  return div.innerHTML;
+}
+
+function startQuiz() {
+  const chapitre = document.getElementById('chapitre-select').value;
+  activeQuestions = chapitre
+    ? ALL_QUESTIONS.filter(q => q.groupe === chapitre)
+    : ALL_QUESTIONS.slice();
+  currentIndex = 0;
+  userAnswers = new Array(activeQuestions.length).fill(null);
+  score = 0;
+  document.getElementById('start-screen').style.display = 'none';
+  document.getElementById('recap-screen').style.display = 'none';
+  document.getElementById('quiz-screen').style.display = 'block';
+  document.getElementById('score-bar').classList.remove('hidden');
+  renderQuestion();
+}
+
+function getSelectedLetters(qi) {
+  return userAnswers[qi] || [];
+}
+
+function selectOption(qi, letter) {
+  const q = activeQuestions[qi];
+  if (userAnswers[qi] && userAnswers[qi].validated) return;
+  let sel = userAnswers[qi] && userAnswers[qi].letters ? userAnswers[qi].letters.slice() : [];
+  if (q.type === 'QCU') {
+    sel = [letter];
+  } else {
+    const idx = sel.indexOf(letter);
+    if (idx >= 0) sel.splice(idx, 1);
+    else sel.push(letter);
+  }
+  userAnswers[qi] = { letters: sel, validated: false };
+  renderQuestion();
+}
+
+function validateAnswer(qi) {
+  const cur = userAnswers[qi];
+  if (!cur || !cur.letters || cur.letters.length === 0) return;
+  cur.validated = true;
+  const q = activeQuestions[qi];
+  const correctLetters = q.reponse.split('');
+  const selLetters = cur.letters.slice().sort();
+  const isCorrect = JSON.stringify(selLetters) === JSON.stringify(correctLetters.slice().sort());
+  cur.correct = isCorrect;
+  if (isCorrect) score++;
+  updateScoreBar();
+  renderQuestion();
+}
+
+function applyCard(qi, q, selected) {
+  const container = document.getElementById('options-' + qi);
+  if (!container) return;
+  const cur = userAnswers[qi];
+  const validated = cur && cur.validated;
+  const correctLetters = q.reponse.split('');
+  Array.from(container.children).forEach(btn => {
+    const letter = btn.dataset.letter;
+    btn.style.removeProperty('background');
+    btn.style.removeProperty('border-color');
+    if (validated) {
+      if (correctLetters.includes(letter)) {
+        btn.style.setProperty('background', '#2d4a2d', 'important');
+        btn.style.setProperty('border-color', '#6ec96e', 'important');
+      } else if (selected.includes(letter)) {
+        btn.style.setProperty('background', '#4a1f1f', 'important');
+        btn.style.setProperty('border-color', '#e06e6e', 'important');
+      }
+    } else if (selected.includes(letter)) {
+      btn.classList.add('selected');
+    } else {
+      btn.classList.remove('selected');
+    }
+  });
+}
+
+function renderExplication(qi) {
+  const q = activeQuestions[qi];
+  const cur = userAnswers[qi];
+  if (!cur || !cur.validated) return '';
+  const cls = cur.correct ? '' : 'wrong';
+  const verdict = cur.correct ? '✅ Bonne réponse !' : '❌ Pas tout à fait.';
+  return `<div class="explication ${cls}"><strong>${verdict}</strong><br>${escapeHtml(q.explication)}</div>`;
+}
+
+function renderQuestion() {
+  const qi = currentIndex;
+  const q = activeQuestions[qi];
+  const container = document.getElementById('quiz-screen');
+  const cur = userAnswers[qi] || { letters: [] };
+  const selected = cur.letters || [];
+  const validated = cur.validated;
+
+  const badges = [
+    `<span class="badge badge-${q.difficulte}">${q.difficulte}</span>`,
+    q.type === 'QCM' ? '<span class="badge" style="background:#2a3a4a;color:#9ec0e0;">QCM (plusieurs réponses)</span>' : '',
+    q.piege ? '<span class="badge badge-piege">⚠ piège</span>' : '',
+  ].join(' ');
+
+  let optionsHtml = '';
+  for (const letter of ['A', 'B', 'C', 'D']) {
+    if (!q.options[letter]) continue;
+    optionsHtml += `<button class="option" data-letter="${letter}" onclick="selectOption(${qi}, '${letter}')">
+      <span class="option-letter">${letter}.</span>${escapeHtml(q.options[letter])}
+    </button>`;
+  }
+
+  container.innerHTML = `
+    <div class="card">
+      <div class="q-meta">${badges}<span style="margin-left:auto;">${q.groupe}</span></div>
+      <div class="q-text">Q${qi + 1}/${activeQuestions.length}. ${escapeHtml(q.question)}</div>
+      <div id="options-${qi}">${optionsHtml}</div>
+      ${!validated ? `<button class="main-btn" onclick="validateAnswer(${qi})" ${selected.length === 0 ? 'disabled' : ''}>Valider</button>` : ''}
+      ${renderExplication(qi)}
+      ${validated ? `<button class="main-btn" onclick="nextQuestion()">${qi + 1 === activeQuestions.length ? 'Voir le récapitulatif' : 'Question suivante'}</button>` : ''}
+    </div>
+  `;
+  applyCard(qi, q, selected);
+}
+
+function nextQuestion() {
+  if (currentIndex + 1 >= activeQuestions.length) {
+    showRecap();
+  } else {
+    currentIndex++;
+    renderQuestion();
+  }
+}
+
+function updateScoreBar() {
+  const answered = userAnswers.filter(a => a && a.validated).length;
+  const total = activeQuestions.length;
+  document.getElementById('score-current').textContent = `${score}/${answered}`;
+  const pct = answered > 0 ? Math.round((score / answered) * 100) : 0;
+  document.getElementById('score-pct').textContent = pct + '%';
+  document.getElementById('progress-fill').style.width = (answered / total * 100) + '%';
+}
+
+function scoreClass(correct, total) {
+  const pct = total > 0 ? correct / total : 0;
+  if (pct >= 0.8) return 'score-great';
+  if (pct >= 0.5) return 'score-ok';
+  return 'score-low';
+}
+
+function showRecap() {
+  document.getElementById('quiz-screen').style.display = 'none';
+  document.getElementById('score-bar').classList.add('hidden');
+  const recap = document.getElementById('recap-screen');
+  recap.style.display = 'block';
+  const total = activeQuestions.length;
+  const cls = scoreClass(score, total);
+  let itemsHtml = '';
+  activeQuestions.forEach((q, i) => {
+    const a = userAnswers[i];
+    const ok = a && a.correct;
+    itemsHtml += `<div class="recap-item"><span>${i + 1}. ${escapeHtml(q.question.slice(0, 60))}${q.question.length > 60 ? '…' : ''}</span><span>${ok ? '✅' : '❌'}</span></div>`;
+  });
+  recap.innerHTML = `
+    <h2 style="color:#d4a843; margin-bottom:10px;">Résultat</h2>
+    <div class="${cls}" style="font-size:1.8rem; font-weight:700; margin-bottom:14px;">${score}/${total}</div>
+    <div id="recap-list">${itemsHtml}</div>
+    <button class="main-btn" style="margin-top:16px;" onclick="restartQuiz()">Recommencer</button>
+  `;
+}
+
+function restartQuiz() {
+  document.getElementById('recap-screen').style.display = 'none';
+  document.getElementById('start-screen').style.display = 'block';
+}
+</script>
+</body>
+</html>
